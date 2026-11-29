@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-11-28T22:49:54+00:00",
+  "atualizado_em": "2026-11-29T03:46:56+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -799,16 +799,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-c960957aded409dabbcd",
+      "id": "lc-80939196793de73d709c",
       "loja": "Homedock",
-      "tipo": "promocao",
-      "titulo": "Cupons de desconto para você aproveitar nessa Black Friday",
-      "imagem": "https://cdn.lomadee.com.br/offer/afc4646d-60ab-4e5c-a8a1-6aa852e89ec9/banners/imagem%20-%202026-11-23T140941.320.png",
-      "link": "https://lmdee.link/wZ8y6A73NBlB",
+      "tipo": "cupom",
+      "titulo": "R$ 500 OFF para pedidos acima de R$ 6.799,99",
+      "imagem": "",
+      "link": "https://lmdee.link/eZYEHWeuUi7j",
       "preco": null,
       "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-11-29T02:30:00.000Z",
+      "cupom": "BLACK500",
+      "validade": "2026-12-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -869,16 +869,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-56786a2a6b3e07fbd4c9",
+      "id": "lc-2125de8a401d728b1d1a",
       "loja": "Mais Mu",
-      "tipo": "promocao",
-      "titulo": "Pré treino com até 50% + 15% usando o nosso cupom LOMADEE15",
-      "imagem": "https://cdn.lomadee.com.br/offer/3687da40-3ba2-4cfd-8300-67419c420207/banners/imagem%20-%202026-11-19T112917.564.png",
-      "link": "https://lmdee.link/5cAs4EfxXJNi",
+      "tipo": "cupom",
+      "titulo": "15% EM TODO SITE CUMULATIVO COM OUTRAS OFERTAS",
+      "imagem": "",
+      "link": "https://lmdee.link/haKYLZYmzPPR",
       "preco": null,
       "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-11-29T02:30:00.000Z",
+      "cupom": "LOMADEE15",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1345,16 +1345,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-1d3069bfc9dc469158b8",
+      "id": "lc-87343edc58499aceb43b",
       "loja": "Homedock",
-      "tipo": "promocao",
-      "titulo": "Black Week: Produtos com até 80% off 12% no pix e  20% de cashback",
-      "imagem": "https://cdn.lomadee.com.br/offer/f2068239-3168-470f-b039-337310c92b9b/banners/imagem%20-%202026-11-23T140807.531.png",
-      "link": "https://lmdee.link/RMvjf4dp8yvT",
+      "tipo": "cupom",
+      "titulo": "R$ 350 OFF para pedidos acima de R$ 4.999,99",
+      "imagem": "",
+      "link": "https://lmdee.link/7ABQQ1b5vf7U",
       "preco": null,
       "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-11-29T02:30:00.000Z",
+      "cupom": "BLACK350",
+      "validade": "2026-12-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1383,20 +1383,6 @@
       "preco_anterior": null,
       "cupom": "BLACKFRIDAY",
       "validade": "2026-12-01T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-2125de8a401d728b1d1a",
-      "loja": "Mais Mu",
-      "tipo": "cupom",
-      "titulo": "15% EM TODO SITE CUMULATIVO COM OUTRAS OFERTAS",
-      "imagem": "",
-      "link": "https://lmdee.link/haKYLZYmzPPR",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "LOMADEE15",
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1653,15 +1639,15 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-80939196793de73d709c",
+      "id": "lc-6db0680f279b95d98ac7",
       "loja": "Homedock",
       "tipo": "cupom",
-      "titulo": "R$ 500 OFF para pedidos acima de R$ 6.799,99",
+      "titulo": "R$ 120 OFF para pedidos acima de R$ 3.199,99",
       "imagem": "",
-      "link": "https://lmdee.link/eZYEHWeuUi7j",
+      "link": "https://lmdee.link/ngNEowsSETLl",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "BLACK500",
+      "cupom": "BLACK120",
       "validade": "2026-12-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
@@ -1821,15 +1807,15 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-87343edc58499aceb43b",
+      "id": "lc-d677738b542fcf519cbd",
       "loja": "Homedock",
       "tipo": "cupom",
-      "titulo": "R$ 350 OFF para pedidos acima de R$ 4.999,99",
+      "titulo": "R$ 80 OFF para pedidos acima de R$ 2.399,99",
       "imagem": "",
-      "link": "https://lmdee.link/7ABQQ1b5vf7U",
+      "link": "https://lmdee.link/6autQyeSCYf1",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "BLACK350",
+      "cupom": "BLACK80",
       "validade": "2026-12-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
@@ -1877,16 +1863,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-7a5a7973d58fa8732875",
-      "loja": "Zupper",
+      "id": "lc-e29a4122b2c485e0aa07",
+      "loja": "Soulier",
       "tipo": "promocao",
-      "titulo": "Black Week Zupper: Zere as desculpas, bora viajar!",
-      "imagem": "https://cdn.lomadee.com.br/offer/7269b209-1bd2-465c-94b1-e2e463aea1db/banners/KV%20-%20BW.png",
-      "link": "https://lmdee.link/A4AgITmSoeeH",
+      "titulo": "Tênis a partir de 119,90",
+      "imagem": "https://cdn.lomadee.com.br/offer/c329356b-aad6-4668-b2c7-8131dc0c8ff4/banners/120x600.jpg",
+      "link": "https://lmdee.link/9A2oBjQWU38U",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2026-11-29T02:30:00.000Z",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1947,15 +1933,15 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-6db0680f279b95d98ac7",
+      "id": "lc-2ee2252b93ab01686cb9",
       "loja": "Homedock",
       "tipo": "cupom",
-      "titulo": "R$ 120 OFF para pedidos acima de R$ 3.199,99",
+      "titulo": "R$ 25 OFF para pedidos acima de R$ 999,99",
       "imagem": "",
-      "link": "https://lmdee.link/ngNEowsSETLl",
+      "link": "https://lmdee.link/JT2DjisbDg9q",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "BLACK120",
+      "cupom": "BLACK25",
       "validade": "2026-12-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
@@ -2003,6 +1989,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-f5cc0a3186ba5aea97e8",
+      "loja": "Soulier",
+      "tipo": "promocao",
+      "titulo": "Sapatilha a partir de 139,90",
+      "imagem": "https://cdn.lomadee.com.br/offer/58d99912-de53-49dd-bc65-8835aa1dbbb7/banners/120x600.jpg",
+      "link": "https://lmdee.link/5c5sadrVWbLg",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-a42517e3ab8e5e5ede58",
       "loja": "Amakha Paris",
       "tipo": "promocao",
@@ -2045,16 +2045,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-d677738b542fcf519cbd",
+      "id": "lc-7341e0568b266ccc609a",
       "loja": "Homedock",
       "tipo": "cupom",
-      "titulo": "R$ 80 OFF para pedidos acima de R$ 2.399,99",
+      "titulo": "R$ 15 OFF para pedidos acima de R$ 599,99",
       "imagem": "",
-      "link": "https://lmdee.link/6autQyeSCYf1",
+      "link": "https://lmdee.link/jw4y7xDTtpOs",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "BLACK80",
-      "validade": "2026-12-01T02:59:59.000Z",
+      "cupom": "BLACK15",
+      "validade": "2026-12-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2079,6 +2079,20 @@
       "titulo": "STUDIO com 15%Off nos Favoritos da Linha Festas",
       "imagem": "",
       "link": "https://lmdee.link/uiMxMqrxc5B6",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-2fbebfaa5d37fe66de12",
+      "loja": "Soulier",
+      "tipo": "promocao",
+      "titulo": "Saltos a partir de 99,90",
+      "imagem": "https://cdn.lomadee.com.br/offer/3ac58795-d412-4c9c-a630-e8c58954c5cd/banners/120x600.jpg",
+      "link": "https://lmdee.link/KCmG9fWZUn33",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2115,15 +2129,15 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-2ee2252b93ab01686cb9",
+      "id": "lc-b1998a2e5e9028060809",
       "loja": "Homedock",
       "tipo": "cupom",
-      "titulo": "R$ 25 OFF para pedidos acima de R$ 999,99",
+      "titulo": "1ª Compra: R$ 50 OFF para pedidos acima de R$ 1.299,99",
       "imagem": "",
-      "link": "https://lmdee.link/JT2DjisbDg9q",
+      "link": "https://lmdee.link/YddrcJeVXJAN",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "BLACK25",
+      "cupom": "NOVO50",
       "validade": "2026-12-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
@@ -2139,6 +2153,20 @@
       "preco_anterior": null,
       "cupom": "SHOES10",
       "validade": "2026-12-01T02:59:59.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-eea52423735c4368f992",
+      "loja": "Soulier",
+      "tipo": "promocao",
+      "titulo": "rasteiras a partir de 99,90",
+      "imagem": "https://cdn.lomadee.com.br/offer/11566f63-f771-41bc-9e2e-6baea94aac10/banners/120x600.jpg",
+      "link": "https://lmdee.link/AoaSV1wrR3AD",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2171,16 +2199,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-7341e0568b266ccc609a",
+      "id": "lc-a604c9576b62ca3375a0",
       "loja": "Homedock",
-      "tipo": "cupom",
-      "titulo": "R$ 15 OFF para pedidos acima de R$ 599,99",
+      "tipo": "promocao",
+      "titulo": "Diversos cupons para você aproveitar",
       "imagem": "",
-      "link": "https://lmdee.link/jw4y7xDTtpOs",
+      "link": "https://lmdee.link/ZuT4ckiMKviL",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "BLACK15",
-      "validade": "2026-12-01T02:30:00.000Z",
+      "cupom": null,
+      "validade": "2026-12-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2213,20 +2241,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-b1998a2e5e9028060809",
-      "loja": "Homedock",
-      "tipo": "cupom",
-      "titulo": "1ª Compra: R$ 50 OFF para pedidos acima de R$ 1.299,99",
-      "imagem": "",
-      "link": "https://lmdee.link/YddrcJeVXJAN",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "NOVO50",
-      "validade": "2026-12-01T02:59:59.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-d062ab54e80cd6373a43",
       "loja": "Amakha Paris",
       "tipo": "promocao",
@@ -2252,20 +2266,6 @@
       "cupom": null,
       "validade": null,
       "descricao": "Cervejeira Imbera 453 Litros Porta Sólida Padrão Preta CCV315 - 127 Volts   A Cervejeira Imbera foi projetada para manter a cerveja gelada na temperatura ideal para consumo. Com controle multitemperatura, design intelige",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-a604c9576b62ca3375a0",
-      "loja": "Homedock",
-      "tipo": "promocao",
-      "titulo": "Diversos cupons para você aproveitar",
-      "imagem": "",
-      "link": "https://lmdee.link/ZuT4ckiMKviL",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-01T02:59:59.000Z",
-      "descricao": "",
       "origem": "Lomadee"
     },
     {
