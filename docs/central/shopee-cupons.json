@@ -1,9 +1,9 @@
 {
   "market": "shopee",
   "name": "Shopee",
-  "generatedAt": "2026-11-30T23:35:39+00:00",
+  "generatedAt": "2026-12-01T08:16:36+00:00",
   "refreshMinutes": 30,
-  "count": 44,
+  "count": 42,
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -12,7 +12,7 @@
     },
     "Meliuz": {
       "ok": true,
-      "quantidade": 38
+      "quantidade": 36
     },
     "WorkerExistente": {
       "ok": true,
@@ -22,30 +22,6 @@
   "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
   "coupons": [
     {
-      "title": "Cupom Shopee R$10 OFF em Compras acima de R$59",
-      "couponCode": "4FFN0V3MBR0",
-      "discountText": "R$ 10 OFF",
-      "description": "🔄 Cupom Voltando! (⏱️ Esgota rápido!) 🗝️ Código: 4FFN0V3MBR0 🏷️ R$10 OFF • Compras acima de R$59",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
-      "publishedAt": "2026-11-30T18:14:58.962Z",
-      "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Shopee oferece R$ 20 OFF em R$ 99",
-      "couponCode": "AGORAVAI00AF",
-      "discountText": "R$ 20 OFF",
-      "description": "Consulte as regras e a validade do cupom diretamente na loja.",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
-      "publishedAt": "2026-11-30T15:06:54.507Z",
-      "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
-      "status": "listed"
-    },
-    {
       "title": "Código promocional garante R$100",
       "couponCode": "GARANTA100",
       "discountText": "R$ 100 OFF",
@@ -54,7 +30,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -66,7 +42,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -78,7 +54,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -90,7 +66,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -102,7 +78,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -114,7 +90,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -126,7 +102,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -138,7 +114,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -150,55 +126,79 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
-      "title": "Cupom Shopee oferece R$ 10 OFF em R$ 40",
+      "title": "Cupom Shopee 50% OFF - Cartinhas de Natal - Escolha uma Cartinha e Realize Sonho de uma Criança",
       "couponCode": "",
-      "discountText": "R$ 10 OFF",
+      "discountText": "50% OFF",
+      "description": "s.shopee.com.br/BVnb9xG3t",
+      "sources": [],
+      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
+      "publishedAt": "2026-12-01T03:25:29.277Z",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T08:16:36+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Cupom Shopee oferece 15% OFF, máximo R$ 70, em R$ 149 em Pneus",
+      "couponCode": "",
+      "discountText": "15% OFF",
       "description": "Consulte as regras e a validade do cupom diretamente na loja.",
       "sources": [],
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
-      "publishedAt": "2026-11-30T21:21:51.348Z",
+      "publishedAt": "2026-12-01T03:21:32.715Z",
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
-      "title": "Cupom Shopee - R$50 OFF acima de R$450 Tecnologia",
+      "title": "Cupom Shopee - 100% de Cashback limitado a R$20 Sem Mínimo",
+      "couponCode": "",
+      "discountText": "100% OFF",
+      "description": "https://s.shopee.com.br/4fyCwemf2j",
+      "sources": [],
+      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
+      "publishedAt": "2026-12-01T03:13:22.854Z",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T08:16:36+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Cupom Shopee - 10% OFF de Cashback Limitado a R$10 Sem Minimo",
+      "couponCode": "",
+      "discountText": "10% OFF",
+      "description": "s.shopee.com.br/9fMjJEJi6V",
+      "sources": [],
+      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
+      "publishedAt": "2026-12-01T03:07:46.696Z",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T08:16:36+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Cupom Shopee -R$60 OFF acima de R$599 Auto e Moto",
+      "couponCode": "",
+      "discountText": "R$ 60 OFF",
+      "description": "s.shopee.com.br/9fMjJEJi6V",
+      "sources": [],
+      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
+      "publishedAt": "2026-12-01T03:04:44.061Z",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T08:16:36+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Cupom Shopee - R$50 OFF acima de R$450 em Tecnologia",
       "couponCode": "",
       "discountText": "R$ 50 OFF",
       "description": "s.shopee.com.br/9fMjJEJi6V",
       "sources": [],
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
-      "publishedAt": "2026-11-30T03:07:58.466Z",
+      "publishedAt": "2026-12-01T03:03:47.249Z",
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Shopee - R$30 OFF acima de R$279 Todas as Lojas",
-      "couponCode": "",
-      "discountText": "R$ 30 OFF",
-      "description": "s.shopee.com.br/9fMjJEJi6V",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
-      "publishedAt": "2026-11-30T03:05:09.748Z",
-      "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Shopee oferece 20% OFF, máximo R$ 100 em Tecnologia",
-      "couponCode": "",
-      "discountText": "20% OFF",
-      "description": "Consulte as regras e a validade do cupom diretamente na loja.",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
-      "publishedAt": "2026-11-30T03:05:06.293Z",
-      "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -210,7 +210,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -222,7 +222,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -234,7 +234,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -246,7 +246,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -258,7 +258,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -270,7 +270,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -282,7 +282,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -294,7 +294,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -306,7 +306,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -318,7 +318,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -330,19 +330,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Desconto de R$80 em suas compras com cupom",
-      "couponCode": "",
-      "discountText": "R$ 80 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -354,7 +342,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -366,7 +354,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -378,7 +366,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -390,7 +378,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -402,7 +390,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -414,7 +402,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -426,7 +414,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -438,7 +426,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -450,7 +438,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -462,7 +450,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -474,19 +462,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "R$20 OFF em seus pedidos com cupom Shopee",
-      "couponCode": "",
-      "discountText": "R$ 20 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -498,7 +474,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -510,7 +486,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -522,7 +498,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -534,7 +510,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     },
     {
@@ -546,7 +522,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-11-30T23:35:39+00:00",
+      "observedAt": "2026-12-01T08:16:36+00:00",
       "status": "listed"
     }
   ]
