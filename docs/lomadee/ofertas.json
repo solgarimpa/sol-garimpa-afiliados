@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-01T06:58:30+00:00",
+  "atualizado_em": "2026-12-02T04:36:25+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -589,20 +589,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-9260390d56851d3087af",
-      "loja": "Bauducco",
-      "tipo": "cupom",
-      "titulo": "10% OFF em carrinho abandonado",
-      "imagem": "",
-      "link": "https://lmdee.link/VgvDW5qttxN7",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "VOLTA10",
-      "validade": "2026-12-07T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-ce998985beaa675b9a60",
       "loja": "Beep Saúde",
       "tipo": "cupom",
@@ -729,6 +715,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-4381be7c45465b8a08b8",
+      "loja": "Gazin",
+      "tipo": "promocao",
+      "titulo": "Eletrodomésticos: Em 12x sem juros no cartão",
+      "imagem": "",
+      "link": "https://lmdee.link/NEJXHNItPuNM",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-03T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-c2f946494170f7f1fed7",
       "loja": "Iodice",
       "tipo": "cupom",
@@ -771,16 +771,30 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-fad933b9bfaa275667ca",
+      "id": "lc-c3c58b73fc5560664c80",
       "loja": "Lauri Esporte",
       "tipo": "cupom",
-      "titulo": "Black Friday: 10% OFF em todo o site + 10% no Pix (até 20% OFF)",
+      "titulo": "Cupom 10% OFF em todo o site + 10% no Pix (até 20% OFF)",
       "imagem": "",
-      "link": "https://lmdee.link/3KPx6QfOUJ2k",
+      "link": "https://lmdee.link/8xM2KXahA1NR",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "BLACKLOMADEE10",
-      "validade": "2026-12-02T02:30:00.000Z",
+      "cupom": "LOMADEE10",
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-1b80fca051295ff8fb77",
+      "loja": "Lojas REDE",
+      "tipo": "promocao",
+      "titulo": "Ofertas de Dezembro 01-12",
+      "imagem": "",
+      "link": "https://lmdee.link/GSo2blNbaBS4",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-02T13:00:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -925,6 +939,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-ac4eddf5886a86b044ee",
+      "loja": "Rovitex",
+      "tipo": "promocao",
+      "titulo": "Cyber Week: Os descontos continuam. Por tempo limitado!",
+      "imagem": "https://cdn.lomadee.com.br/offer/de5e048c-2c62-4b2b-ac5d-62ad797bf0f6/banners/Leve%203%20Blusas%20por%20R%2499.png",
+      "link": "https://lmdee.link/WI6JRq7t2dNf",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-03T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-26d7fcedf4412b96b911",
       "loja": "Sawary",
       "tipo": "promocao",
@@ -1005,6 +1033,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-1edd2db2c58de9e109e3",
+      "loja": "Vinícola Jolimont",
+      "tipo": "promocao",
+      "titulo": "NATAL JOLIMONT",
+      "imagem": "https://cdn.lomadee.com.br/offer/9156d08f-7166-4514-885e-393e82bbbe83/banners/Natal_Lomadee%201.png",
+      "link": "https://lmdee.link/uctDfPc34veB",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-08T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1191,6 +1233,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-90cce4b5db7de3928c19",
+      "loja": "Gazin",
+      "tipo": "promocao",
+      "titulo": "Esquenta 12.12 do Aniversário Gazin: Móveis para cozinha",
+      "imagem": "https://cdn.lomadee.com.br/offer/2c141408-5637-48e6-9011-862e4ea83812/banners/Cozinha.png",
+      "link": "https://lmdee.link/a5vJQn2FmOdM",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-03T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-3cdb9454b7efe1e37898",
       "loja": "Kidy Calçados",
       "tipo": "promocao",
@@ -1205,16 +1261,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-c3c58b73fc5560664c80",
+      "id": "lc-9541c965b41fe29c5bf8",
       "loja": "Lauri Esporte",
-      "tipo": "cupom",
-      "titulo": "Cupom 10% OFF em todo o site + 10% no Pix (até 20% OFF)",
+      "tipo": "promocao",
+      "titulo": "Black Friday Outlet On Running: modelos On com desconto",
       "imagem": "",
-      "link": "https://lmdee.link/8xM2KXahA1NR",
+      "link": "https://lmdee.link/mHIMy43nOEgS",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "LOMADEE10",
-      "validade": null,
+      "cupom": null,
+      "validade": "2027-01-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1471,30 +1527,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-9541c965b41fe29c5bf8",
+      "id": "lc-2e553e7e7f1573682358",
       "loja": "Lauri Esporte",
       "tipo": "promocao",
-      "titulo": "Black Friday Outlet On Running: modelos On com desconto",
+      "titulo": "Columbia: tênis, jaquetas e mochilas com frete grátis",
       "imagem": "",
-      "link": "https://lmdee.link/mHIMy43nOEgS",
+      "link": "https://lmdee.link/nnVKHtAkXS3W",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-01T02:59:59.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-19e1eecb48a0d63bc12d",
-      "loja": "Maria Valentina",
-      "tipo": "cupom",
-      "titulo": "15% OFF no fullprice",
-      "imagem": "",
-      "link": "https://lmdee.link/Eie4C1hdo9jx",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "MV10",
-      "validade": "2027-01-01T02:59:59.000Z",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1681,30 +1723,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-2e553e7e7f1573682358",
+      "id": "lc-316c78c018698bf2a7fd",
       "loja": "Lauri Esporte",
       "tipo": "promocao",
-      "titulo": "Columbia: tênis, jaquetas e mochilas com frete grátis",
+      "titulo": "15% de cashback em todas as compras + frete grátis",
       "imagem": "",
-      "link": "https://lmdee.link/nnVKHtAkXS3W",
+      "link": "https://lmdee.link/D0GdBuj1W00U",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-b13bbcacae01de7f3436",
-      "loja": "Maria Valentina",
-      "tipo": "promocao",
-      "titulo": "Casacos e Jaquetas com 60% OFF",
-      "imagem": "",
-      "link": "https://lmdee.link/oDbk4kRqzAZR",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2027-01-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1877,12 +1905,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-316c78c018698bf2a7fd",
+      "id": "lc-3429e60e1eb7f0909053",
       "loja": "Lauri Esporte",
       "tipo": "promocao",
-      "titulo": "15% de cashback em todas as compras + frete grátis",
+      "titulo": "On Running: revenda oficial com frete grátis e 10% OFF no Pix",
       "imagem": "",
-      "link": "https://lmdee.link/D0GdBuj1W00U",
+      "link": "https://lmdee.link/aI4Irq0svFM5",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1972,20 +2000,6 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Inverter 24.000 BTUs Vix Frio 220V – Conforto, economia e desempenho  Transforme o clima da sua casa ou escritório com o  Ar Condicionado Split Inverter 24.000 BTUs Vix Frio 220V . Com design modern",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-3429e60e1eb7f0909053",
-      "loja": "Lauri Esporte",
-      "tipo": "promocao",
-      "titulo": "On Running: revenda oficial com frete grátis e 10% OFF no Pix",
-      "imagem": "",
-      "link": "https://lmdee.link/aI4Irq0svFM5",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2223,20 +2237,6 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-52d97d75a2c9afcbb3ab",
-      "loja": "Soulier",
-      "tipo": "promocao",
-      "titulo": "Coleção verão 2027",
-      "imagem": "https://cdn.lomadee.com.br/offer/1e889899-96ce-4e01-972a-b8d1ac22a6b2/banners/160x600_voxus.jpg",
-      "link": "https://lmdee.link/bU74GQDj8ND2",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-02T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
