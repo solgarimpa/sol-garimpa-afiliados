@@ -1,9 +1,9 @@
 {
   "market": "amazon",
   "name": "Amazon",
-  "generatedAt": "2026-12-02T13:13:01+00:00",
+  "generatedAt": "2026-12-03T16:01:10+00:00",
   "refreshMinutes": 30,
-  "count": 38,
+  "count": 36,
   "sources": {
     "AmazonManual": {
       "ok": true,
@@ -20,11 +20,23 @@
     },
     "WorkerExistente": {
       "ok": true,
-      "quantidade": 2
+      "quantidade": 1
     }
   },
   "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
   "coupons": [
+    {
+      "title": "[NOVOS USUÁRIOS] R$20 OFF acima de R$60 c/ Cupom da Amazon",
+      "couponCode": "CHEGUEI20",
+      "discountText": "R$ 20 OFF",
+      "description": "Código: CHEGUEI20 Código: 20OFFAPP",
+      "sources": [],
+      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Amazon",
+      "publishedAt": "2026-12-02T22:00:14.829Z",
+      "expiresAt": null,
+      "observedAt": "2026-12-03T16:01:10+00:00",
+      "status": "listed"
+    },
     {
       "title": "Beleza e cuidados pessoais com 15% OFF",
       "couponCode": "RESGATEAQUI",
@@ -34,19 +46,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Casa e entretenimento com 30% OFF",
-      "couponCode": "ATIVENOLINK",
-      "discountText": "30% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -58,7 +58,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -70,7 +70,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -82,7 +82,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -94,7 +94,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -106,31 +106,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
-      "title": "Cupom Amazon Economize 30% Off em Filamentos 3D Torwell",
-      "couponCode": "",
-      "discountText": "30% OFF",
-      "description": "De quarta-feira 4 de novembro de 2026 até quinta-feira 3 de dezembro de 2026",
+      "title": "Use cupom Amazon e ganhe 5% OFF em casa",
+      "couponCode": "ATIVENOLINK",
+      "discountText": "5% OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Amazon",
-      "publishedAt": "2026-12-02T01:29:02.167Z",
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
+      "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Ganhe 20% OFF acima de R$ 50 em Itens Selecionados",
-      "couponCode": "",
-      "discountText": "20% OFF",
-      "description": "Lista pequena de itens",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Amazon",
-      "publishedAt": "2026-12-01T18:29:33.053Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -142,7 +130,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -154,7 +142,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -166,7 +154,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -178,7 +166,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -190,7 +178,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -202,7 +190,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -214,19 +202,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Até 70% OFF em Cozinha",
-      "couponCode": "",
-      "discountText": "70% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -238,19 +214,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
-      "title": "Cozinha com 10% de desconto",
+      "title": "Código promocional Amazon com 20% OFF em eletrônicos e tecnologia",
       "couponCode": "",
-      "discountText": "10% OFF",
+      "discountText": "20% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -262,7 +238,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -274,7 +250,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -286,7 +262,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -298,19 +274,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom de desconto Amazon com 10% OFF em saúde e bem-estar",
-      "couponCode": "",
-      "discountText": "10% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -322,7 +286,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -334,7 +298,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -346,7 +310,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -358,7 +322,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Economize 5% em computadores e informática com cupom de desconto Amazon",
+      "couponCode": "",
+      "discountText": "5% OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -370,7 +346,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -382,7 +358,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -394,7 +370,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -406,7 +382,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Use cupom Amazon e ganhe 10% OFF em saúde e bem-estar",
+      "couponCode": "",
+      "discountText": "10% OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -418,7 +406,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -430,7 +418,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -442,19 +430,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Use cupom Amazon e ganhe 9% OFF em computadores e informática",
-      "couponCode": "",
-      "discountText": "9% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -466,7 +442,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     },
     {
@@ -478,7 +454,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-02T13:13:01+00:00",
+      "observedAt": "2026-12-03T16:01:10+00:00",
       "status": "listed"
     }
   ]
