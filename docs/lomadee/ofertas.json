@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-04T14:58:23+00:00",
+  "atualizado_em": "2026-12-04T22:33:48+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -295,6 +295,10 @@
       "loja": "Kidy Calçados"
     },
     {
+      "id": "a463682f-09a7-420a-9858-1e9681591513",
+      "loja": "Dyson"
+    },
+    {
       "id": "9ad41f3f-431f-44e9-bf4c-ead611331557",
       "loja": "Up4you"
     },
@@ -319,10 +323,6 @@
       "loja": "LITTLE DUCK"
     },
     {
-      "id": "9da01a8a-422e-4339-9f1f-194fe79343a1",
-      "loja": "Bauducco"
-    },
-    {
       "id": "bbe8757f-7781-436c-a63d-aa86495a6a81",
       "loja": "Rovitex"
     },
@@ -339,12 +339,12 @@
       "loja": "Noble Nature"
     },
     {
-      "id": "b08af64e-f7bd-434c-b0ac-6baec265f9fc",
-      "loja": "BabyStock"
+      "id": "c364d4e3-56e2-4da9-a6ea-195716da559a",
+      "loja": "Malwee"
     },
     {
-      "id": "a463682f-09a7-420a-9858-1e9681591513",
-      "loja": "Dyson"
+      "id": "b08af64e-f7bd-434c-b0ac-6baec265f9fc",
+      "loja": "BabyStock"
     },
     {
       "id": "b89e4834-6f7c-4ac8-9972-5d579488432c",
@@ -431,10 +431,6 @@
       "loja": "Toymania"
     },
     {
-      "id": "c364d4e3-56e2-4da9-a6ea-195716da559a",
-      "loja": "Malwee"
-    },
-    {
       "id": "df3a5d1f-150c-4ce8-9b98-cf85dad06b6d",
       "loja": "Honor"
     },
@@ -467,6 +463,10 @@
       "loja": "Skeptic"
     },
     {
+      "id": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+      "loja": "Friopeças"
+    },
+    {
       "id": "cda2b486-0ba6-4be9-8944-5d5096735e03",
       "loja": "Buddha SPA"
     },
@@ -483,14 +483,6 @@
       "loja": "Candide"
     },
     {
-      "id": "eb6d987f-29a4-41ef-a47f-ae133e736df0",
-      "loja": "Tiktok"
-    },
-    {
-      "id": "f31e32be-c116-4739-85a3-43f85681b237",
-      "loja": "Móveis Carraro"
-    },
-    {
       "id": "e556ed73-0e02-421e-9393-860b040bfbb7",
       "loja": "Prime Video"
     },
@@ -499,28 +491,32 @@
       "loja": "Webfones"
     },
     {
+      "id": "e783798e-b219-48d6-9855-a7ad62d1d2c6",
+      "loja": "Simple Organic"
+    },
+    {
+      "id": "eb6d987f-29a4-41ef-a47f-ae133e736df0",
+      "loja": "Tiktok"
+    },
+    {
       "id": "ecd9089c-0147-41aa-b974-bdfbf220a3d4",
       "loja": "Catran"
-    },
-    {
-      "id": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
-      "loja": "Friopeças"
-    },
-    {
-      "id": "f901efab-f85c-4546-bacc-375795b8c52d",
-      "loja": "Descomplica"
-    },
-    {
-      "id": "efd916a7-faa3-417b-8581-d3afe03e849c",
-      "loja": "Líquido"
     },
     {
       "id": "eea9e7f4-4b3a-4ef1-ab69-c2f550b6bc84",
       "loja": "Cicatrissim"
     },
     {
-      "id": "e783798e-b219-48d6-9855-a7ad62d1d2c6",
-      "loja": "Simple Organic"
+      "id": "efd916a7-faa3-417b-8581-d3afe03e849c",
+      "loja": "Líquido"
+    },
+    {
+      "id": "f31e32be-c116-4739-85a3-43f85681b237",
+      "loja": "Móveis Carraro"
+    },
+    {
+      "id": "f901efab-f85c-4546-bacc-375795b8c52d",
+      "loja": "Descomplica"
     }
   ],
   "cards": [
@@ -535,6 +531,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": "2026-12-25T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-f14ad39f720fd1f0d59b",
+      "loja": "Amoedo",
+      "tipo": "promocao",
+      "titulo": "Natal Encantado Amoedo com até 40% off",
+      "imagem": "https://cdn.lomadee.com.br/offer/6443f0b4-d5a5-4459-b797-3ce1e87a0eb2/banners/Banner%20image%20%2820%29.png",
+      "link": "https://lmdee.link/s3aM45eaZfnA",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -619,6 +629,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-485262188933feb05f03",
+      "loja": "Camisaria Colombo",
+      "tipo": "promocao",
+      "titulo": "CHEGOU O NATAL COLOMBO!   Presentes com estilo e ofertas com até 50% OFF!",
+      "imagem": "https://cdn.lomadee.com.br/offer/5299d5b1-8882-475a-9950-a2cc50afd453/banners/imagem%20-%202026-12-04T113456.566.png",
+      "link": "https://lmdee.link/TneW6s0VqJGC",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -735,16 +759,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-6ad4e0b34b00deda15b0",
+      "id": "lc-3c392da71569e8c2923a",
       "loja": "Kidy Calçados",
-      "tipo": "promocao",
-      "titulo": "Brinca Flex o Melhor Tênis do Brasil",
-      "imagem": "https://cdn.lomadee.com.br/offer/fb70c21c-d1d9-4313-a1ca-077d44a588f4/banners/tiktok.jpg",
-      "link": "https://lmdee.link/0dFVcqxoBKaU",
+      "tipo": "cupom",
+      "titulo": "15% de desconto e frete gratis compras acima de 99",
+      "imagem": "",
+      "link": "https://lmdee.link/3bXXqxFtsNS9",
       "preco": null,
       "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
+      "cupom": "FESTAKIDY",
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -773,6 +797,20 @@
       "preco_anterior": null,
       "cupom": "LOMADEE10",
       "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-e1dba6976a3ab35b1725",
+      "loja": "Lojas REDE",
+      "tipo": "promocao",
+      "titulo": "Ofertas Lojas Rede 04-12",
+      "imagem": "",
+      "link": "https://lmdee.link/OB4NbbSDTyEZ",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-07T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -912,6 +950,20 @@
       "preco": null,
       "preco_anterior": null,
       "cupom": "LOMA10",
+      "validade": "2027-01-01T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-51a99b87b53e1b703044",
+      "loja": "PromoFarma",
+      "tipo": "promocao",
+      "titulo": "Fim de ano é na Promo !! Seleção imperdível de produtos com até 40% off",
+      "imagem": "https://cdn.lomadee.com.br/offer/6144574f-f7b7-468f-84c0-2caa44aafc9d/banners/imagem%20-%202026-12-04T113557.141.png",
+      "link": "https://lmdee.link/LJN7SOixtNjj",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
       "validade": "2027-01-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
@@ -1113,6 +1165,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-9e83cec89d8c9966fe8c",
+      "loja": "Amoedo",
+      "tipo": "promocao",
+      "titulo": "Sexta da Reforma! Tudo para sua obra render mais!",
+      "imagem": "https://cdn.lomadee.com.br/offer/608e3c0a-e6cf-4c2b-b33d-e40de601dbc4/banners/Banner%20image%20%2819%29.png",
+      "link": "https://lmdee.link/CZQPfnbbMZ6M",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-05T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-69e93f9fa4b37ebc5987",
       "loja": "Autoamerica Store",
       "tipo": "cupom",
@@ -1197,12 +1263,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-3cdb9454b7efe1e37898",
+      "id": "lc-6ad4e0b34b00deda15b0",
       "loja": "Kidy Calçados",
       "tipo": "promocao",
-      "titulo": "Kidy Veloz - Melhor Tênis de Rodinha do Brasil",
-      "imagem": "https://cdn.lomadee.com.br/offer/02d2a1d5-0129-4b9d-819a-427293614e7a/banners/BANNET-SITE-DESKTOP.jpg",
-      "link": "https://lmdee.link/DQ4zxgtYfOlR",
+      "titulo": "Brinca Flex o Melhor Tênis do Brasil",
+      "imagem": "https://cdn.lomadee.com.br/offer/fb70c21c-d1d9-4313-a1ca-077d44a588f4/banners/tiktok.jpg",
+      "link": "https://lmdee.link/0dFVcqxoBKaU",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1351,20 +1417,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-a2f9c4c6fac2f6d82db0",
-      "loja": "UVLine",
-      "tipo": "promocao",
-      "titulo": "Nova coleção Natureza que inspira.",
-      "imagem": "https://cdn.lomadee.com.br/offer/43743831-8b50-4afa-a814-849bac9f475b/banners/960x1200.png",
-      "link": "https://lmdee.link/L8p4kFwmO7k0",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-5f147fca1f2f59c516a2",
       "loja": "Zupper",
       "tipo": "cupom",
@@ -1463,12 +1515,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-3c55ff6613db21589bfc",
+      "id": "lc-3cdb9454b7efe1e37898",
       "loja": "Kidy Calçados",
       "tipo": "promocao",
-      "titulo": "Lançamento Rebecca Bonbon",
-      "imagem": "https://cdn.lomadee.com.br/offer/20551a3f-6d67-4c0a-911d-0760296c8cab/banners/ChatGPT%20Image%202%20de%20out.%20de%202026%2C%2014_15_15.png",
-      "link": "https://lmdee.link/c7Jp0CtiBhb7",
+      "titulo": "Kidy Veloz - Melhor Tênis de Rodinha do Brasil",
+      "imagem": "https://cdn.lomadee.com.br/offer/02d2a1d5-0129-4b9d-819a-427293614e7a/banners/BANNET-SITE-DESKTOP.jpg",
+      "link": "https://lmdee.link/DQ4zxgtYfOlR",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1561,20 +1613,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-9727e686405be6b8a08e",
-      "loja": "UVLine",
-      "tipo": "promocao",
-      "titulo": "Lançamento Delírios Tropicais",
-      "imagem": "https://cdn.lomadee.com.br/offer/1fe175e0-910b-4032-a51e-05a6fabb8425/banners/960x1200.png",
-      "link": "https://lmdee.link/4kV8wpWgSdkr",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-86233e204d5ef9f6d91e",
       "loja": "Amakha Paris",
       "tipo": "promocao",
@@ -1645,15 +1683,15 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-14e31260efbc1bfc4ced",
+      "id": "lc-3c55ff6613db21589bfc",
       "loja": "Kidy Calçados",
-      "tipo": "cupom",
-      "titulo": "CRIANCAKIDY",
-      "imagem": "",
-      "link": "https://lmdee.link/ffYOlSCTz6DW",
+      "tipo": "promocao",
+      "titulo": "Lançamento Rebecca Bonbon",
+      "imagem": "https://cdn.lomadee.com.br/offer/20551a3f-6d67-4c0a-911d-0760296c8cab/banners/ChatGPT%20Image%202%20de%20out.%20de%202026%2C%2014_15_15.png",
+      "link": "https://lmdee.link/c7Jp0CtiBhb7",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "CRIANCAKIDY",
+      "cupom": null,
       "validade": null,
       "descricao": "",
       "origem": "Lomadee"
@@ -1729,20 +1767,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-97a2ffd1442fed8090cf",
-      "loja": "UVLine",
-      "tipo": "promocao",
-      "titulo": "Sale com até 50%OFF",
-      "imagem": "https://cdn.lomadee.com.br/offer/a7edd9d1-d74f-474c-bee4-58509f72b180/banners/960x1200.png",
-      "link": "https://lmdee.link/l8AoehEwfDn1",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-404433c88d57f1654651",
       "loja": "Amakha Paris",
       "tipo": "promocao",
@@ -1782,6 +1806,20 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Vix 12000 BTU/h Frio AS-12CR2SLEDK02 – 220 Volts     Com o Ar Condicionado Split Vix 12000 BTU/h Frio AS-12CR2SLEDK02 desfrute de um conforto excepcional em seu espaço, com a eficiência energética e",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-14e31260efbc1bfc4ced",
+      "loja": "Kidy Calçados",
+      "tipo": "cupom",
+      "titulo": "CRIANCAKIDY",
+      "imagem": "",
+      "link": "https://lmdee.link/ffYOlSCTz6DW",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "CRIANCAKIDY",
+      "validade": null,
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2065,20 +2103,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-7b606ea2d611fe734ddf",
-      "loja": "Sawary",
-      "tipo": "promocao",
-      "titulo": "15% Off App",
-      "imagem": "",
-      "link": "https://lmdee.link/cPlZGaqWR06b",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-aeb70be9f1bbb2ac1ac4",
       "loja": "Soulier",
       "tipo": "promocao",
@@ -2132,34 +2156,6 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Hi Wall Philco Eco Inverter18000 BTU/h Frio Monofásico PAC18000IFM15 – 220 Volts    O  Ar Condicionado Split Hi Wall Philco Eco Inverter 18000 BTU/h Frio Monofásico PAC18000IFM15   oferece uma série",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-7debafde9fa1ab2ee61a",
-      "loja": "Mundo Vem",
-      "tipo": "promocao",
-      "titulo": "[CATEGORIA] Linha Unique",
-      "imagem": "https://cdn.lomadee.com.br/offer/1b6ffbe1-c35d-43d7-b960-4c7cf149bd2c/banners/750x1351%20%284%29.jpg",
-      "link": "https://lmdee.link/UkZUD7pXLtJ8",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-5ecb3a5ac2c55b03c61a",
-      "loja": "Sawary",
-      "tipo": "promocao",
-      "titulo": "Sawary Festivais",
-      "imagem": "",
-      "link": "https://lmdee.link/wru52BMiTDqT",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2768,7 +2764,7 @@
   "status": {
     "integracao": "api_oficial",
     "com_ofertas": 160,
-    "marcas": 130,
+    "marcas": 129,
     "campanhas": 120,
     "produtos": 60,
     "links_solicitados": 45,
