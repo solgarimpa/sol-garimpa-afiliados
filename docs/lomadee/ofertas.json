@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-04T06:01:37+00:00",
+  "atualizado_em": "2026-12-04T14:58:23+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -115,6 +115,10 @@
       "loja": "Walita"
     },
     {
+      "id": "392fe765-2ba9-47b5-8b41-d2540d6c24b2",
+      "loja": "Anhanguera Ferramentas"
+    },
+    {
       "id": "1eb0fb06-b892-473b-89bd-dd4d68fc11f6",
       "loja": "Autoamerica Store"
     },
@@ -125,10 +129,6 @@
     {
       "id": "2c0005fa-a3d6-4062-b0a7-ab9490101e27",
       "loja": "FUNKO"
-    },
-    {
-      "id": "1fcee90e-562e-455c-97a5-6bdd6d60b589",
-      "loja": "Drogaria Rosário"
     },
     {
       "id": "37c43619-9b1b-429f-9c86-e3ca2be3148e",
@@ -199,8 +199,8 @@
       "loja": "UP Kids"
     },
     {
-      "id": "392fe765-2ba9-47b5-8b41-d2540d6c24b2",
-      "loja": "Anhanguera Ferramentas"
+      "id": "79084ddb-bc21-40a1-955e-e19716e16493",
+      "loja": "NutriBullet"
     },
     {
       "id": "4df457ad-c0ca-469d-8608-7bb9620392fa",
@@ -263,10 +263,6 @@
       "loja": "iRobot"
     },
     {
-      "id": "79084ddb-bc21-40a1-955e-e19716e16493",
-      "loja": "NutriBullet"
-    },
-    {
       "id": "83655185-8ee0-4011-a70b-a733a8237ed5",
       "loja": "Sottile Casa"
     },
@@ -305,6 +301,10 @@
     {
       "id": "9aad28fe-dddf-4b4e-81c7-cdfaf5f00ee7",
       "loja": "Ortope"
+    },
+    {
+      "id": "a13dab7d-c16d-4de9-a70a-8181cd7c6e49",
+      "loja": "Colorstone"
     },
     {
       "id": "9f517538-341c-4561-8d23-d5d8f1ab9f93",
@@ -387,8 +387,8 @@
       "loja": "Maria Valentina"
     },
     {
-      "id": "a13dab7d-c16d-4de9-a70a-8181cd7c6e49",
-      "loja": "Colorstone"
+      "id": "c0e3dfb9-f402-4267-940d-ae2c4f06b421",
+      "loja": "Zinco"
     },
     {
       "id": "bbecdd07-33c6-4390-996b-e93e7455d731",
@@ -435,12 +435,12 @@
       "loja": "Malwee"
     },
     {
-      "id": "d855f505-7e26-4961-a182-c2139aeadd2c",
-      "loja": "Drogasmil"
-    },
-    {
       "id": "df3a5d1f-150c-4ce8-9b98-cf85dad06b6d",
       "loja": "Honor"
+    },
+    {
+      "id": "e1d43df5-8c98-4f7a-9f75-e507ecbd649c",
+      "loja": "Dl Comercio E Industria De Produtos Eletronicos Lt"
     },
     {
       "id": "e198615b-4c17-4180-b06f-43376f162714",
@@ -471,6 +471,10 @@
       "loja": "Buddha SPA"
     },
     {
+      "id": "e2c06410-a5e3-47c1-bcb2-d5f65f355c4f",
+      "loja": "Relax Saboaria"
+    },
+    {
       "id": "c7fda3cb-c9e5-4a06-822d-5d687cc56802",
       "loja": "Zupper"
     },
@@ -479,28 +483,36 @@
       "loja": "Candide"
     },
     {
-      "id": "c0e3dfb9-f402-4267-940d-ae2c4f06b421",
-      "loja": "Zinco"
-    },
-    {
-      "id": "e5f81b99-b74b-488f-9fd8-ef44e2c7aa87",
-      "loja": "Webfones"
-    },
-    {
-      "id": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
-      "loja": "Friopeças"
+      "id": "eb6d987f-29a4-41ef-a47f-ae133e736df0",
+      "loja": "Tiktok"
     },
     {
       "id": "f31e32be-c116-4739-85a3-43f85681b237",
       "loja": "Móveis Carraro"
     },
     {
-      "id": "e1d43df5-8c98-4f7a-9f75-e507ecbd649c",
-      "loja": "Dl Comercio E Industria De Produtos Eletronicos Lt"
+      "id": "e556ed73-0e02-421e-9393-860b040bfbb7",
+      "loja": "Prime Video"
+    },
+    {
+      "id": "e5f81b99-b74b-488f-9fd8-ef44e2c7aa87",
+      "loja": "Webfones"
     },
     {
       "id": "ecd9089c-0147-41aa-b974-bdfbf220a3d4",
       "loja": "Catran"
+    },
+    {
+      "id": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+      "loja": "Friopeças"
+    },
+    {
+      "id": "f901efab-f85c-4546-bacc-375795b8c52d",
+      "loja": "Descomplica"
+    },
+    {
+      "id": "efd916a7-faa3-417b-8581-d3afe03e849c",
+      "loja": "Líquido"
     },
     {
       "id": "eea9e7f4-4b3a-4ef1-ab69-c2f550b6bc84",
@@ -509,26 +521,6 @@
     {
       "id": "e783798e-b219-48d6-9855-a7ad62d1d2c6",
       "loja": "Simple Organic"
-    },
-    {
-      "id": "efd916a7-faa3-417b-8581-d3afe03e849c",
-      "loja": "Líquido"
-    },
-    {
-      "id": "e556ed73-0e02-421e-9393-860b040bfbb7",
-      "loja": "Prime Video"
-    },
-    {
-      "id": "e2c06410-a5e3-47c1-bcb2-d5f65f355c4f",
-      "loja": "Relax Saboaria"
-    },
-    {
-      "id": "f901efab-f85c-4546-bacc-375795b8c52d",
-      "loja": "Descomplica"
-    },
-    {
-      "id": "eb6d987f-29a4-41ef-a47f-ae133e736df0",
-      "loja": "Tiktok"
     }
   ],
   "cards": [
@@ -543,6 +535,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": "2026-12-25T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-ce1893aef847da9098fa",
+      "loja": "Anhanguera Ferramentas",
+      "tipo": "promocao",
+      "titulo": "Natal de Ofertas é na Anhanguera Ferramentas",
+      "imagem": "",
+      "link": "https://lmdee.link/DNMky4vXzUdB",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -609,20 +615,6 @@
       "titulo": "Gestação Leve e Tranquila:  Usando técnicas de drenagem linfática, essa massagem estimula a circulação venosa e linfática, ajudando na redução da retenção de líquidos, diminuindo o",
       "imagem": "",
       "link": "https://lmdee.link/Yf0GE0IDhEHa",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-40d34808e7c03159c70f",
-      "loja": "Camisaria Colombo",
-      "tipo": "promocao",
-      "titulo": "OUTELT Camisaria Colombo. Ofertas com até 60% Off, não fique de fora. Aproveite!",
-      "imagem": "https://cdn.lomadee.com.br/offer/81186911-5b17-4394-bb3a-3f6381ea696d/banners/DESKTOP%202035x773.webp",
-      "link": "https://lmdee.link/BsrJSLM5hy5F",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -939,6 +931,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-e8528a90e672ffe2efaf",
+      "loja": "Sem Parar",
+      "tipo": "promocao",
+      "titulo": "FÉRIAS:PLANO ULTRA POR R$1,20 DURANTE 3 MESES",
+      "imagem": "",
+      "link": "https://lmdee.link/u7OqF7nzNya9",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-01T02:59:59.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-3967910dc04897e8cd53",
       "loja": "Shopee",
       "tipo": "promocao",
@@ -1019,6 +1025,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-f6c5bea34d7c09e890bf",
+      "loja": "Vapza Alimentos",
+      "tipo": "cupom",
+      "titulo": "Cupom de 10% de desconto no site todo!",
+      "imagem": "",
+      "link": "https://lmdee.link/0L3uJFpl7WR8",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "LOMADEE10",
+      "validade": "2027-08-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1131,20 +1151,6 @@
       "preco_anterior": null,
       "cupom": "BF50EXTRA",
       "validade": "2026-12-21T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-1bbf502b00cdf0f1dfee",
-      "loja": "Camisaria Colombo",
-      "tipo": "promocao",
-      "titulo": "A Camisa Social certa faz a diferença! 1 por R$ 159,99 ou 2 por R$ 259,99",
-      "imagem": "https://cdn.lomadee.com.br/offer/71e31e7b-4db5-4a7c-893e-0e0a46353152/banners/820x1000px.webp",
-      "link": "https://lmdee.link/F8GKUbartDKT",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1275,6 +1281,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-34e334756c0818d14b3f",
+      "loja": "Sem Parar",
+      "tipo": "cupom",
+      "titulo": "Férias - Plano Ultra: 98% OFF por 3 meses",
+      "imagem": "",
+      "link": "https://lmdee.link/BnQjDq4OwLGD",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "SEMPARAR98OFF",
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-26a3b686ecf203416de6",
       "loja": "Sofá na Caixa",
       "tipo": "promocao",
@@ -1397,20 +1417,6 @@
       "preco_anterior": null,
       "cupom": "BF30",
       "validade": "2026-12-21T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-ae1887d88f97af3b3cc6",
-      "loja": "Camisaria Colombo",
-      "tipo": "promocao",
-      "titulo": "Todas as Jaquetas Puffer De R$ 259,99 por R$ 159,99. E Mais 2 por R$ 259,99",
-      "imagem": "https://cdn.lomadee.com.br/offer/0c5ed31b-51e4-4c74-b56b-3942a7a02733/banners/960x1200.png",
-      "link": "https://lmdee.link/5fmPe5AfVBE2",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2185,20 +2191,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-75107efa3a814c028e5c",
-      "loja": "Sawary",
-      "tipo": "promocao",
-      "titulo": "Sawary Outlet- 15% Off",
-      "imagem": "",
-      "link": "https://lmdee.link/ZUuc8pVIi3Sl",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-7d1b19bfbc53eda51058",
       "loja": "Amakha Paris",
       "tipo": "promocao",
@@ -2776,7 +2768,7 @@
   "status": {
     "integracao": "api_oficial",
     "com_ofertas": 160,
-    "marcas": 132,
+    "marcas": 130,
     "campanhas": 120,
     "produtos": 60,
     "links_solicitados": 45,
