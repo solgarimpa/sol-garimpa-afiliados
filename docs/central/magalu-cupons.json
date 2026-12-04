@@ -1,9 +1,9 @@
 {
   "market": "magalu",
   "name": "Magalu",
-  "generatedAt": "2026-12-03T16:01:10+00:00",
+  "generatedAt": "2026-12-04T08:55:03+00:00",
   "refreshMinutes": 30,
-  "count": 44,
+  "count": 39,
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -15,72 +15,13 @@
       "quantidade": 41
     },
     "WorkerExistente": {
-      "ok": true,
-      "quantidade": 5
+      "ok": false,
+      "quantidade": 0,
+      "erro": "Worker sem cupons no formato esperado"
     }
   },
   "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
   "coupons": [
-    {
-      "title": "Cupom Magalu - R$25 OFF acima de R$125",
-      "couponCode": "TEMGOLDENOVO",
-      "discountText": "R$ 25 OFF",
-      "description": "Cupom magalu",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Magalu",
-      "publishedAt": "2026-12-03T01:40:08.682Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "(APP) Cupom Magalu oferece R$ 15 OFF em R$ 80",
-      "couponCode": "GOLACO1",
-      "discountText": "R$ 15 OFF",
-      "description": "Pedido mínimo R$ 80",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Magalu",
-      "publishedAt": "2026-12-03T00:58:55.258Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "[Whatsapp] Cupom Magalu R$40 OFF em R$100 comprando pelo Zap da Lu",
-      "couponCode": "CUPOMLU40",
-      "discountText": "R$ 40 OFF",
-      "description": "Mais um cupom de R$40 pra usar no whatsapp da Magalu ✅ SÓ FUNCIONA PELO WHATSAPP, NÃO APLICA NO APP OU SITE! Clique em \"Ir pra loja\" para ir para o whatsapp, lá adicione um produto de R$90 o",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Magalu",
-      "publishedAt": "2026-12-02T22:17:02.080Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "R$20 off acima de R$50 no WhatsApp da Magalu.",
-      "couponCode": "CUPOMLU20",
-      "discountText": "R$ 20 OFF",
-      "description": "20 reais off usando no WhatsApp da Magalu",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Magalu",
-      "publishedAt": "2026-12-02T22:08:31.427Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "(Whatsapp) Cupom Magalu oferece R$ 40 OFF em R$ 100",
-      "couponCode": "CUPOMBEMVINDOZAP",
-      "discountText": "R$ 40 OFF",
-      "description": "compra deve ser feita pelo whatsapp oficial magalu - ­­­­­­­­­­­­­­­clique aqui",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Magalu",
-      "publishedAt": "2026-12-02T21:37:26.063Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
-      "status": "listed"
-    },
     {
       "title": "Cupom Magazine Luiza que funciona!",
       "couponCode": "MAGAZINE",
@@ -90,7 +31,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -102,7 +43,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -114,7 +55,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -126,7 +67,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -138,7 +79,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -150,7 +91,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -162,7 +103,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -174,7 +115,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -186,7 +127,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -198,7 +139,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -210,7 +151,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -222,7 +163,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -234,7 +175,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -246,7 +187,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -258,7 +199,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -270,7 +211,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -282,7 +223,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -294,7 +235,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -306,7 +247,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Ganhe 11% de desconto aplicando cupom Magazine Luiza",
+      "couponCode": "",
+      "discountText": "11% OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -318,19 +271,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Magazine Luiza com desconto de 11%",
-      "couponCode": "",
-      "discountText": "11% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -342,7 +283,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -354,7 +295,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -366,7 +307,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -378,7 +319,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -390,7 +331,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -402,7 +343,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -414,7 +355,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -426,7 +367,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -438,7 +379,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -450,7 +391,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -462,7 +403,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -474,7 +415,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -486,7 +427,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -498,7 +439,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -510,7 +451,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -522,7 +463,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -534,7 +475,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     },
     {
@@ -546,7 +487,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-magazine-luiza",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:01:10+00:00",
+      "observedAt": "2026-12-04T08:55:03+00:00",
       "status": "listed"
     }
   ]
