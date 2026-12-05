@@ -1,9 +1,9 @@
 {
   "market": "mercado-livre",
   "name": "Mercado Livre",
-  "generatedAt": "2026-12-05T08:52:39+00:00",
+  "generatedAt": "2026-12-05T17:50:29+00:00",
   "refreshMinutes": 30,
-  "count": 45,
+  "count": 43,
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -16,11 +16,35 @@
     },
     "WorkerExistente": {
       "ok": true,
-      "quantidade": 6
+      "quantidade": 4
     }
   },
   "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
   "coupons": [
+    {
+      "title": "Cupom Mercado Livre oferece 15% OFF, máximo R$ 30, em R$ 129 em Perfumes",
+      "couponCode": "MELIDK",
+      "discountText": "15% OFF",
+      "description": "Consulte as regras e a validade do cupom diretamente na loja.",
+      "sources": [],
+      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
+      "publishedAt": "2026-12-05T16:00:37.273Z",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T17:50:29+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Cupom Mercado Livre 8% OFF acima de R$ 199 (limitado a R$ 100 OFF) em Tech",
+      "couponCode": "LARCONECTADO",
+      "discountText": "8% OFF",
+      "description": "8% OFF (com desconto máximo de R$ 100) Em compras a partir de R$ 199 Válido para produtos selecionados da categoria Válido somente em 05/12/2026",
+      "sources": [],
+      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T17:50:29+00:00",
+      "status": "listed"
+    },
     {
       "title": "Cupom Mercado Livre 15% OFF (limitado a R$ 500 OFF)",
       "couponCode": "LEVEAGORA15",
@@ -30,7 +54,7 @@
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
       "publishedAt": "2026-12-05T03:00:00.000Z",
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -42,55 +66,7 @@
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
       "publishedAt": "2026-12-05T03:00:00.000Z",
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Mercado Livre: 25% OFF em produtos selecionados",
-      "couponCode": "SOECONOMIA25",
-      "discountText": "25% OFF",
-      "description": "Produtos elegíveis com 25% OFF em compras a partir de R$1, desconto máximo de R$500. Enquanto durarem os estoques",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
-      "publishedAt": "2026-12-04T16:37:41.614Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Mercado Livre: 22% OFF em produtos selecionados",
-      "couponCode": "DESCONTODOML22",
-      "discountText": "22% OFF",
-      "description": "Produtos selecionados com 22% OFF em compras a partir de R$1, com desconto máximo de R$500",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
-      "publishedAt": "2026-12-04T16:36:39.433Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Mercado Livre: 30% OFF em produtos selecionados",
-      "couponCode": "PEGAESSA30",
-      "discountText": "30% OFF",
-      "description": "Produtos selecionados com 30% OFF em compras a partir de R$1, com desconto máximo de R$500",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
-      "publishedAt": "2026-12-04T16:35:43.984Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Mercado Livre: 30% OFF em produtos selecionados",
-      "couponCode": "OFFPRAVC30",
-      "discountText": "30% OFF",
-      "description": "Produtos selecionados com 30% OFF em compras a partir de R$1, com desconto máximo de R$500",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
-      "publishedAt": "2026-12-04T16:34:48.646Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -102,7 +78,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -114,7 +90,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -126,7 +102,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -138,7 +114,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -150,7 +126,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -162,7 +138,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -174,7 +150,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -186,7 +162,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -198,7 +174,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -210,7 +186,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -222,7 +198,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -234,7 +210,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -246,7 +222,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -258,7 +234,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -270,7 +246,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -282,7 +258,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -294,7 +270,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -306,7 +282,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -318,7 +294,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -330,7 +306,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -342,7 +318,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -354,7 +330,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -366,7 +342,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -378,7 +354,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -390,7 +366,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -402,7 +378,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -414,7 +390,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -426,7 +402,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -438,7 +414,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -450,7 +426,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -462,7 +438,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -474,7 +450,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -486,7 +462,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -498,7 +474,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -510,7 +486,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -522,7 +498,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -534,7 +510,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -546,7 +522,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     },
     {
@@ -558,7 +534,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-05T08:52:39+00:00",
+      "observedAt": "2026-12-05T17:50:29+00:00",
       "status": "listed"
     }
   ]
