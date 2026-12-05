@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-04T22:33:48+00:00",
+  "atualizado_em": "2026-12-05T04:26:01+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -1165,20 +1165,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-9e83cec89d8c9966fe8c",
-      "loja": "Amoedo",
-      "tipo": "promocao",
-      "titulo": "Sexta da Reforma! Tudo para sua obra render mais!",
-      "imagem": "https://cdn.lomadee.com.br/offer/608e3c0a-e6cf-4c2b-b33d-e40de601dbc4/banners/Banner%20image%20%2819%29.png",
-      "link": "https://lmdee.link/CZQPfnbbMZ6M",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-05T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-69e93f9fa4b37ebc5987",
       "loja": "Autoamerica Store",
       "tipo": "cupom",
@@ -1413,6 +1399,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": "2027-01-01T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-a2f9c4c6fac2f6d82db0",
+      "loja": "UVLine",
+      "tipo": "promocao",
+      "titulo": "Nova coleção Natureza que inspira.",
+      "imagem": "https://cdn.lomadee.com.br/offer/43743831-8b50-4afa-a814-849bac9f475b/banners/960x1200.png",
+      "link": "https://lmdee.link/L8p4kFwmO7k0",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
