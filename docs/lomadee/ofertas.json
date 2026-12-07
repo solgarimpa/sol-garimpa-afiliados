@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-07T02:37:54+00:00",
+  "atualizado_em": "2026-12-07T13:42:32+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -815,6 +815,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-ca5f2b45ef2a0c3e09dc",
+      "loja": "Multimóveis",
+      "tipo": "promocao",
+      "titulo": "Cozinha Milano Vanilla",
+      "imagem": "https://cdn.lomadee.com.br/offer/910f5637-56cc-41e1-8790-ed2ffa399d1f/banners/Image%20%2848%29.jpg",
+      "link": "https://lmdee.link/vAVv0W3Cq1DP",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-31T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-065dfa512d13ef003ea0",
       "loja": "Mundo Vem",
       "tipo": "promocao",
@@ -885,16 +899,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-51a99b87b53e1b703044",
+      "id": "lc-cffe311a822b683f30a6",
       "loja": "PromoFarma",
       "tipo": "promocao",
-      "titulo": "Fim de ano é na Promo !! Seleção imperdível de produtos com até 40% off",
-      "imagem": "https://cdn.lomadee.com.br/offer/6144574f-f7b7-468f-84c0-2caa44aafc9d/banners/imagem%20-%202026-12-04T113557.141.png",
-      "link": "https://lmdee.link/LJN7SOixtNjj",
+      "titulo": "Festival Baby, produtos com até 20% de desconto e com destaque nas fraldas pampers por R$ 79,90",
+      "imagem": "https://cdn.lomadee.com.br/offer/6d22b050-9ace-45bf-bc5c-7af69b93a2b5/banners/imagem%20-%202026-12-07T102104.352.png",
+      "link": "https://lmdee.link/FbHjHHKbs7Ez",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-01T02:30:00.000Z",
+      "validade": "2026-12-09T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -997,16 +1011,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-f6c5bea34d7c09e890bf",
+      "id": "lc-715fd1fb12d2a211fe00",
       "loja": "Vapza Alimentos",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto no site todo!",
-      "imagem": "",
-      "link": "https://lmdee.link/0L3uJFpl7WR8",
+      "tipo": "promocao",
+      "titulo": "Natal Sem Perrengue - 15% OFF em produtos para a Ceia!",
+      "imagem": "https://cdn.lomadee.com.br/offer/429ce8e7-af95-4955-beb6-438c93031ded/banners/NATAL-SEM-PERRENGUE---1920-X-600.png",
+      "link": "https://lmdee.link/nM0rNhqgVwNB",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "LOMADEE10",
-      "validade": "2027-08-01T02:59:59.000Z",
+      "cupom": null,
+      "validade": "2027-01-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1123,20 +1137,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-40d34808e7c03159c70f",
-      "loja": "Camisaria Colombo",
-      "tipo": "promocao",
-      "titulo": "OUTELT Camisaria Colombo. Ofertas com até 60% Off, não fique de fora. Aproveite!",
-      "imagem": "https://cdn.lomadee.com.br/offer/81186911-5b17-4394-bb3a-3f6381ea696d/banners/DESKTOP%202035x773.webp",
-      "link": "https://lmdee.link/BsrJSLM5hy5F",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-15de72c6afc4694268e6",
       "loja": "Coza",
       "tipo": "cupom",
@@ -1207,6 +1207,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-97a593f9a9694f55c23b",
+      "loja": "Multimóveis",
+      "tipo": "promocao",
+      "titulo": "Dia de desconto Multi",
+      "imagem": "https://cdn.lomadee.com.br/offer/45fc8ed8-5f08-4d1d-ab53-647f666df70c/banners/Image%20%2846%29.jpg",
+      "link": "https://lmdee.link/CLUgqEHMTmBt",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-08T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-88db0c926054a9af9da1",
       "loja": "Mundo Vem",
       "tipo": "promocao",
@@ -1231,6 +1245,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-51a99b87b53e1b703044",
+      "loja": "PromoFarma",
+      "tipo": "promocao",
+      "titulo": "Fim de ano é na Promo !! Seleção imperdível de produtos com até 40% off",
+      "imagem": "https://cdn.lomadee.com.br/offer/6144574f-f7b7-468f-84c0-2caa44aafc9d/banners/imagem%20-%202026-12-04T113557.141.png",
+      "link": "https://lmdee.link/LJN7SOixtNjj",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1319,6 +1347,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-4a2160dd8ea589ab15a3",
+      "loja": "Vapza Alimentos",
+      "tipo": "promocao",
+      "titulo": "Ressaca Black Friday - Kits com até 30% OFF",
+      "imagem": "https://cdn.lomadee.com.br/offer/69f19869-5c0f-4336-a2f6-3c6796fc1b97/banners/Ressaca%20Black%20Friday%20%281%29.png",
+      "link": "https://lmdee.link/EEWgAbm4BDAu",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-16T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-5f147fca1f2f59c516a2",
       "loja": "Zupper",
       "tipo": "cupom",
@@ -1371,20 +1413,6 @@
       "preco_anterior": null,
       "cupom": "BF30",
       "validade": "2026-12-21T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-1bbf502b00cdf0f1dfee",
-      "loja": "Camisaria Colombo",
-      "tipo": "promocao",
-      "titulo": "A Camisa Social certa faz a diferença! 1 por R$ 159,99 ou 2 por R$ 259,99",
-      "imagem": "https://cdn.lomadee.com.br/offer/71e31e7b-4db5-4a7c-893e-0e0a46353152/banners/820x1000px.webp",
-      "link": "https://lmdee.link/F8GKUbartDKT",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1543,6 +1571,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-f6c5bea34d7c09e890bf",
+      "loja": "Vapza Alimentos",
+      "tipo": "cupom",
+      "titulo": "Cupom de 10% de desconto no site todo!",
+      "imagem": "",
+      "link": "https://lmdee.link/0L3uJFpl7WR8",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "LOMADEE10",
+      "validade": "2027-08-01T02:59:59.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-86233e204d5ef9f6d91e",
       "loja": "Amakha Paris",
       "tipo": "promocao",
@@ -1567,20 +1609,6 @@
       "preco_anterior": null,
       "cupom": "BF25",
       "validade": "2026-12-21T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-ae1887d88f97af3b3cc6",
-      "loja": "Camisaria Colombo",
-      "tipo": "promocao",
-      "titulo": "Todas as Jaquetas Puffer De R$ 259,99 por R$ 159,99. E Mais 2 por R$ 259,99",
-      "imagem": "https://cdn.lomadee.com.br/offer/0c5ed31b-51e4-4c74-b56b-3942a7a02733/banners/960x1200.png",
-      "link": "https://lmdee.link/5fmPe5AfVBE2",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2187,20 +2215,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-75107efa3a814c028e5c",
-      "loja": "Sawary",
-      "tipo": "promocao",
-      "titulo": "Sawary Outlet- 15% Off",
-      "imagem": "",
-      "link": "https://lmdee.link/ZUuc8pVIi3Sl",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-7d1b19bfbc53eda51058",
       "loja": "Amakha Paris",
       "tipo": "promocao",
@@ -2226,20 +2240,6 @@
       "cupom": null,
       "validade": null,
       "descricao": "Cervejeira Imbera 453 Litros Porta de Vidro CCV315 127V     Máxima performance para o seu estabelecimento  A Cervejeira Imbera 453 Litros Porta de Vidro CCV315 foi desenvolvida para quem precisa de máxima performance na ",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-71ed64bcf6e1ffe11ea9",
-      "loja": "Sawary",
-      "tipo": "promocao",
-      "titulo": "Básicos Sawary",
-      "imagem": "",
-      "link": "https://lmdee.link/uNZ4I1Ri0Z47",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
       "origem": "Lomadee"
     },
     {
