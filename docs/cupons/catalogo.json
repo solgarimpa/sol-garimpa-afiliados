@@ -1,13 +1,13 @@
 {
   "titulo": "Os melhores cupons de Desconto atualizados",
-  "atualizado_em": "2026-12-07T14:17:22.421497Z",
-  "total": 267,
-  "total_cupons": 123,
-  "total_promocoes": 144,
+  "atualizado_em": "2026-12-08T03:40:13.338395Z",
+  "total": 266,
+  "total_cupons": 126,
+  "total_promocoes": 140,
   "fontes": {
-    "Awin": 126,
+    "Awin": 122,
     "Rakuten": 107,
-    "Lomadee": 34
+    "Lomadee": 37
   },
   "ofertas": [
     {
@@ -1151,6 +1151,18 @@
       "rede": "Rakuten"
     },
     {
+      "id": "c041e22610d6ba9d19",
+      "loja": "Lojão dos Esportes",
+      "tipo": "cupom",
+      "titulo": "Cupom de 15% de desconto em todo o site",
+      "descricao": "",
+      "termos": "",
+      "cupom": "LOMADEE10",
+      "validade": null,
+      "link": "https://lmdee.link/SQ995ufDCLn9",
+      "rede": "Lomadee"
+    },
+    {
       "id": "3b10743ee4404d2ee9",
       "loja": "Líquido",
       "tipo": "cupom",
@@ -1172,6 +1184,18 @@
       "cupom": "LOMADEE15",
       "validade": null,
       "link": "https://lmdee.link/haKYLZYmzPPR",
+      "rede": "Lomadee"
+    },
+    {
+      "id": "92cde5e31367039e9c",
+      "loja": "Malwee",
+      "tipo": "cupom",
+      "titulo": "Data Dupla - 20% OFF em todo site no 12.12 da Malwee",
+      "descricao": "",
+      "termos": "",
+      "cupom": "12DO12",
+      "validade": "2026-12-13T02:30:00Z",
+      "link": "https://lmdee.link/fLkzWf4WqsMg",
       "rede": "Lomadee"
     },
     {
@@ -1292,6 +1316,18 @@
       "cupom": "SEMPARAR98OFF",
       "validade": null,
       "link": "https://lmdee.link/BnQjDq4OwLGD",
+      "rede": "Lomadee"
+    },
+    {
+      "id": "d75c4445f85a6e0482",
+      "loja": "Shopee",
+      "tipo": "cupom",
+      "titulo": "20% OFF a partir de R$25 desconto máx. R$5",
+      "descricao": "",
+      "termos": "",
+      "cupom": "LOMADEE05PB",
+      "validade": "2026-12-31T02:30:00Z",
+      "link": "https://lmdee.link/DQfcY8vyfmte",
       "rede": "Lomadee"
     },
     {
@@ -1847,78 +1883,6 @@
       "rede": "Awin"
     },
     {
-      "id": "b58fd84cab1251bc60",
-      "loja": "Farmácias Indiana BR",
-      "tipo": "promocao",
-      "titulo": "SEMANA DO PAGAMENTO - Dermocosméticos",
-      "descricao": "SEMANA DO PAGAMENTO - Dermocosméticos",
-      "termos": ".",
-      "cupom": "",
-      "validade": "2026-12-08T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fdermocosmeticos%3Forder%3DOrderByTopSaleDESC",
-      "rede": "Awin"
-    },
-    {
-      "id": "999e384e3f078b0e3e",
-      "loja": "Farmácias Indiana BR",
-      "tipo": "promocao",
-      "titulo": "SEMANA DO PAGAMENTO - Higiene Pessoal",
-      "descricao": "SEMANA DO PAGAMENTO - Higiene Pessoal",
-      "termos": ".",
-      "cupom": "",
-      "validade": "2026-12-08T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fhigiene-pessoal%3Forder%3DOrderByTopSaleDESC",
-      "rede": "Awin"
-    },
-    {
-      "id": "3a3e7f29ac5f4b5fc3",
-      "loja": "Farmácias Indiana BR",
-      "tipo": "promocao",
-      "titulo": "SEMANA DO PAGAMENTO - Mamãe e Bebê",
-      "descricao": "SEMANA DO PAGAMENTO - Mamãe e Bebê",
-      "termos": ".",
-      "cupom": "",
-      "validade": "2026-12-08T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fmamae-e-bebe%3Forder%3DOrderByTopSaleDESC",
-      "rede": "Awin"
-    },
-    {
-      "id": "16d498b0ae97fbf38d",
-      "loja": "Farmácias Indiana BR",
-      "tipo": "promocao",
-      "titulo": "SEMANA DO PAGAMENTO - Nutrição Esportiva",
-      "descricao": "SEMANA DO PAGAMENTO - Nutrição Esportiva",
-      "termos": ".",
-      "cupom": "",
-      "validade": "2026-12-08T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fsaude%2Fnutricao-esportiva%3Forder%3DOrderByTopSaleDESC",
-      "rede": "Awin"
-    },
-    {
-      "id": "ec9a7f0d061d0eb956",
-      "loja": "Farmácias Indiana BR",
-      "tipo": "promocao",
-      "titulo": "SEMANA DO PAGAMENTO - Troca de Fraldas",
-      "descricao": "SEMANA DO PAGAMENTO - Troca de Fraldas",
-      "termos": ".",
-      "cupom": "",
-      "validade": "2026-12-08T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fmamae-e-bebe%2Ftroca-de-fraldas%3Forder%3DOrderByTopSaleDESC",
-      "rede": "Awin"
-    },
-    {
-      "id": "557ebc033bcc450ff0",
-      "loja": "Farmácias Indiana BR",
-      "tipo": "promocao",
-      "titulo": "SEMANA DO PAGAMENTO - Vitaminas e Minerais",
-      "descricao": "SEMANA DO PAGAMENTO - Vitaminas e Minerais",
-      "termos": ".",
-      "cupom": "",
-      "validade": "2026-12-08T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fmedicamentos%2Fvitaminas-e-minerais%3Forder%3DOrderByTopSaleDESC",
-      "rede": "Awin"
-    },
-    {
       "id": "81867cf44a6411c5d6",
       "loja": "Farmácias Indiana BR",
       "tipo": "promocao",
@@ -2085,18 +2049,6 @@
       "validade": "2027-01-01T01:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.213&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "61e1e4cccbef8fa39a",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Campanha 12 do 12 - Ofertas Especiais",
-      "descricao": "Campanha 12 do 12 - Ofertas Especiais",
-      "termos": ".",
-      "cupom": "",
-      "validade": "2026-12-08T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fofertas%2F12do12",
-      "rede": "Awin"
     },
     {
       "id": "7771bf420ad72a1961",
@@ -2623,7 +2575,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-10-09T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.3&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.4&type=4",
       "rede": "Rakuten"
     },
     {
@@ -2709,6 +2661,42 @@
       "validade": "2030-11-07T23:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1822618.2223&type=3&subid=0",
       "rede": "Rakuten"
+    },
+    {
+      "id": "501fc8ea24dd9c7bfb",
+      "loja": "Oceane BR",
+      "tipo": "promocao",
+      "titulo": "Natal OCN | Batalha de chaveiros (esponja + puppy)",
+      "descricao": "Natal OCN | Batalha de chaveiros (esponja + puppy)",
+      "termos": ".",
+      "cupom": "",
+      "validade": "2026-12-12T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=127159&awinaffid=3110826&ued=https%3A%2F%2Fwww.oceane.com.br%2Fganhe-brinde-oceane",
+      "rede": "Awin"
+    },
+    {
+      "id": "883f022972f0e90fdc",
+      "loja": "Oceane BR",
+      "tipo": "promocao",
+      "titulo": "Natal OCN | O Presente perfeito está aqui | Kits a partir de R$49.90 + sacola de presente R$1",
+      "descricao": "Natal OCN | O Presente perfeito está aqui | Kits a partir de R$49.90 + sacola de presente R$1",
+      "termos": ".",
+      "cupom": "",
+      "validade": "2026-12-22T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=127159&awinaffid=3110826&ued=https%3A%2F%2Fwww.oceane.com.br%2Fkits-de-natal",
+      "rede": "Awin"
+    },
+    {
+      "id": "f304f4c20795c39141",
+      "loja": "Oceane BR",
+      "tipo": "promocao",
+      "titulo": "SCROLL | Presentes para quem ama make | a partir de R$55.90",
+      "descricao": "SCROLL | Presentes para quem ama make | a partir de R$55.90",
+      "termos": ".",
+      "cupom": "",
+      "validade": "2026-12-15T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=127159&awinaffid=3110826&ued=https%3A%2F%2Fwww.oceane.com.br%2Fpresente-oceane",
+      "rede": "Awin"
     },
     {
       "id": "0002c74fd79aac75b4",
@@ -2815,7 +2803,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-06-09T03:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1752486.819&type=3&subid=0",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1752486.818&type=3&subid=0",
       "rede": "Rakuten"
     },
     {
@@ -2875,7 +2863,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-04-08T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.370&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.363&type=4",
       "rede": "Rakuten"
     },
     {
