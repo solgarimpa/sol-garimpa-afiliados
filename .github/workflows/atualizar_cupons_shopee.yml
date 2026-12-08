@@ -45,25 +45,35 @@ jobs:
       - name: Instalar leitor de paginas publicas
         run: python -m pip install --disable-pip-version-check requests beautifulsoup4
 
-      - name: Validar codigos e promocoes sem credenciais
-        run: python -m unittest discover -s tests -p 'test_cupons_integridade.py' -v
-
-      - name: Coletar 7 lojas com iFood Pelando Cuponomia Meliuz Seletronic
-        run: python scripts/sync_cupons_marketplaces.py
-
-      - name: Salvar dados e sincronizar branch
+      - name: Coletar e publicar dados com repeticao segura
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/central/*-cupons.json
-          if ! git diff --cached --quiet; then
+          for attempt in 1 2 3 4 5; do
+            echo "Coleta sobre a branch atual: tentativa ${attempt}/5"
+            git fetch origin main
+            # Checkout descartavel do runner; nao altera a branch remota.
+            git reset --hard origin/main
+            python -m unittest discover -s tests -p 'test_cupons_integridade.py' -v
+            python scripts/sync_cupons_marketplaces.py
+            git add -- docs/central/{aliexpress,amazon,ifood,magalu,mercado-livre,shein,shopee}-cupons.json
+            if git diff --cached --quiet; then
+              echo "Nenhuma alteracao nos cupons"
+              exit 0
+            fi
             git commit -m "Sincronizar cupons de 7 lojas de fontes publicas"
-            bash scripts/git_push_retry.sh main
-          else
-            echo "Nenhuma alteracao nos cupons"
-          fi
-          git fetch origin main
-          git merge --ff-only origin/main
+            if git push origin HEAD:main; then
+              echo "Dados publicados com sucesso"
+              exit 0
+            fi
+            # Recoleta a partir do estado remoto mais recente, sem rebase
+            # de JSON gerado, sem sobrescrever commits e sem force push.
+            sleep "$((attempt * 3))"
+          done
+          echo "::error::Nao foi possivel publicar os cupons apos 5 tentativas"
+          exit 1
 
   publicar:
     needs: atualizar
