@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-09T01:54:49+00:00",
+  "atualizado_em": "2026-12-09T14:59:26+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -719,6 +719,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-e063bd05804d2a66bf7a",
+      "loja": "Itatiaia",
+      "tipo": "promocao",
+      "titulo": "Lista de Móveis com comissão especial até o dia 31/12",
+      "imagem": "",
+      "link": "https://lmdee.link/JLB9W97NpmRz",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-01T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-3c392da71569e8c2923a",
       "loja": "Kidy Calçados",
       "tipo": "cupom",
@@ -1237,20 +1251,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-4e0ab32dd3c75dd0eb02",
-      "loja": "Lojas REDE",
-      "tipo": "promocao",
-      "titulo": "Ofertas Melhores do ano 07-12",
-      "imagem": "",
-      "link": "https://lmdee.link/8vGK1tsgl0BO",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-09T02:00:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-ff5edf6ecfb6adda02d8",
       "loja": "Malwee",
       "tipo": "promocao",
@@ -1321,16 +1321,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-cffe311a822b683f30a6",
+      "id": "lc-51a99b87b53e1b703044",
       "loja": "PromoFarma",
       "tipo": "promocao",
-      "titulo": "Festival Baby, produtos com até 20% de desconto e com destaque nas fraldas pampers por R$ 79,90",
-      "imagem": "https://cdn.lomadee.com.br/offer/6d22b050-9ace-45bf-bc5c-7af69b93a2b5/banners/imagem%20-%202026-12-07T102104.352.png",
-      "link": "https://lmdee.link/FbHjHHKbs7Ez",
+      "titulo": "Fim de ano é na Promo !! Seleção imperdível de produtos com até 40% off",
+      "imagem": "https://cdn.lomadee.com.br/offer/6144574f-f7b7-468f-84c0-2caa44aafc9d/banners/imagem%20-%202026-12-04T113557.141.png",
+      "link": "https://lmdee.link/LJN7SOixtNjj",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2026-12-09T02:30:00.000Z",
+      "validade": "2027-01-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1569,20 +1569,6 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-51a99b87b53e1b703044",
-      "loja": "PromoFarma",
-      "tipo": "promocao",
-      "titulo": "Fim de ano é na Promo !! Seleção imperdível de produtos com até 40% off",
-      "imagem": "https://cdn.lomadee.com.br/offer/6144574f-f7b7-468f-84c0-2caa44aafc9d/banners/imagem%20-%202026-12-04T113557.141.png",
-      "link": "https://lmdee.link/LJN7SOixtNjj",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2027-01-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2004,6 +1990,20 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Hi Wall Philco Eco Inverter18000 BTU/h Frio Monofásico PAC18000IFM15 – 220 Volts    O  Ar Condicionado Split Hi Wall Philco Eco Inverter 18000 BTU/h Frio Monofásico PAC18000IFM15   oferece uma série",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-5ea1d375de1de967ed7a",
+      "loja": "Sawary",
+      "tipo": "promocao",
+      "titulo": "Festival de Balloons",
+      "imagem": "",
+      "link": "https://lmdee.link/xR5PUlevjkkp",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2663,11 +2663,25 @@
       "validade": null,
       "descricao": "Ar Condicionado Split Inverter LG 18.000 Btus Artcool Quente e Frio 220V S3-W18KLR7A     Marca Líder com produtos Premium  O    Ar Condicionado Split Inverter    LG Artcool 18.000 BTU/h Quente e Frio (S3-W18KLR7A) – 220 ",
       "origem": "Lomadee"
+    },
+    {
+      "id": "lp-9d85318ffd04507321af",
+      "loja": "Friopeças",
+      "tipo": "produto",
+      "titulo": "Ar Condicionado Split Inverter Midea 18000Btus Xtreme Save Connect Quente e Frio 42MGVQI18M5 – 220V",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/232072/Kit.jpg?v=638987424578430000",
+      "link": "https://lmdee.link/Ww4jx5GtvtcI",
+      "preco": 50.48,
+      "preco_anterior": 67.08,
+      "cupom": null,
+      "validade": null,
+      "descricao": "Ar Condicionado Split Inverter 18.000 Btus Midea Xtreme Save Connect Quente e Frio 220V 42MGVQI18M5     Conforto inteligente e eficiência o ano todo  O   Ar Condicionado Split Inverter   Springer Midea Xtreme Save Connec",
+      "origem": "Lomadee"
     }
   ],
   "status": {
     "integracao": "api_oficial",
-    "com_ofertas": 154,
+    "com_ofertas": 155,
     "marcas": 126,
     "campanhas": 120,
     "produtos": 60,
