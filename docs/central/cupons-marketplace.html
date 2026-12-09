@@ -92,6 +92,7 @@ document.title="Cupons "+atual.nome+" | Sol Garimpa";
 const JSON_URL="https://solgarimpa.github.io/sol-garimpa-afiliados/central/"+escolhido+"-cupons.json";
 const LINK_LOJA=atual.link;
 const IDADE_MAXIMA_MS=90*60*1000;
+const CONTINGENCIA_MS=24*60*60*1000;
 const RAW_JSON_URL="https://raw.githubusercontent.com/solgarimpa/sol-garimpa-afiliados/main/docs/central/"+escolhido+"-cupons.json";
 const PRIORITARIA=["mercado-livre","shopee"].includes(escolhido);
 const el=id=>document.getElementById(id);
@@ -179,9 +180,9 @@ function desenhar(){
 }
 // Mercado Livre e Shopee: contingencia com fonte existente e data real.
 async function marketplaceAoVivo(){
-  if(!PRIORITARIA)return false;
+  
   try{
-    const url="https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja="+encodeURIComponent(atual.nome);
+    const url=escolhido==="shein"?"https://sol-garimpa-shein-cupons.contato-solgarimpa.workers.dev/?loja=Shein":"https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja="+encodeURIComponent(atual.nome);
     const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),12000);
     let bruto;
     try{
@@ -235,15 +236,9 @@ async function atualizar(){
   if(carregando)return;
   carregando=true;
   try{
-    let catalogo=null;
+    const resultados=await Promise.allSettled([lerCatalogo(JSON_URL),lerCatalogo(RAW_JSON_URL)]);
+    const catalogo=resultados.filter(r=>r.status==="fulfilled").map(r=>r.value).sort((a,b)=>b.data-a.data)[0]||null;
     const recente=x=>x&&Date.now()-x.data.getTime()<=IDADE_MAXIMA_MS;
-    try{catalogo=await lerCatalogo(JSON_URL)}catch(e){}
-    if(PRIORITARIA&&!recente(catalogo)){
-      try{
-        const direto=await lerCatalogo(RAW_JSON_URL);
-        if(!catalogo||direto.data>catalogo.data)catalogo=direto;
-      }catch(e){}
-    }
     if(recente(catalogo)){
       const {dados,data}=catalogo;
       todos=dados.coupons.filter(c=>c&&c.title&&(c.status==="listed"||c.status==="unverified")&&!indisponivel(c)&&aindaValido(c));
@@ -252,6 +247,12 @@ async function atualizar(){
       el("fontes").textContent="Cupons divulgados publicamente. Podem se esgotar antes da próxima atualização. Confira as condições na "+atual.nome+".";
     }else{
       if(await marketplaceAoVivo())return;
+      if(catalogo&&Date.now()-catalogo.data.getTime()<=CONTINGENCIA_MS){
+        todos=catalogo.dados.coupons.filter(c=>c&&c.title&&(c.status==="listed"||c.status==="unverified")&&!indisponivel(c)&&aindaValido(c));
+        el("data").textContent="Coleta atrasada · último catálogo: "+fmt.format(catalogo.data);
+        el("fontes").textContent="Seleção anterior, sem confirmação recente. Os cupons podem ter expirado ou esgotado. Confira diretamente na loja.";
+        desenhar();return;
+      }
       todos=[];
       el("data").textContent=catalogo?"Catálogo desatualizado · última coleta: "+fmt.format(catalogo.data):"A atualização automática está indisponível";
       el("fontes").textContent="Sem coleta recente. Não exibimos cupons antigos como se estivessem atualizados.";
