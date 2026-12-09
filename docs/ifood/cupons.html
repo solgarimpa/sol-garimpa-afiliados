@@ -176,31 +176,34 @@ function desenhar(){
     paginacao.append(anterior,marcador,proximo);
   }else paginacao.style.display="none";
 }
-async function atualizar(){
+const RAW_URL="https://raw.githubusercontent.com/solgarimpa/sol-garimpa-afiliados/main/docs/central/ifood-cupons.json";
+let carregando=false;
+async function ler(url){
+  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),10000);
   try{
-    const resposta=await fetch(JSON_URL+"?v="+Date.now(),{cache:"no-store"});
-    if(!resposta.ok)throw new Error("HTTP "+resposta.status);
-    const dados=await resposta.json();
-    if(!Array.isArray(dados.coupons)||dados.market!==escolhido)throw new Error("Formato de catálogo inválido");
-    const data=new Date(dados.generatedAt);
-    if(!Number.isFinite(data.getTime()))throw new Error("Data do catálogo inválida");
-    const idade=Date.now()-data.getTime();
-    if(idade>IDADE_MAXIMA_MS||idade< -5*60*1000){
-      todos=[];
-      el("data").textContent="Catálogo desatualizado · última coleta: "+fmt.format(data);
-      el("fontes").textContent="Sem coleta recente. Não exibimos cupons antigos como se estivessem atualizados.";
-      desenhar();
-      return;
-    }
-    todos=embaralhar(dados.coupons.filter(c=>c&&c.title&&(c.status==="listed"||c.status==="unverified")&&!indisponivel(c)&&aindaValido(c)));
-    el("data").textContent="Última coleta automática: "+fmt.format(data);
-    el("fontes").textContent="Cupons divulgados publicamente, não verificados individualmente no checkout. Podem se esgotar antes da próxima atualização. Confira as condições no aplicativo iFood.";
+    const r=await fetch(url+"?v="+Date.now(),{cache:"no-store",signal:ctl.signal});
+    if(!r.ok)throw Error("HTTP "+r.status);
+    const dados=await r.json(),data=new Date(dados.generatedAt);
+    if(dados.market!=="ifood"||!Array.isArray(dados.coupons)||!Number.isFinite(data.getTime())||data.getTime()>Date.now()+300000)throw Error("Catálogo inválido");
+    return {dados,data};
+  }finally{clearTimeout(timer)}
+}
+async function atualizar(){
+  if(carregando)return;carregando=true;
+  try{
+    const resultados=await Promise.allSettled([ler(JSON_URL),ler(RAW_URL)]);
+    const cat=resultados.filter(x=>x.status==="fulfilled").map(x=>x.value).sort((a,b)=>b.data-a.data)[0];
+    if(!cat||Date.now()-cat.data.getTime()>24*60*60*1000)throw Error("Sem catálogo recente");
+    const {dados,data}=cat,atrasado=Date.now()-data.getTime()>IDADE_MAXIMA_MS;
+    todos=embaralhar(dados.coupons.filter(c=>c&&c.title&&["listed","unverified"].includes(c.status)&&!indisponivel(c)&&aindaValido(c)));
+    el("data").textContent=(atrasado?"Coleta atrasada · último catálogo: ":"Última coleta automática: ")+fmt.format(data);
+    el("fontes").textContent=atrasado?"Seleção anterior, sem confirmação recente. Os cupons podem ter expirado ou esgotado. Confira no iFood.":"Cupons divulgados publicamente, não verificados no checkout. Confira as condições no iFood.";
     desenhar();
   }catch(e){
     todos=[];el("data").textContent="A atualização automática está indisponível";
-    el("fontes").textContent="A fonte de dados não respondeu. Nenhum código antigo será apresentado como atualizado.";
+    el("fontes").textContent="Nenhum catálogo das últimas 24 horas disponível.";
     desenhar();
-  }
+  }finally{carregando=false}
 }
 el("busca").addEventListener("input",desenhar);
 document.querySelectorAll("[data-filtro]").forEach(b=>b.addEventListener("click",()=>{filtro=b.dataset.filtro;document.querySelectorAll("[data-filtro]").forEach(x=>x.classList.toggle("ativo",x===b));desenhar()}));
