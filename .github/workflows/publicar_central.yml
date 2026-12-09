@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'docs/central/**'
+      - 'docs/ifood/**'
       # Publicar imediatamente ajustes da vitrine Rakuten e das
       # paginas individuais de ofertas, sem esperar o cron da Awin.
       - 'docs/rakuten/index.html'
@@ -16,6 +17,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -43,7 +45,27 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./docs
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Aguardar artefato disponivel na API
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --paginate --jq '.artifacts[] | select(.expired == false) | .name' | grep -Fxq "$ARTIFACT_NAME"; then
+              echo "Artefato disponivel"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo '::error::Artefato Pages nao encontrado apos 60 segundos'
+          exit 1
 
       - name: Publicar GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
