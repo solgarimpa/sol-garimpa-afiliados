@@ -89,17 +89,30 @@ function mover(dir){
  else{track.style.transition='transform '+ms+'ms ease';track.style.transform='translateX(-'+dist+'px)';setTimeout(()=>{indice=(indice+1)%lista.length;render();ocupado=false},ms+25)}
 }
 function botaoPausa(){pause.textContent=pausado?'Reproduzir':'Pausar';pause.setAttribute('aria-pressed',String(pausado));}
-async function carregar(){
+const RAW_FEED='https://raw.githubusercontent.com/solgarimpa/sol-garimpa-afiliados/main/docs/central/ifood-cupons.json';
+let carregando=false;
+async function lerFeed(url){
+ const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),10000);
  try{
-  const resp=await fetch(FEED+'?v='+Date.now(),{cache:'no-store'});
-  if(!resp.ok)throw new Error('HTTP '+resp.status);
-  const data=await resp.json(),at=new Date(data.generatedAt).getTime();
-  if(data.market!=='ifood'||!Array.isArray(data.coupons)||!Number.isFinite(at)||Date.now()-at>IDADE_MAXIMA_MS||at-Date.now()>300000)throw Error('Catálogo sem coleta recente');
+  const resp=await fetch(url+'?v='+Date.now(),{cache:'no-store',signal:ctl.signal});
+  if(!resp.ok)throw Error('HTTP '+resp.status);
+  const data=await resp.json(),at=Date.parse(data.generatedAt);
+  if(data.market!=='ifood'||!Array.isArray(data.coupons)||!Number.isFinite(at)||at-Date.now()>300000)throw Error('Catálogo inválido');
+  return {data,at};
+ }finally{clearTimeout(timer)}
+}
+async function carregar(){
+ if(carregando)return;carregando=true;
+ try{
+  const rs=await Promise.allSettled([lerFeed(FEED),lerFeed(RAW_FEED)]);
+  const cat=rs.filter(x=>x.status==='fulfilled').map(x=>x.value).sort((a,b)=>b.at-a.at)[0];
+  if(!cat||Date.now()-cat.at>24*60*60*1000)throw Error('Catálogo indisponível');
+  const {data,at}=cat,atrasado=Date.now()-at>IDADE_MAXIMA_MS;
   const validos=data.coupons.filter(c=>c&&c.title&&['listed','unverified'].includes(c.status)&&(!c.expiresAt||(Number.isFinite(Date.parse(c.expiresAt))&&Date.parse(c.expiresAt)>Date.now()))&&!/^(esgotad|vencid|expirad|encerrad|finalizad)/.test(norm(c.title)));
   lista=embaralhar(validos);indice=0;
-  if(lista.length){status.textContent=lista.length+' cupons e ofertas divulgados • confira as regras no iFood.';render();}
+  if(lista.length){status.textContent=atrasado?'Coleta atrasada • seleção anterior de '+new Date(at).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'})+' • validade não confirmada no iFood.':lista.length+' cupons e ofertas divulgados • confira as regras no iFood.';render();}
   else{track.innerHTML='<div class="empty">Nenhum cupom disponível nesta atualização. Confira novamente depois.</div>';status.textContent='Sem cupons na coleta mais recente.';}
- }catch(err){lista=[];track.innerHTML='<div class="empty">Não foi possível consultar cupons atualizados. Acesse a página de cupons para verificar novamente.</div>';status.textContent='Catálogo temporariamente indisponível.';}
+ }catch(err){lista=[];track.innerHTML='<div class="empty">Não foi possível consultar cupons atualizados. Acesse a página de cupons para verificar novamente.</div>';status.textContent='Catálogo temporariamente indisponível.';}finally{carregando=false}
 }
 document.getElementById('prev').onclick=()=>mover(-1);
 document.getElementById('next').onclick=()=>mover(1);
