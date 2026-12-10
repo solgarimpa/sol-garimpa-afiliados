@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-10T05:46:42+00:00",
+  "atualizado_em": "2026-12-10T22:58:50+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -207,6 +207,10 @@
       "loja": "Angeloni"
     },
     {
+      "id": "7ca3d59d-fd91-4759-82f4-cc4f4ce65d42",
+      "loja": "TeraByte"
+    },
+    {
       "id": "6b5363cb-94b8-42ee-8938-b71a1234eb08",
       "loja": "Camisaria Colombo"
     },
@@ -217,10 +221,6 @@
     {
       "id": "4a2f41d4-099d-4c8d-a003-5a37bef52ac8",
       "loja": "Hipervarejo"
-    },
-    {
-      "id": "6a89cac9-7d0a-430c-81ca-955946778ce9",
-      "loja": "Qconcursos"
     },
     {
       "id": "50576b61-e281-4518-b03f-ddbe75c5bc68",
@@ -275,10 +275,6 @@
       "loja": "WSS Brasil"
     },
     {
-      "id": "7ca3d59d-fd91-4759-82f4-cc4f4ce65d42",
-      "loja": "TeraByte"
-    },
-    {
       "id": "98afcf91-599a-47fc-9e6d-b1d77396c85a",
       "loja": "Aéropostale Brasil"
     },
@@ -301,6 +297,10 @@
     {
       "id": "9aad28fe-dddf-4b4e-81c7-cdfaf5f00ee7",
       "loja": "Ortope"
+    },
+    {
+      "id": "a6bb78df-7055-4184-bd84-51a4cb831bf6",
+      "loja": "Maria Valentina"
     },
     {
       "id": "a13dab7d-c16d-4de9-a70a-8181cd7c6e49",
@@ -359,6 +359,10 @@
       "loja": "Disney"
     },
     {
+      "id": "c9c0e78c-648a-4e8d-897a-3e9492e301b0",
+      "loja": "Skeptic"
+    },
+    {
       "id": "a7e37619-acd3-4617-9475-5ffaeaad404b",
       "loja": "Desconto Aqui"
     },
@@ -391,10 +395,6 @@
       "loja": "Speedmax"
     },
     {
-      "id": "a6bb78df-7055-4184-bd84-51a4cb831bf6",
-      "loja": "Maria Valentina"
-    },
-    {
       "id": "c0e3dfb9-f402-4267-940d-ae2c4f06b421",
       "loja": "Zinco"
     },
@@ -413,6 +413,10 @@
     {
       "id": "ca85cb50-d5f9-4b8b-8c08-70e2dbc9ca75",
       "loja": "China in Box"
+    },
+    {
+      "id": "eb6d987f-29a4-41ef-a47f-ae133e736df0",
+      "loja": "Tiktok"
     },
     {
       "id": "d4f00f2f-a064-4a3e-87a0-83c7589ee65d",
@@ -455,10 +459,6 @@
       "loja": "MiniPreço"
     },
     {
-      "id": "c9c0e78c-648a-4e8d-897a-3e9492e301b0",
-      "loja": "Skeptic"
-    },
-    {
       "id": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
       "loja": "Friopeças"
     },
@@ -481,10 +481,6 @@
     {
       "id": "e5f81b99-b74b-488f-9fd8-ef44e2c7aa87",
       "loja": "Webfones"
-    },
-    {
-      "id": "eb6d987f-29a4-41ef-a47f-ae133e736df0",
-      "loja": "Tiktok"
     },
     {
       "id": "ecd9089c-0147-41aa-b974-bdfbf220a3d4",
@@ -719,16 +715,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-ac5e6c541c7b7c5325c8",
+      "id": "lc-0af40bb1fa62fc13c673",
       "loja": "Friopeças",
-      "tipo": "cupom",
-      "titulo": "R$200 off em itens selecionados VIX",
-      "imagem": "",
-      "link": "https://lmdee.link/3Nt3EQeKpyAP",
+      "tipo": "promocao",
+      "titulo": "As melhores ofertas em Ar Condicionado Split estão aqui",
+      "imagem": "https://cdn.lomadee.com.br/offer/7e432851-dbb8-4311-bbf4-68c2784bad46/banners/Hi-Wall%20%282%29.png",
+      "link": "https://lmdee.link/8RfoLrO2FTMe",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "MAISVIX200",
-      "validade": null,
+      "cupom": null,
+      "validade": "2026-12-14T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -845,16 +841,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-63802179ee181b6c190a",
+      "id": "lc-b06900ebf9fc2c09873d",
       "loja": "Lojas REDE",
       "tipo": "promocao",
-      "titulo": "Ofertas Fim de ano 09-12",
+      "titulo": "Ofertas Lojas Rede 10-12",
       "imagem": "",
-      "link": "https://lmdee.link/V2rtkTlpmuZL",
+      "link": "https://lmdee.link/FcP43mGtG3Vm",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2026-12-11T02:30:00.000Z",
+      "validade": "2026-12-11T13:00:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -999,6 +995,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-c182a201b31ed6018116",
+      "loja": "PneuBest",
+      "tipo": "promocao",
+      "titulo": "Férias best! Segurança para chegar bem 10% off no pix ou 6x sem juros no cartão",
+      "imagem": "",
+      "link": "https://lmdee.link/ZDEYrTajvFCf",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-01T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-58e100b5bdee0cd16c39",
       "loja": "POMANDER",
       "tipo": "promocao",
@@ -1041,16 +1051,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-26d7fcedf4412b96b911",
+      "id": "lc-c65956d3dba39c6b7016",
       "loja": "Sawary",
       "tipo": "promocao",
-      "titulo": "Seleção de Black Friday",
-      "imagem": "",
-      "link": "https://lmdee.link/yrdaLJPc1w5X",
+      "titulo": "Natal 26: vista jeans nesta celebração",
+      "imagem": "https://cdn.lomadee.com.br/offer/aa7fab1f-fea2-4716-902f-ae2a0b391b92/banners/Image%20%2849%29.jpg",
+      "link": "https://lmdee.link/KRHcUFXJwgHB",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": null,
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1321,16 +1331,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-2507980d181a23a92266",
+      "id": "lc-ac5e6c541c7b7c5325c8",
       "loja": "Friopeças",
       "tipo": "cupom",
-      "titulo": "R$150 off em itens selecionados Midea",
+      "titulo": "R$200 off em itens selecionados VIX",
       "imagem": "",
-      "link": "https://lmdee.link/Md3vefBwuoVQ",
+      "link": "https://lmdee.link/3Nt3EQeKpyAP",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "MAISMIDEA150",
-      "validade": "2026-12-21T02:30:00.000Z",
+      "cupom": "MAISVIX200",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1373,6 +1383,20 @@
       "preco_anterior": null,
       "cupom": "NATAL10",
       "validade": "2026-12-26T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-63802179ee181b6c190a",
+      "loja": "Lojas REDE",
+      "tipo": "promocao",
+      "titulo": "Ofertas Fim de ano 09-12",
+      "imagem": "",
+      "link": "https://lmdee.link/V2rtkTlpmuZL",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-11T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1461,12 +1485,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-a06793aa7f1366e1047d",
+      "id": "lc-26d7fcedf4412b96b911",
       "loja": "Sawary",
       "tipo": "promocao",
-      "titulo": "Campanha Alvorecer",
+      "titulo": "Seleção de Black Friday",
       "imagem": "",
-      "link": "https://lmdee.link/dUgeY1kD17uo",
+      "link": "https://lmdee.link/yrdaLJPc1w5X",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1573,20 +1597,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-ab8c31921b04f6dffa6b",
-      "loja": "Autoamerica Store",
-      "tipo": "promocao",
-      "titulo": "Lançamento Autoamerica Store",
-      "imagem": "https://cdn.lomadee.com.br/offer/263beb4d-1c28-45be-85b8-d48ff27637c7/banners/PROMO%20Luva%20de%20lavagem%20-%20Mobile.jpg",
-      "link": "https://lmdee.link/yt4UkIouqEWb",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2027-01-01T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-d611e2a20085ad02fe46",
       "loja": "Brinox",
       "tipo": "cupom",
@@ -1615,15 +1625,15 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-68741d42f54954f6ead8",
+      "id": "lc-2507980d181a23a92266",
       "loja": "Friopeças",
       "tipo": "cupom",
-      "titulo": "R$150 off em itens selecionados LG",
+      "titulo": "R$150 off em itens selecionados Midea",
       "imagem": "",
-      "link": "https://lmdee.link/oEKZnhzv9m9e",
+      "link": "https://lmdee.link/Md3vefBwuoVQ",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "MAISLG150",
+      "cupom": "MAISMIDEA150",
       "validade": "2026-12-21T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
@@ -1685,12 +1695,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-f7de0ae70b64cfab6f59",
+      "id": "lc-a06793aa7f1366e1047d",
       "loja": "Sawary",
       "tipo": "promocao",
-      "titulo": "Temporada de Bermudas, Shorts e Saias",
+      "titulo": "Campanha Alvorecer",
       "imagem": "",
-      "link": "https://lmdee.link/GkWJOtX32N7Q",
+      "link": "https://lmdee.link/dUgeY1kD17uo",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1769,30 +1779,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-0fd8fd833f2046f74418",
+      "id": "lc-68741d42f54954f6ead8",
       "loja": "Friopeças",
-      "tipo": "promocao",
-      "titulo": "Natal Friopeças! Aproveite ofertas de até 50% off",
-      "imagem": "https://cdn.lomadee.com.br/offer/83eb828d-a9b8-4b46-bb54-9bf7a751026d/banners/Eletrodom%C3%A9sticos%20%283%29.png",
-      "link": "https://lmdee.link/fAx80a0WgAKk",
+      "tipo": "cupom",
+      "titulo": "R$150 off em itens selecionados LG",
+      "imagem": "",
+      "link": "https://lmdee.link/oEKZnhzv9m9e",
       "preco": null,
       "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-26T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-3c55ff6613db21589bfc",
-      "loja": "Kidy Calçados",
-      "tipo": "promocao",
-      "titulo": "Lançamento Rebecca Bonbon",
-      "imagem": "https://cdn.lomadee.com.br/offer/20551a3f-6d67-4c0a-911d-0760296c8cab/banners/ChatGPT%20Image%202%20de%20out.%20de%202026%2C%2014_15_15.png",
-      "link": "https://lmdee.link/c7Jp0CtiBhb7",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
+      "cupom": "MAISLG150",
+      "validade": "2026-12-21T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1803,6 +1799,20 @@
       "titulo": "15% de cashback em todas as compras + frete grátis",
       "imagem": "",
       "link": "https://lmdee.link/D0GdBuj1W00U",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-f7de0ae70b64cfab6f59",
+      "loja": "Sawary",
+      "tipo": "promocao",
+      "titulo": "Temporada de Bermudas, Shorts e Saias",
+      "imagem": "",
+      "link": "https://lmdee.link/GkWJOtX32N7Q",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1853,17 +1863,17 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lp-86a6852f49763f3686c0",
+      "id": "lc-0fd8fd833f2046f74418",
       "loja": "Friopeças",
-      "tipo": "produto",
-      "titulo": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Frio PAC12FC – 220 Volts",
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/246155/181038-600-auto.jpg.jpg?v=638911482684070000",
-      "link": "https://lmdee.link/oE9oqtLJ7hGb",
-      "preco": 24.48,
-      "preco_anterior": 31.33,
+      "tipo": "promocao",
+      "titulo": "Natal Friopeças! Aproveite ofertas de até 50% off",
+      "imagem": "https://cdn.lomadee.com.br/offer/83eb828d-a9b8-4b46-bb54-9bf7a751026d/banners/Eletrodom%C3%A9sticos%20%283%29.png",
+      "link": "https://lmdee.link/fAx80a0WgAKk",
+      "preco": null,
+      "preco_anterior": null,
       "cupom": null,
-      "validade": null,
-      "descricao": "Ar Condicionado Split Inverter Philco 12000 BTUs Frio 220V PAC12FC – Eficiência, conforto e sustentabilidade   O   Ar Condicionado Split Inverter   Philco 12000 BTUs Frio 220V PAC12FC combina tecnologia Eco Inverter, alt",
+      "validade": "2026-12-26T02:30:00.000Z",
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -1923,17 +1933,17 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lp-dadb586512efad4bc95d",
+      "id": "lp-86a6852f49763f3686c0",
       "loja": "Friopeças",
       "tipo": "produto",
-      "titulo": "Ar Condicionado Split Hi Wall Philco 24000 BTU/h Frio PAC24FI – 220 Volts",
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/235081/761322.png?v=638804112294230000",
-      "link": "https://lmdee.link/beo2QLI1bY7R",
-      "preco": 49.98,
-      "preco_anterior": null,
+      "titulo": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Frio PAC12FC – 220 Volts",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/246155/181038-600-auto.jpg.jpg?v=638911482684070000",
+      "link": "https://lmdee.link/oE9oqtLJ7hGb",
+      "preco": 24.48,
+      "preco_anterior": 31.33,
       "cupom": null,
       "validade": null,
-      "descricao": "Ar Condicionado Split Hi Wall Philco 24000 BTU/h Frio PAC24FI – 220 Volts   O Ar Condicionado Split Hi Wall Philco 24000 BTU/h Frio PAC24FI possui a capacidade ideal para o seu ambiente, com modos de operação automático,",
+      "descricao": "Ar Condicionado Split Inverter Philco 12000 BTUs Frio 220V PAC12FC – Eficiência, conforto e sustentabilidade   O   Ar Condicionado Split Inverter   Philco 12000 BTUs Frio 220V PAC12FC combina tecnologia Eco Inverter, alt",
       "origem": "Lomadee"
     },
     {
@@ -1965,31 +1975,17 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-601a28b540080890d985",
-      "loja": "Brinox",
-      "tipo": "promocao",
-      "titulo": "Esquenta Black Friday",
-      "imagem": "https://cdn.lomadee.com.br/offer/d68c7a5e-c32d-468e-a073-803e7712ee68/banners/Visualiza%C3%A7%C3%A3o%20da%20imagem%20%2849%29.png",
-      "link": "https://lmdee.link/xxOsgPgpJNQG",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-11T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lp-9254cb54cff36cda6a49",
+      "id": "lp-dadb586512efad4bc95d",
       "loja": "Friopeças",
       "tipo": "produto",
-      "titulo": "Ar Condicionado Split Hi Wall Inverter Elgin Eco Dream 12000 BTU/h Quente e Frio 45HIQI12C2WA – 220 Volts",
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/232442/Split-Elgin.jpg?v=639075436747100000",
-      "link": "https://lmdee.link/6bm0v5VwvNAr",
-      "preco": 28.18,
-      "preco_anterior": 35.18,
+      "titulo": "Ar Condicionado Split Hi Wall Philco 24000 BTU/h Frio PAC24FI – 220 Volts",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/235081/761322.png?v=638804112294230000",
+      "link": "https://lmdee.link/beo2QLI1bY7R",
+      "preco": 49.98,
+      "preco_anterior": null,
       "cupom": null,
       "validade": null,
-      "descricao": "Ar Condicionado Split Inverter Elgin 12000 BTUs Eco Dream Quente e Frio 220 Volts 45HIQI12C2WA     Ar Condicionado que acompanha você em todas as estações!  O   ar condicionado Inverter    Elgin Eco Dream 12000 BTUs Quen",
+      "descricao": "Ar Condicionado Split Hi Wall Philco 24000 BTU/h Frio PAC24FI – 220 Volts   O Ar Condicionado Split Hi Wall Philco 24000 BTU/h Frio PAC24FI possui a capacidade ideal para o seu ambiente, com modos de operação automático,",
       "origem": "Lomadee"
     },
     {
@@ -2021,31 +2017,17 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-fcf2c7975359e50280cc",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "R$ 100 em compras acima de R$699",
-      "imagem": "",
-      "link": "https://lmdee.link/mGEeBYw6ZwcY",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "BF100",
-      "validade": "2026-12-21T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lp-f6e0750b7946a2fe48bc",
+      "id": "lp-9254cb54cff36cda6a49",
       "loja": "Friopeças",
       "tipo": "produto",
-      "titulo": "Ar Condicionado Split Hi Wall R32 LG Dual Inverter Voice +AI 18000 BTU/h Frio S3-Q18KL31B – 220 Volts",
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/232017/kit.jpg?v=638911469777800000",
-      "link": "https://lmdee.link/XOloBgQJxF8J",
-      "preco": 40.18,
-      "preco_anterior": 58.94,
+      "titulo": "Ar Condicionado Split Hi Wall Inverter Elgin Eco Dream 12000 BTU/h Quente e Frio 45HIQI12C2WA – 220 Volts",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/232442/Split-Elgin.jpg?v=639075436747100000",
+      "link": "https://lmdee.link/6bm0v5VwvNAr",
+      "preco": 28.18,
+      "preco_anterior": 35.18,
       "cupom": null,
       "validade": null,
-      "descricao": "Ar Condicionado Split LG Dual Inverter 18000 BTUS Voice +IA Frio 220V S3-Q18KL31B – Conforto, economia e tecnologia inteligente   O    Ar Condicionado Split    LG Dual Inverter 18000 BTUs Voice +AI Frio 220V (S3-Q18KL31B",
+      "descricao": "Ar Condicionado Split Inverter Elgin 12000 BTUs Eco Dream Quente e Frio 220 Volts 45HIQI12C2WA     Ar Condicionado que acompanha você em todas as estações!  O   ar condicionado Inverter    Elgin Eco Dream 12000 BTUs Quen",
       "origem": "Lomadee"
     },
     {
@@ -2077,17 +2059,17 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lp-df7631b6dc476c328ad4",
+      "id": "lp-f6e0750b7946a2fe48bc",
       "loja": "Friopeças",
       "tipo": "produto",
-      "titulo": "Ar Condicionado Split Inverter Vix 24000 BTUs Frio AS-24TW2RBBDK03 – 220 Volts",
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/233319/Split-Vix-.jpg?v=638536270244000000",
-      "link": "https://lmdee.link/zAgy9B9jcwxS",
-      "preco": 35.98,
-      "preco_anterior": 58.06,
+      "titulo": "Ar Condicionado Split Hi Wall R32 LG Dual Inverter Voice +AI 18000 BTU/h Frio S3-Q18KL31B – 220 Volts",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/232017/kit.jpg?v=638911469777800000",
+      "link": "https://lmdee.link/XOloBgQJxF8J",
+      "preco": 40.18,
+      "preco_anterior": 58.94,
       "cupom": null,
       "validade": null,
-      "descricao": "Ar Condicionado Split Inverter 24.000 BTUs Vix Frio 220V – Conforto, economia e desempenho  Transforme o clima da sua casa ou escritório com o  Ar Condicionado Split Inverter 24.000 BTUs Vix Frio 220V . Com design modern",
+      "descricao": "Ar Condicionado Split LG Dual Inverter 18000 BTUS Voice +IA Frio 220V S3-Q18KL31B – Conforto, economia e tecnologia inteligente   O    Ar Condicionado Split    LG Dual Inverter 18000 BTUs Voice +AI Frio 220V (S3-Q18KL31B",
       "origem": "Lomadee"
     },
     {
@@ -2119,17 +2101,17 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lp-b15ad2874341c1ab2fb2",
+      "id": "lp-df7631b6dc476c328ad4",
       "loja": "Friopeças",
       "tipo": "produto",
-      "titulo": "Ar Condicionado Split Hi Wall Philco Eco U/h Frio Inverter 18000 BTU/h Monofásico PAC18000IFM15 – 220 Volts",
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/233482/231955-800-auto.jpg?v=638543308960730000",
-      "link": "https://lmdee.link/a003VU9vnGGl",
-      "preco": 35.48,
-      "preco_anterior": 42.88,
+      "titulo": "Ar Condicionado Split Inverter Vix 24000 BTUs Frio AS-24TW2RBBDK03 – 220 Volts",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/233319/Split-Vix-.jpg?v=638536270244000000",
+      "link": "https://lmdee.link/zAgy9B9jcwxS",
+      "preco": 35.98,
+      "preco_anterior": 58.06,
       "cupom": null,
       "validade": null,
-      "descricao": "Ar Condicionado Split Hi Wall Philco Eco Inverter18000 BTU/h Frio Monofásico PAC18000IFM15 – 220 Volts    O  Ar Condicionado Split Hi Wall Philco Eco Inverter 18000 BTU/h Frio Monofásico PAC18000IFM15   oferece uma série",
+      "descricao": "Ar Condicionado Split Inverter 24.000 BTUs Vix Frio 220V – Conforto, economia e desempenho  Transforme o clima da sua casa ou escritório com o  Ar Condicionado Split Inverter 24.000 BTUs Vix Frio 220V . Com design modern",
       "origem": "Lomadee"
     },
     {
@@ -2161,6 +2143,34 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lp-b15ad2874341c1ab2fb2",
+      "loja": "Friopeças",
+      "tipo": "produto",
+      "titulo": "Ar Condicionado Split Hi Wall Philco Eco U/h Frio Inverter 18000 BTU/h Monofásico PAC18000IFM15 – 220 Volts",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/233482/231955-800-auto.jpg?v=638543308960730000",
+      "link": "https://lmdee.link/a003VU9vnGGl",
+      "preco": 35.48,
+      "preco_anterior": 42.88,
+      "cupom": null,
+      "validade": null,
+      "descricao": "Ar Condicionado Split Hi Wall Philco Eco Inverter18000 BTU/h Frio Monofásico PAC18000IFM15 – 220 Volts    O  Ar Condicionado Split Hi Wall Philco Eco Inverter 18000 BTU/h Frio Monofásico PAC18000IFM15   oferece uma série",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-ebc15de0360b29405a6f",
+      "loja": "Amakha Paris",
+      "tipo": "promocao",
+      "titulo": "feed natal monte seu kit 1",
+      "imagem": "",
+      "link": "https://lmdee.link/zlW8jYzdoA98",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-25T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lp-de0ead3d873de338cb3c",
       "loja": "Friopeças",
       "tipo": "produto",
@@ -2175,12 +2185,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-ebc15de0360b29405a6f",
+      "id": "lc-dbbda5d480316eeaef40",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "feed natal monte seu kit 1",
+      "titulo": "banner natal premiado",
       "imagem": "",
-      "link": "https://lmdee.link/zlW8jYzdoA98",
+      "link": "https://lmdee.link/BPveqGSKxkVc",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2203,12 +2213,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-dbbda5d480316eeaef40",
+      "id": "lc-2209eb93897eba7c4332",
       "loja": "Amakha Paris",
       "tipo": "promocao",
       "titulo": "banner natal premiado",
       "imagem": "",
-      "link": "https://lmdee.link/BPveqGSKxkVc",
+      "link": "https://lmdee.link/Wa0g68feWU8O",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2231,12 +2241,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-2209eb93897eba7c4332",
+      "id": "lc-b0e7de5506c0c15f309c",
       "loja": "Amakha Paris",
       "tipo": "promocao",
       "titulo": "banner natal premiado",
       "imagem": "",
-      "link": "https://lmdee.link/Wa0g68feWU8O",
+      "link": "https://lmdee.link/n8A1FlCh3gtv",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2259,12 +2269,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-b0e7de5506c0c15f309c",
+      "id": "lc-25c28d726594c7c20b36",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner natal premiado",
+      "titulo": "banner natal monte seu kit",
       "imagem": "",
-      "link": "https://lmdee.link/n8A1FlCh3gtv",
+      "link": "https://lmdee.link/Dnji5yk8VFLp",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2287,12 +2297,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-25c28d726594c7c20b36",
+      "id": "lc-9fe464fc1fe901531c52",
       "loja": "Amakha Paris",
       "tipo": "promocao",
       "titulo": "banner natal monte seu kit",
       "imagem": "",
-      "link": "https://lmdee.link/Dnji5yk8VFLp",
+      "link": "https://lmdee.link/zA6o1cPSkpug",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2315,12 +2325,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-9fe464fc1fe901531c52",
+      "id": "lc-200572f6a02120ae8ca5",
       "loja": "Amakha Paris",
       "tipo": "promocao",
       "titulo": "banner natal monte seu kit",
       "imagem": "",
-      "link": "https://lmdee.link/zA6o1cPSkpug",
+      "link": "https://lmdee.link/7qN3MPDGfCmi",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2343,16 +2353,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-200572f6a02120ae8ca5",
+      "id": "lc-d4cb9f97875862d72b3c",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner natal monte seu kit",
+      "titulo": "banner elegance",
       "imagem": "",
-      "link": "https://lmdee.link/7qN3MPDGfCmi",
+      "link": "https://lmdee.link/qBvcbqUpBWd7",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2026-12-25T02:30:00.000Z",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2368,20 +2378,6 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Philco 18.000 Btus Quente e Frio 220V PAC18QI     Conforto e eficiência para qualquer ambiente:  O   Ar Condicionado Split   Philco 18.000 Btus Quente e Frio 220V PAC18QI proporciona climatização ef",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-d4cb9f97875862d72b3c",
-      "loja": "Amakha Paris",
-      "tipo": "promocao",
-      "titulo": "banner elegance",
-      "imagem": "",
-      "link": "https://lmdee.link/qBvcbqUpBWd7",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2668,7 +2664,7 @@
   "status": {
     "integracao": "api_oficial",
     "com_ofertas": 154,
-    "marcas": 126,
+    "marcas": 125,
     "campanhas": 120,
     "produtos": 60,
     "links_solicitados": 45,
