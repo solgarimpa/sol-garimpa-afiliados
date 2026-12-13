@@ -1,20 +1,9 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-12T18:59:59.849606Z",
+  "atualizado_em": "2026-12-13T07:59:57.114068Z",
   "total": 127,
   "ofertas": [
-    {
-      "id": "4194951",
-      "loja": "Farmácias Indiana BR",
-      "tipo": "promocao",
-      "titulo": "VEM AI. INDIANA DAY (DATA DOBRADA)",
-      "descricao": "VEM AI. INDIANA DAY (DATA DOBRADA)",
-      "termos": ".",
-      "cupom": "",
-      "validade": "2026-12-13T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2F"
-    },
     {
       "id": "4206618",
       "loja": "Kabum BR",
@@ -25,6 +14,17 @@
       "cupom": "MAGALUKBM",
       "validade": "2026-12-14T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMAGALUKBM"
+    },
+    {
+      "id": "4206610",
+      "loja": "Farmácias Indiana BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em produtos selecionados usando o cupom DOMINGO10 aproveite a oferta especial válida somente hoje",
+      "descricao": "10% OFF em produtos selecionados usando o cupom DOMINGO10 aproveite a oferta especial válida somente hoje",
+      "termos": "..",
+      "cupom": "DOMINGO10",
+      "validade": "2026-12-14T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br"
     },
     {
       "id": "4206617",
