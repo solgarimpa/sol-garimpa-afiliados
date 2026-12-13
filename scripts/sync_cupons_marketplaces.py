@@ -74,7 +74,7 @@ INVALID_CODES = frozenset({
     # Rotulos de acionamento extraidos de agregadores nao sao vouchers.
     "CUPOMAUTOMATICO", "PROMONOLINK", "PEGUEAQUI", "CONFIRANOLINK",
     "GANHEAQUI", "ATIVEAPROMO", "APROVEITEAQUI", "DESCONTOJAATIVO",
-    "CLIQUEEGANHE",
+    "CLIQUEEGANHE", "RESGATEAQUI", "ALIEXPRESS",
 })
 
 EXCLUDE = re.compile(
@@ -155,9 +155,40 @@ def as_time(val):
         return None
 
 
+BRAZIL_TZ = dt.timezone(dt.timedelta(hours=-3))
+
+def textual_expiry(title, desc, published=None):
+    """Recognize explicit local-date validity, not arbitrary numbers in voucher codes."""
+    text = norm(title + " " + desc)
+    match = re.search(
+        r"(?:valid[oa]\s+(?:somente\s+|apenas\s+)?(?:ate|em|no dia)|"
+        r"expira\s+(?:em|dia)|validade\s*[:\-]?)\s*"
+        r"(\d{1,2})[/.](\d{1,2})[/.](\d{4})\b", text
+    )
+    if match:
+        day, month, year = map(int, match.groups())
+        try:
+            return dt.datetime(year, month, day, tzinfo=BRAZIL_TZ).astimezone(UTC) + dt.timedelta(days=1)
+        except ValueError:
+            return None
+    return None
+
+
+def past_single_day_campaign(title, published=None):
+    """Hide dated shopping-event labels after their day unless explicit validity is supplied."""
+    match = re.search(r"\b(0?[1-9]|1[0-2])\.(0?[1-9]|1[0-2])\b", norm(title))
+    if not match or int(match[1]) != int(match[2]):
+        return False
+    local = NOW.astimezone(BRAZIL_TZ).date()
+    observed = as_time(published)
+    year = observed.astimezone(BRAZIL_TZ).year if observed else local.year
+    return dt.date(year, int(match[2]), int(match[1])) < local
+
+
 def record(title, code, desc, source, url, published=None, expiry=None):
-    title = plain(title)[:175]
-    desc = summary(desc)
+    raw_title, raw_desc = plain(title), plain(desc)
+    title = raw_title[:175]
+    desc = summary(raw_desc)
     normalized = norm(title)
     if len(title) < 10 or "?" in title or EXCLUDE.search(normalized) or INACTIVE_TITLE.search(title):
         return None
@@ -172,7 +203,12 @@ def record(title, code, desc, source, url, published=None, expiry=None):
     expires = as_time(expiry)
     if expiry and not expires:
         return None
+    declared = textual_expiry(raw_title, raw_desc, published)
+    if declared and (not expires or declared < expires):
+        expires = declared
     if expires and expires <= NOW:
+        return None
+    if not expires and past_single_day_campaign(raw_title, published):
         return None
     code = plain(code).replace(" ", "").upper()[:50]
     if code in INVALID_CODES or (code and not re.fullmatch(r"[A-Z0-9_-]{4,50}", code)):
@@ -261,7 +297,7 @@ def parse_site(conf, source):
                 continue
             block = block_of_heading(h)
             full_text = block.get_text(" ", strip=True)
-            if "Expirado" in full_text[:90] or "Expirada" in full_text[:90]:
+            if re.search(r"\b(?:expirad[oa]|esgotad[oa]|vencid[oa]|encerrad[oa]|finalizad[oa])\b", norm(full_text[:120])):
                 continue
             ps = [p.get_text(" ", strip=True) for p in block.find_all("p")]
             desc = next((p for p in ps if 24 <= len(p) <= 250 and p != title and not re.search(r"cashback", norm(p))), "")
@@ -339,13 +375,17 @@ def parse_worker(market, conf):
     out = []
     for c in deep_coupons(obj):
         if market == "shein" and norm(c.get("status")) == "unverified":
-            # Fonte historica SHEIN: publico, porem NUNCA confirmado no checkout.
+            # Nunca renovar a data de um registro historico sem data de origem.
+            published = c.get("createdAt") or c.get("publishedAt")
+            dt_published = as_time(published)
+            if not dt_published or not (dt.timedelta(minutes=-5) <= NOW - dt_published <= dt.timedelta(hours=24)):
+                continue
             row = record(
                 c.get("title"), c.get("couponCode"),
                 c.get("description") or c.get("rulesDescription"),
                 plain(c.get("solGarimpaSource")) or "Worker SHEIN",
-                url, None,
-                c.get("expiresAt") or c.get("validUntil") or c.get("endDate")
+                url, published,
+                c.get("expiresAt") or c.get("expirationDate") or c.get("validUntil") or c.get("endDate")
             )
             if row:
                 row["status"] = "unverified"
@@ -370,7 +410,7 @@ def parse_worker(market, conf):
             c.get("title"), c.get("couponCode") or c.get("code"),
             c.get("description") or c.get("rulesDescription"),
             src, url, published,
-            c.get("expiresAt") or c.get("validUntil") or c.get("endDate")
+            c.get("expiresAt") or c.get("expirationDate") or c.get("validUntil") or c.get("endDate")
         )
         if r:
             out.append(r)
@@ -454,8 +494,8 @@ def combine(items):
     values.sort(key=lambda c: (
         -int(c["status"] == "listed"),
         -int(bool(c["couponCode"])),
-        -len(c["sources"]),
         -(as_time(c.get("publishedAt")) or dt.datetime(1970,1,1,tzinfo=UTC)).timestamp(),
+        -len(c["sources"]),
         norm(c["title"]),
     ))
     return values[:250]

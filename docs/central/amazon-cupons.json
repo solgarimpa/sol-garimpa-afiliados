@@ -3,7 +3,7 @@
   "name": "Amazon",
   "generatedAt": "2026-12-13T09:11:47+00:00",
   "refreshMinutes": 30,
-  "count": 37,
+  "count": 36,
   "sources": {
     "AmazonManual": {
       "ok": true,
@@ -40,20 +40,8 @@
     },
     {
       "title": "Beleza com 10% OFF em itens selecionados",
-      "couponCode": "RESGATEAQUI",
+      "couponCode": "",
       "discountText": "10% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-13T09:11:47+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Amazon com até 60% OFF no 12.12 de Natal",
-      "couponCode": "CUPOM1212",
-      "discountText": "60% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",

@@ -3,7 +3,7 @@
   "name": "Mercado Livre",
   "generatedAt": "2026-12-13T09:11:47+00:00",
   "refreshMinutes": 30,
-  "count": 45,
+  "count": 42,
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -53,18 +53,6 @@
       "sources": [],
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
       "publishedAt": "2026-12-13T03:00:00.000Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-13T09:11:47+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Mercado Livre 12% OFF acima de R$ 129 (limitado a R$ 80 OFF)",
-      "couponCode": "MELHORESOFERTAS",
-      "discountText": "12% OFF",
-      "description": "12% OFF (com desconto máximo de R$ 80) Em compras a partir de R$ 129 Válido somente em 12/12/2026",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
-      "publishedAt": "2026-12-12T19:00:00.000Z",
       "expiresAt": null,
       "observedAt": "2026-12-13T09:11:47+00:00",
       "status": "listed"
@@ -121,18 +109,6 @@
       "title": "Avène com 20% OFF no cupom Mercado Livre",
       "couponCode": "",
       "discountText": "20% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-13T09:11:47+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Beleza e cuidados pessoais com 15% OFF no 12.12",
-      "couponCode": "",
-      "discountText": "15% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
@@ -527,18 +503,6 @@
     },
     {
       "title": "Tecnologia e eletrodomésticos com 10% OFF hoje",
-      "couponCode": "",
-      "discountText": "10% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-13T09:11:47+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Tecnologia e eletrônicos com 10% OFF no 12.12",
       "couponCode": "",
       "discountText": "10% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",

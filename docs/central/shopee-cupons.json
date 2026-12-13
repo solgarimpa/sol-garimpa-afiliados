@@ -3,7 +3,7 @@
   "name": "Shopee",
   "generatedAt": "2026-12-13T09:11:47+00:00",
   "refreshMinutes": 30,
-  "count": 45,
+  "count": 44,
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -209,18 +209,6 @@
       "sources": [],
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Shopee",
       "publishedAt": "2026-12-12T17:28:50.302Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-13T09:11:47+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "12.12: até R$100 OFF + frete grátis + até 70% OFF",
-      "couponCode": "",
-      "discountText": "70% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shopee",
-      "publishedAt": null,
       "expiresAt": null,
       "observedAt": "2026-12-13T09:11:47+00:00",
       "status": "listed"

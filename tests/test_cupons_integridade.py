@@ -51,6 +51,31 @@ class CupomIntegridade(unittest.TestCase):
         self.assertEqual(item["couponCode"], "")
         self.assertEqual(actual_code("OFERTANOLINK Copiar"), "")
 
+    def test_validade_explicita_no_texto(self):
+        from datetime import datetime, timezone
+        with patch("sync_cupons_marketplaces.NOW", datetime(2026, 12, 13, 9, tzinfo=timezone.utc)):
+            self.assertIsNone(record("Cupom Mercado Livre 12% OFF", "MELHORESOFERTAS",
+                                     "Válido somente em 12/12/2026", "Worker", "https://exemplo.com"))
+            item = record("Cupom Mercado Livre 12% OFF", "NOVO123",
+                          "Válido até 13/12/2026", "Worker", "https://exemplo.com")
+            self.assertEqual(item["expiresAt"], "2026-12-14T03:00:00+00:00")
+
+    def test_campanha_encerrada_sem_validade_e_codigo_sem_data(self):
+        from datetime import datetime, timezone
+        with patch("sync_cupons_marketplaces.NOW", datetime(2026, 12, 13, 9, tzinfo=timezone.utc)):
+            self.assertIsNone(record("Cupom Amazon com até 60% OFF no 12.12 de Natal",
+                                     "CUPOM1212", "", "Meliuz", "https://exemplo.com"))
+            self.assertIsNotNone(record("Cupom Shopee R$ 20 OFF", "NOVO1212", "",
+                                        "Worker", "https://exemplo.com"))
+            self.assertIsNotNone(record("Cupom Amazon com até 60% OFF no 12.12 de Natal",
+                                        "CUPOM1212", "", "Meliuz", "https://exemplo.com",
+                                        expiry="2026-12-15T00:00:00Z"))
+
+    def test_rotulo_resgate_nao_e_codigo(self):
+        item = record("Beleza com 10% OFF em itens selecionados", "RESGATEAQUI", "",
+                      "Meliuz", "https://exemplo.com")
+        self.assertEqual(item["couponCode"], "")
+
     def test_codigo_valido_nao_e_removido(self):
         item = record("Cupom Shopee R$ 20 OFF", "TESTE20", "",
                       "Meliuz", "https://exemplo.com")
