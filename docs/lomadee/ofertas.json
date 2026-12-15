@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-14T17:36:01+00:00",
+  "atualizado_em": "2026-12-15T14:04:06+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -13,6 +13,10 @@
     {
       "id": "0ca58119-99f6-4c8d-adb4-6f0769983109",
       "loja": "MegaMamute"
+    },
+    {
+      "id": "1e871d07-56ef-4e82-8081-ac759a10e424",
+      "loja": "Walita"
     },
     {
       "id": "0eac9aa6-184f-4166-a25e-1b71f716ce22",
@@ -75,10 +79,6 @@
       "loja": "Sofá na Caixa"
     },
     {
-      "id": "10e724d4-c30e-4d5a-993d-5d65efd1099e",
-      "loja": "Sestini"
-    },
-    {
       "id": "124df9f6-2449-4bf5-ae80-dfc1fac6d46a",
       "loja": "Shopee"
     },
@@ -103,16 +103,16 @@
       "loja": "Cristais Cá d'Oro"
     },
     {
+      "id": "3aaea984-5d79-4b08-ad0c-d87fbe0f6631",
+      "loja": "Dona Coelha"
+    },
+    {
       "id": "2db74df3-f709-489e-819b-9212e698bd81",
       "loja": "Lenovo"
     },
     {
       "id": "37c909e6-2708-49a2-af42-c52782e98346",
       "loja": "Continental Brasil"
-    },
-    {
-      "id": "1e871d07-56ef-4e82-8081-ac759a10e424",
-      "loja": "Walita"
     },
     {
       "id": "392fe765-2ba9-47b5-8b41-d2540d6c24b2",
@@ -171,10 +171,6 @@
       "loja": "Mundo Vem"
     },
     {
-      "id": "3aaea984-5d79-4b08-ad0c-d87fbe0f6631",
-      "loja": "Dona Coelha"
-    },
-    {
       "id": "55595ca4-52f3-4dd4-9447-a0a081c034bd",
       "loja": "Óticas Foto Paulo"
     },
@@ -205,6 +201,10 @@
     {
       "id": "4df457ad-c0ca-469d-8608-7bb9620392fa",
       "loja": "Angeloni"
+    },
+    {
+      "id": "7f241a92-3f89-4346-86ab-babace37ef8a",
+      "loja": "Ferramentas Kennedy"
     },
     {
       "id": "7ca3d59d-fd91-4759-82f4-cc4f4ce65d42",
@@ -267,10 +267,6 @@
       "loja": "Shopinfo"
     },
     {
-      "id": "7f241a92-3f89-4346-86ab-babace37ef8a",
-      "loja": "Ferramentas Kennedy"
-    },
-    {
       "id": "9efd44a3-ec80-488e-afe3-86b2394d5f93",
       "loja": "WSS Brasil"
     },
@@ -289,6 +285,10 @@
     {
       "id": "a463682f-09a7-420a-9858-1e9681591513",
       "loja": "Dyson"
+    },
+    {
+      "id": "a7e37619-acd3-4617-9475-5ffaeaad404b",
+      "loja": "Desconto Aqui"
     },
     {
       "id": "9ad41f3f-431f-44e9-bf4c-ead611331557",
@@ -321,6 +321,10 @@
     {
       "id": "a563f102-2bf3-4101-8f9c-ff54bef37932",
       "loja": "Beep Saúde"
+    },
+    {
+      "id": "ca85cb50-d5f9-4b8b-8c08-70e2dbc9ca75",
+      "loja": "China in Box"
     },
     {
       "id": "bbe8757f-7781-436c-a63d-aa86495a6a81",
@@ -361,10 +365,6 @@
     {
       "id": "c9c0e78c-648a-4e8d-897a-3e9492e301b0",
       "loja": "Skeptic"
-    },
-    {
-      "id": "a7e37619-acd3-4617-9475-5ffaeaad404b",
-      "loja": "Desconto Aqui"
     },
     {
       "id": "bb109aaa-cf69-45ba-8d0f-c3feb6fe8997",
@@ -409,10 +409,6 @@
     {
       "id": "d9e55e63-80f1-4918-b057-cb511a82ee0b",
       "loja": "Remessa Online"
-    },
-    {
-      "id": "ca85cb50-d5f9-4b8b-8c08-70e2dbc9ca75",
-      "loja": "China in Box"
     },
     {
       "id": "eb6d987f-29a4-41ef-a47f-ae133e736df0",
@@ -479,12 +475,12 @@
       "loja": "Candide"
     },
     {
-      "id": "e5f81b99-b74b-488f-9fd8-ef44e2c7aa87",
-      "loja": "Webfones"
-    },
-    {
       "id": "ecd9089c-0147-41aa-b974-bdfbf220a3d4",
       "loja": "Catran"
+    },
+    {
+      "id": "e5f81b99-b74b-488f-9fd8-ef44e2c7aa87",
+      "loja": "Webfones"
     },
     {
       "id": "eea9e7f4-4b3a-4ef1-ab69-c2f550b6bc84",
@@ -743,16 +739,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-6fa8bc59c6bb56a557d7",
-      "loja": "Homedock",
-      "tipo": "cupom",
-      "titulo": "Cupom Exclusivo Homedock Use o cupom LQDA7 e ganhe 7% off em todo o site",
-      "imagem": "",
-      "link": "https://lmdee.link/meHQOytwkV4d",
+      "id": "lc-01304b89b0f3c3df0570",
+      "loja": "Gazin",
+      "tipo": "promocao",
+      "titulo": "Descontos de Natal Gazin Itens com até 50% off 7% off no pix.  Até 12x sem juros",
+      "imagem": "https://cdn.lomadee.com.br/offer/2c4cc978-bd56-4141-a659-dcc13325a551/banners/Banner%20Natal%20-%2014%20%C3%A0%2025_12%20%281%29.png",
+      "link": "https://lmdee.link/GvP2nTQYh4U0",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "LQDA7",
-      "validade": "2026-12-15T02:30:00.000Z",
+      "cupom": null,
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -813,16 +809,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-167ccf3748009cf01579",
+      "id": "lc-754d18baca02ee94c2ed",
       "loja": "Lojas REDE",
       "tipo": "promocao",
-      "titulo": "Ofertas Lojas REDE 14-12",
-      "imagem": "",
-      "link": "https://lmdee.link/QvN6hI8AxYiX",
+      "titulo": "Seu Natal merece mais!",
+      "imagem": "https://cdn.lomadee.com.br/offer/78d77a2b-135d-4b17-8914-181725796bb3/banners/ELETROS%20EM%20ATE%206X%20SEM%20JUROS.png",
+      "link": "https://lmdee.link/YLpGEpQNCHty",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2026-12-15T02:30:00.000Z",
+      "validade": "2026-12-17T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1009,12 +1005,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-29268e69d6c956da8237",
+      "id": "lc-8c2173a54e2533b4369d",
       "loja": "Sawary",
       "tipo": "promocao",
-      "titulo": "Natal Sawary 26",
+      "titulo": "Sale 15% off",
       "imagem": "",
-      "link": "https://lmdee.link/9h39JYGC99k8",
+      "link": "https://lmdee.link/1rRnuI7lfJRU",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1047,6 +1043,20 @@
       "preco_anterior": null,
       "cupom": "LOMADEE05PB",
       "validade": "2026-12-31T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-fd4cfa84d91c83da1d11",
+      "loja": "Shopinfo",
+      "tipo": "promocao",
+      "titulo": "PC Gamer Completo Ryzen 5 5600GT + Monitor 24\" 165Hz + Kit Gamer 4x1 - NLI89089 (De R$ 6.645,98 Por R$ 4.601,06)",
+      "imagem": "https://cdn.lomadee.com.br/offer/f000c590-d1cf-44a7-b69f-3d5266e9faf7/banners/Product%20Image%20%284%29.png",
+      "link": "https://lmdee.link/Ka3RBfdl3bUV",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1163,16 +1173,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-0a07dd45c6b24055143a",
+      "id": "lc-890640d5ab9633ec1443",
       "loja": "Óticas Foto Paulo",
-      "tipo": "cupom",
-      "titulo": "5% OFF em todo site cumulativo com outras ofertas",
-      "imagem": "",
-      "link": "https://lmdee.link/Im8Dkr3oDJbO",
+      "tipo": "promocao",
+      "titulo": "Descontos de até 50% OFF em produtos selecionados! Encontre óculos de grau, óculos de sol e muito mais, com opções para todos os estilos e momentos.",
+      "imagem": "https://cdn.lomadee.com.br/offer/68ca60d6-2606-47d9-b82a-7ba5d8810845/banners/Natal.png",
+      "link": "https://lmdee.link/E2eNcqc3L0Tm",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "LOMADEE5",
-      "validade": null,
+      "cupom": null,
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1373,20 +1383,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-88db0c926054a9af9da1",
-      "loja": "Mundo Vem",
-      "tipo": "promocao",
-      "titulo": "[CATEGORIA] Ramequins",
-      "imagem": "",
-      "link": "https://lmdee.link/7MISKfU0QDZI",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-7b0567b592bd87d36870",
       "loja": "POMANDER",
       "tipo": "cupom",
@@ -1401,16 +1397,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-c65956d3dba39c6b7016",
+      "id": "lc-ed6eaae422cc417165ff",
       "loja": "Sawary",
       "tipo": "promocao",
-      "titulo": "Natal 26: vista jeans nesta celebração",
-      "imagem": "https://cdn.lomadee.com.br/offer/aa7fab1f-fea2-4716-902f-ae2a0b391b92/banners/Image%20%2849%29.jpg",
-      "link": "https://lmdee.link/KRHcUFXJwgHB",
+      "titulo": "Virada com Sawary Jeans!",
+      "imagem": "",
+      "link": "https://lmdee.link/wAUVIHRJL9O3",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2026-12-26T02:30:00.000Z",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1425,6 +1421,20 @@
       "preco_anterior": null,
       "cupom": "SEMPARAR98OFF",
       "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-50e816e8d5fb9bfd0cd3",
+      "loja": "Shopinfo",
+      "tipo": "promocao",
+      "titulo": "Os PCs montados e testados e os periféricos que a galera mais levou na Shopinfo no último mês. Com 10% off no Pix e até 12x sem juros.",
+      "imagem": "https://cdn.lomadee.com.br/offer/b7a43ed8-8d1b-4ac3-a57a-a565c89a5b70/banners/NATAL%20GAMER.png",
+      "link": "https://lmdee.link/SpoB535M6uNQ",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1499,6 +1509,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-0a07dd45c6b24055143a",
+      "loja": "Óticas Foto Paulo",
+      "tipo": "cupom",
+      "titulo": "5% OFF em todo site cumulativo com outras ofertas",
+      "imagem": "",
+      "link": "https://lmdee.link/Im8Dkr3oDJbO",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "LOMADEE5",
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-2185a8dd97d6e339afa4",
       "loja": "Amakha Paris",
       "tipo": "promocao",
@@ -1551,20 +1575,6 @@
       "preco_anterior": null,
       "cupom": "NATAL10",
       "validade": "2026-12-26T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-9c1c5c847b6d9a5aeb08",
-      "loja": "eles.®",
-      "tipo": "promocao",
-      "titulo": "Outubro Rosa elas.",
-      "imagem": "https://cdn.lomadee.com.br/offer/27cc1c2b-f455-4961-a476-13072d01e502/banners/Imagem%20do%20ChatGPT%209%20de%20out.%20de%202026%2C%2017_22_23.png",
-      "link": "https://lmdee.link/IQDiC3iOZkT3",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1625,12 +1635,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-26d7fcedf4412b96b911",
+      "id": "lc-29268e69d6c956da8237",
       "loja": "Sawary",
       "tipo": "promocao",
-      "titulo": "Seleção de Black Friday",
+      "titulo": "Natal Sawary 26",
       "imagem": "",
-      "link": "https://lmdee.link/yrdaLJPc1w5X",
+      "link": "https://lmdee.link/9h39JYGC99k8",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1695,20 +1705,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-3bd2c1db834cf21116a8",
-      "loja": "eles.®",
-      "tipo": "cupom",
-      "titulo": "Preblack",
-      "imagem": "",
-      "link": "https://lmdee.link/iIBsvCOgPe2m",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "Preblack",
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-0fd8fd833f2046f74418",
       "loja": "Friopeças",
       "tipo": "promocao",
@@ -1751,16 +1747,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-a06793aa7f1366e1047d",
+      "id": "lc-c65956d3dba39c6b7016",
       "loja": "Sawary",
       "tipo": "promocao",
-      "titulo": "Campanha Alvorecer",
-      "imagem": "",
-      "link": "https://lmdee.link/dUgeY1kD17uo",
+      "titulo": "Natal 26: vista jeans nesta celebração",
+      "imagem": "https://cdn.lomadee.com.br/offer/aa7fab1f-fea2-4716-902f-ae2a0b391b92/banners/Image%20%2849%29.jpg",
+      "link": "https://lmdee.link/KRHcUFXJwgHB",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": null,
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1807,20 +1803,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-a6a3f910fb196b6de150",
-      "loja": "eles.®",
-      "tipo": "promocao",
-      "titulo": "PRÉ BLACK FRIDAY EMAGRECIMENTO ELES",
-      "imagem": "https://cdn.lomadee.com.br/offer/938705ff-f523-429f-b809-53ba601b317e/banners/banners_pre_black_eles_10_separados.zip",
-      "link": "https://lmdee.link/QbF7zsGwzdpL",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lp-86a6852f49763f3686c0",
       "loja": "Friopeças",
       "tipo": "produto",
@@ -1849,12 +1831,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-f7de0ae70b64cfab6f59",
+      "id": "lc-26d7fcedf4412b96b911",
       "loja": "Sawary",
       "tipo": "promocao",
-      "titulo": "Temporada de Bermudas, Shorts e Saias",
+      "titulo": "Seleção de Black Friday",
       "imagem": "",
-      "link": "https://lmdee.link/GkWJOtX32N7Q",
+      "link": "https://lmdee.link/yrdaLJPc1w5X",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1919,12 +1901,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-4bfe794e2b20b42f123c",
+      "id": "lc-a06793aa7f1366e1047d",
       "loja": "Sawary",
       "tipo": "promocao",
-      "titulo": "Temporada de Rodeio",
+      "titulo": "Campanha Alvorecer",
       "imagem": "",
-      "link": "https://lmdee.link/xTfMf5WhGpiF",
+      "link": "https://lmdee.link/dUgeY1kD17uo",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1986,6 +1968,20 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Inverter Elgin 12000 BTUs Eco Dream Quente e Frio 220 Volts 45HIQI12C2WA     Ar Condicionado que acompanha você em todas as estações!  O   ar condicionado Inverter    Elgin Eco Dream 12000 BTUs Quen",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-f7de0ae70b64cfab6f59",
+      "loja": "Sawary",
+      "tipo": "promocao",
+      "titulo": "Temporada de Bermudas, Shorts e Saias",
+      "imagem": "",
+      "link": "https://lmdee.link/GkWJOtX32N7Q",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2720,7 +2716,7 @@
   "status": {
     "integracao": "api_oficial",
     "com_ofertas": 158,
-    "marcas": 125,
+    "marcas": 124,
     "campanhas": 120,
     "produtos": 60,
     "links_solicitados": 45,
