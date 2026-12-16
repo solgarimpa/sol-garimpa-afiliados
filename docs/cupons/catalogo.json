@@ -1,11 +1,11 @@
 {
   "titulo": "Os melhores cupons de Desconto atualizados",
-  "atualizado_em": "2026-12-15T11:44:32.830597Z",
-  "total": 114,
-  "total_cupons": 73,
+  "atualizado_em": "2026-12-16T05:16:26.155679Z",
+  "total": 130,
+  "total_cupons": 89,
   "total_promocoes": 41,
   "fontes": {
-    "Awin": 114,
+    "Awin": 130,
     "Rakuten": "desatualizada",
     "Lomadee": "desatualizada"
   },
@@ -455,6 +455,66 @@
       "rede": "Awin"
     },
     {
+      "id": "68a6bd30802d99cdda",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em periféricos selecionados com o cupom PERI10",
+      "descricao": "10% OFF em periféricos selecionados com o cupom PERI10",
+      "termos": "..",
+      "cupom": "PERI10",
+      "validade": "2027-01-01T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FPERI10",
+      "rede": "Awin"
+    },
+    {
+      "id": "e2d826659b61994f2e",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em produtos selecionados com o cupom CONEC10",
+      "descricao": "10% OFF em produtos selecionados com o cupom CONEC10",
+      "termos": "..",
+      "cupom": "CONEC10",
+      "validade": "2026-12-31T15:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCONEC10",
+      "rede": "Awin"
+    },
+    {
+      "id": "2c9e45d2c3f7602007",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em produtos selecionados com o cupom FICADEOLHO10",
+      "descricao": "10% OFF em produtos selecionados com o cupom FICADEOLHO10",
+      "termos": "..",
+      "cupom": "FICADEOLHO10",
+      "validade": "2026-12-31T13:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FFICADEOLHO10",
+      "rede": "Awin"
+    },
+    {
+      "id": "a12dbe984f9bd9a563",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "12% OFF em produtos AMD com o cupom AMDNATALINO",
+      "descricao": "12% OFF em produtos AMD com o cupom AMDNATALINO",
+      "termos": "..",
+      "cupom": "AMDNATALINO",
+      "validade": "2026-12-19T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FAMDNATALINO",
+      "rede": "Awin"
+    },
+    {
+      "id": "b4ba8cfc17a9a4a2f9",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "12% OFF em produtos Intel com o cupom INTELNOEL",
+      "descricao": "12% OFF em produtos Intel com o cupom INTELNOEL",
+      "termos": "..",
+      "cupom": "INTELNOEL",
+      "validade": "2026-12-19T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FINTELNOEL",
+      "rede": "Awin"
+    },
+    {
       "id": "4b89f91eed4879779b",
       "loja": "Kabum BR",
       "tipo": "cupom",
@@ -464,6 +524,18 @@
       "cupom": "SACY15",
       "validade": "2027-09-26T02:59:59Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1SACY15",
+      "rede": "Awin"
+    },
+    {
+      "id": "c109dd7bcfe723ebc4",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "15% OFF em produtos selecionados com o cupom MIMO15",
+      "descricao": "15% OFF em produtos selecionados com o cupom MIMO15",
+      "termos": "..",
+      "cupom": "MIMO15",
+      "validade": "2026-12-16T14:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMIMO15",
       "rede": "Awin"
     },
     {
@@ -479,6 +551,18 @@
       "rede": "Awin"
     },
     {
+      "id": "d1a1cf3b80b39b6a33",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "25% OFF em produtos JBL com o cupom JBL25OFF",
+      "descricao": "25% OFF em produtos JBL com o cupom JBL25OFF",
+      "termos": "..",
+      "cupom": "JBL25OFF",
+      "validade": "2027-01-01T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FJBL25OFF",
+      "rede": "Awin"
+    },
+    {
       "id": "7cf0f83b37986cbf64",
       "loja": "Kabum BR",
       "tipo": "cupom",
@@ -488,6 +572,78 @@
       "cupom": "JBL25",
       "validade": "2027-09-26T02:59:59Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP3PJBL25OFF",
+      "rede": "Awin"
+    },
+    {
+      "id": "937631c178d611168b",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "40% OFF em produtos selecionados com o cupom CUPOMZASSO",
+      "descricao": "40% OFF em produtos selecionados com o cupom CUPOMZASSO",
+      "termos": "..",
+      "cupom": "CUPOMZASSO",
+      "validade": "2026-12-16T13:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCUPOMZASSO",
+      "rede": "Awin"
+    },
+    {
+      "id": "ed932baf9ad072cf5c",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "40% OFF em produtos selecionados com o cupom PRECAO",
+      "descricao": "40% OFF em produtos selecionados com o cupom PRECAO",
+      "termos": "..",
+      "cupom": "PRECAO",
+      "validade": "2026-12-20T13:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FPRECAO",
+      "rede": "Awin"
+    },
+    {
+      "id": "e3c735b172086c1ac9",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "5% OFF em produtos selecionados com o cupom MAGA5OFF",
+      "descricao": "5% OFF em produtos selecionados com o cupom MAGA5OFF",
+      "termos": "..",
+      "cupom": "MAGA5OFF",
+      "validade": "2026-12-17T18:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMAGA5OFF",
+      "rede": "Awin"
+    },
+    {
+      "id": "ee6a669b6bbf9dbf05",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "5% OFF em produtos selecionados com o cupom PRESENTE",
+      "descricao": "5% OFF em produtos selecionados com o cupom PRESENTE",
+      "termos": "..",
+      "cupom": "PRESENTE",
+      "validade": "2026-12-19T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FPRESENTE",
+      "rede": "Awin"
+    },
+    {
+      "id": "5ee37c7cfd7799feee",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "5% OFF em produtos selecionados com o cupom RAZ5R",
+      "descricao": "5% OFF em produtos selecionados com o cupom RAZ5R",
+      "termos": "..",
+      "cupom": "RAZ5R",
+      "validade": "2026-12-21T01:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FRAZ5R",
+      "rede": "Awin"
+    },
+    {
+      "id": "7edf99ec12c088dc41",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "5% OFF em TVs selecionadas com o cupom TVMAGALU",
+      "descricao": "5% OFF em TVs selecionadas com o cupom TVMAGALU",
+      "termos": "..",
+      "cupom": "TVMAGALU",
+      "validade": "2026-12-19T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FTVMAGALU",
       "rede": "Awin"
     },
     {
@@ -503,6 +659,30 @@
       "rede": "Awin"
     },
     {
+      "id": "c89bafe82b4c97bc7f",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "7% OFF em produtos selecionados com o cupom ACHADINHO",
+      "descricao": "7% OFF em produtos selecionados com o cupom ACHADINHO",
+      "termos": "..",
+      "cupom": "ACHADINHO",
+      "validade": "2026-12-19T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FACHADINHO",
+      "rede": "Awin"
+    },
+    {
+      "id": "73aef5c063b1d30819",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "7% OFF no Headset Sem Fio Pulse EL com o cupom MAGAPLAY",
+      "descricao": "7% OFF no Headset Sem Fio Pulse EL com o cupom MAGAPLAY",
+      "termos": "..",
+      "cupom": "MAGAPLAY",
+      "validade": "2026-12-21T01:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1008206%2Fheadset-sem-fio-pulse-el",
+      "rede": "Awin"
+    },
+    {
       "id": "01b7c619b1091b2668",
       "loja": "Kabum BR",
       "tipo": "cupom",
@@ -515,15 +695,27 @@
       "rede": "Awin"
     },
     {
-      "id": "5e72ed72bf06ff5bbf",
+      "id": "50c30ed222b2e0b5af",
       "loja": "Kabum BR",
       "tipo": "cupom",
-      "titulo": "R$ 400 OFF no Console Sony PlayStation 5 com leitor de discos SSD 1TB e controle DualSense acompanhado de 2 jogos com o cupom GARENTEOSEU",
-      "descricao": "R$ 400 OFF no Console Sony PlayStation 5 com leitor de discos SSD 1TB e controle DualSense acompanhado de 2 jogos com o cupom GARENTEOSEU",
-      "termos": ".",
-      "cupom": "GARENTEOSEU",
-      "validade": "2026-12-15T13:00:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F934759%2Fconsole-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos",
+      "titulo": "8% OFF em produtos selecionados com o cupom EDIFIER8",
+      "descricao": "8% OFF em produtos selecionados com o cupom EDIFIER8",
+      "termos": "..",
+      "cupom": "EDIFIER8",
+      "validade": "2026-12-22T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FEDIFIER8",
+      "rede": "Awin"
+    },
+    {
+      "id": "da9eff4bf9b0494b10",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "R$ 100 OFF no Console PlayStation 5 Slim Sony 1TB Mídia Física CFI-2114A com o cupom PLAY100",
+      "descricao": "R$ 100 OFF no Console PlayStation 5 Slim Sony 1TB Mídia Física CFI-2114A com o cupom PLAY100",
+      "termos": "..",
+      "cupom": "PLAY100",
+      "validade": "2026-12-17T02:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F953110%2Fconsole-playstation-5-slim-sony-1tb-midia-fisica-cfi-2114a",
       "rede": "Awin"
     },
     {
