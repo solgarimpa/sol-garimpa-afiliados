@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-15T14:04:06+00:00",
+  "atualizado_em": "2026-12-16T07:00:12+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -267,6 +267,10 @@
       "loja": "Shopinfo"
     },
     {
+      "id": "ac21d19c-3590-4a86-a9df-16bf6151e570",
+      "loja": "Noble Nature"
+    },
+    {
       "id": "9efd44a3-ec80-488e-afe3-86b2394d5f93",
       "loja": "WSS Brasil"
     },
@@ -319,10 +323,6 @@
       "loja": "LITTLE DUCK"
     },
     {
-      "id": "a563f102-2bf3-4101-8f9c-ff54bef37932",
-      "loja": "Beep Saúde"
-    },
-    {
       "id": "ca85cb50-d5f9-4b8b-8c08-70e2dbc9ca75",
       "loja": "China in Box"
     },
@@ -335,12 +335,12 @@
       "loja": "UVLine"
     },
     {
-      "id": "ae6c268a-3b83-4d4a-9e51-6dc4bf6408e5",
-      "loja": "Itatiaia"
+      "id": "cb4ebfb0-1586-446d-a86b-b894d92d4dea",
+      "loja": "Mobly"
     },
     {
-      "id": "ac21d19c-3590-4a86-a9df-16bf6151e570",
-      "loja": "Noble Nature"
+      "id": "ae6c268a-3b83-4d4a-9e51-6dc4bf6408e5",
+      "loja": "Itatiaia"
     },
     {
       "id": "c364d4e3-56e2-4da9-a6ea-195716da559a",
@@ -423,12 +423,12 @@
       "loja": "Vapza Alimentos"
     },
     {
-      "id": "cb4ebfb0-1586-446d-a86b-b894d92d4dea",
-      "loja": "Mobly"
-    },
-    {
       "id": "d9a040f8-bb54-40d2-804b-150f007305d0",
       "loja": "Toymania"
+    },
+    {
+      "id": "eea9e7f4-4b3a-4ef1-ab69-c2f550b6bc84",
+      "loja": "Cicatrissim"
     },
     {
       "id": "e783798e-b219-48d6-9855-a7ad62d1d2c6",
@@ -483,10 +483,6 @@
       "loja": "Webfones"
     },
     {
-      "id": "eea9e7f4-4b3a-4ef1-ab69-c2f550b6bc84",
-      "loja": "Cicatrissim"
-    },
-    {
       "id": "efd916a7-faa3-417b-8581-d3afe03e849c",
       "loja": "Líquido"
     },
@@ -501,16 +497,16 @@
   ],
   "cards": [
     {
-      "id": "lc-f376196bb51eeb6e91d6",
+      "id": "lc-702411cbf76308b6fef1",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "story natal premiado 3",
-      "imagem": "",
-      "link": "https://lmdee.link/4jx70bC7ftce",
+      "titulo": "Ganhe 1 perfume 15ml nas compras acima de R$179. Ganhe 1 Body Splash nas compras acima de R$ 249",
+      "imagem": "https://cdn.lomadee.com.br/offer/e124f3a3-705d-451f-a2f3-0e0a42ba6058/banners/Imagem%20do%20Banner%20%288%29.png",
+      "link": "https://lmdee.link/IJj85twzvUdg",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2026-12-25T02:30:00.000Z",
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -557,30 +553,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-c0df37a67e36c787b97f",
+      "id": "lc-713dfd1393f07830bca0",
       "loja": "BALAROTI",
       "tipo": "promocao",
-      "titulo": "Aumento de comissão para produtos selecionados! Confira a disponibilidade dos produtos e crie seu link em nossa plataforma",
-      "imagem": "",
-      "link": "https://lmdee.link/D84HvjVAyTCr",
+      "titulo": "OPERAÇÃO BALAROTI LIMPA ESTOQUE",
+      "imagem": "https://cdn.lomadee.com.br/offer/2467c2ac-58fc-4248-b993-488c7e33ef3d/banners/Capa%20campanha.jpg",
+      "link": "https://lmdee.link/r93z7qxGDC2R",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-06-01T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-053308d467d6ae47258a",
-      "loja": "Beep Saúde",
-      "tipo": "promocao",
-      "titulo": "Use o cupom BEEPNATALLOMADEE e ganhe desconto nos serviços descritos na planilha",
-      "imagem": "",
-      "link": "https://lmdee.link/cWNcx6cfh0VQ",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-26T02:30:00.000Z",
+      "validade": "2026-12-19T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -595,6 +577,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": "2027-01-01T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-b4f60e49ba8d1bedcc59",
+      "loja": "Buddha SPA",
+      "tipo": "promocao",
+      "titulo": "Neste Natal, dê de presente um momento de pausa. ✨",
+      "imagem": "https://cdn.lomadee.com.br/offer/9cba6d1b-85d5-4258-ad96-55d797cf77e8/banners/Image%20%2851%29.jpg",
+      "link": "https://lmdee.link/gDtMMnHyL4u3",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -777,20 +773,6 @@
       "preco_anterior": null,
       "cupom": "FESTAKIDY",
       "validade": "2026-12-26T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-c3c58b73fc5560664c80",
-      "loja": "Lauri Esporte",
-      "tipo": "cupom",
-      "titulo": "Cupom 10% OFF em todo o site + 10% no Pix (até 20% OFF)",
-      "imagem": "",
-      "link": "https://lmdee.link/8xM2KXahA1NR",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "LOMADEE10",
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1089,16 +1071,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-eb0d178ecf0ce20a0833",
+      "id": "lc-e6e2d749e453a1552d52",
       "loja": "UP Kids",
-      "tipo": "promocao",
-      "titulo": "Na UPkids tem looks leves, confortáveis e cheios de charme para celebrar o Natal e o Ano Novo em família",
+      "tipo": "cupom",
+      "titulo": "Cupom de 20% de desconto",
       "imagem": "",
-      "link": "https://lmdee.link/P6ih7Vk9ZJuX",
+      "link": "https://lmdee.link/f7KNxXbDvxEZ",
       "preco": null,
       "preco_anterior": null,
-      "cupom": null,
-      "validade": "2027-01-01T02:30:00.000Z",
+      "cupom": "MAGIA20",
+      "validade": "2026-12-26T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1187,12 +1169,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-0cfed8ffc7e175def77a",
+      "id": "lc-f376196bb51eeb6e91d6",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "feed natal premiado 3",
+      "titulo": "story natal premiado 3",
       "imagem": "",
-      "link": "https://lmdee.link/lpyWjqleaMhd",
+      "link": "https://lmdee.link/4jx70bC7ftce",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1215,30 +1197,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-662bb9f215cdea378f41",
+      "id": "lc-c0df37a67e36c787b97f",
       "loja": "BALAROTI",
-      "tipo": "cupom",
-      "titulo": "10% OFF nas seguintes categorias: Jardinagem, Casa e decoração, Ferramentas, Iluminação, Louças, Pisos e porcelanatos, Elétrica, Metais, Portas e janelas",
+      "tipo": "promocao",
+      "titulo": "Aumento de comissão para produtos selecionados! Confira a disponibilidade dos produtos e crie seu link em nossa plataforma",
       "imagem": "",
-      "link": "https://lmdee.link/vuU8UnjsKTuM",
+      "link": "https://lmdee.link/D84HvjVAyTCr",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "LOMADEE",
-      "validade": "2027-02-11T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-c6bc9233d5dbc7df6ba8",
-      "loja": "Beep Saúde",
-      "tipo": "cupom",
-      "titulo": "Cupom de 15% em exames e 5% em vacinas, exceto gripe (avulsa) Atuação apenas no RJ, SP e DF",
-      "imagem": "",
-      "link": "https://lmdee.link/SMMDzag5yqcf",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "BEEPLOMADEE",
-      "validade": "2027-01-01T02:30:00.000Z",
+      "cupom": null,
+      "validade": "2027-06-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1341,20 +1309,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-9541c965b41fe29c5bf8",
-      "loja": "Lauri Esporte",
-      "tipo": "promocao",
-      "titulo": "Black Friday Outlet On Running: modelos On com desconto",
-      "imagem": "",
-      "link": "https://lmdee.link/mHIMy43nOEgS",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2027-01-01T02:59:59.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-adc627ac5aea6ca7fe4d",
       "loja": "Livrarias Curitiba",
       "tipo": "cupom",
@@ -1379,6 +1333,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": "2027-01-31T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-88db0c926054a9af9da1",
+      "loja": "Mundo Vem",
+      "tipo": "promocao",
+      "titulo": "[CATEGORIA] Ramequins",
+      "imagem": "",
+      "link": "https://lmdee.link/7MISKfU0QDZI",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1467,30 +1435,30 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-16f41120b64f89c51dea",
+      "id": "lc-eb0d178ecf0ce20a0833",
       "loja": "UP Kids",
       "tipo": "promocao",
-      "titulo": "Looks de Natal e Ano Novo! 🎄✨",
-      "imagem": "https://cdn.lomadee.com.br/offer/af4f57a5-f306-4360-9972-f160ce36460d/banners/imagem%20-%202026-11-26T145445.194.png",
-      "link": "https://lmdee.link/1k49ESJa3b38",
+      "titulo": "Na UPkids tem looks leves, confortáveis e cheios de charme para celebrar o Natal e o Ano Novo em família",
+      "imagem": "",
+      "link": "https://lmdee.link/P6ih7Vk9ZJuX",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2026-12-16T02:59:59.000Z",
+      "validade": "2027-01-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
     {
-      "id": "lc-4a2160dd8ea589ab15a3",
+      "id": "lc-f6c5bea34d7c09e890bf",
       "loja": "Vapza Alimentos",
-      "tipo": "promocao",
-      "titulo": "Ressaca Black Friday - Kits com até 30% OFF",
-      "imagem": "https://cdn.lomadee.com.br/offer/69f19869-5c0f-4336-a2f6-3c6796fc1b97/banners/Ressaca%20Black%20Friday%20%281%29.png",
-      "link": "https://lmdee.link/EEWgAbm4BDAu",
+      "tipo": "cupom",
+      "titulo": "Cupom de 10% de desconto no site todo!",
+      "imagem": "",
+      "link": "https://lmdee.link/0L3uJFpl7WR8",
       "preco": null,
       "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-16T02:30:00.000Z",
+      "cupom": "LOMADEE10",
+      "validade": "2027-08-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1523,12 +1491,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-2185a8dd97d6e339afa4",
+      "id": "lc-0cfed8ffc7e175def77a",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "story natal premiado 2",
+      "titulo": "feed natal premiado 3",
       "imagem": "",
-      "link": "https://lmdee.link/PUWvBDJt7Xf9",
+      "link": "https://lmdee.link/lpyWjqleaMhd",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1547,6 +1515,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": "2027-01-01T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-662bb9f215cdea378f41",
+      "loja": "BALAROTI",
+      "tipo": "cupom",
+      "titulo": "10% OFF nas seguintes categorias: Jardinagem, Casa e decoração, Ferramentas, Iluminação, Louças, Pisos e porcelanatos, Elétrica, Metais, Portas e janelas",
+      "imagem": "",
+      "link": "https://lmdee.link/vuU8UnjsKTuM",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "LOMADEE",
+      "validade": "2027-02-11T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1579,6 +1561,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-9c1c5c847b6d9a5aeb08",
+      "loja": "eles.®",
+      "tipo": "promocao",
+      "titulo": "Outubro Rosa elas.",
+      "imagem": "https://cdn.lomadee.com.br/offer/27cc1c2b-f455-4961-a476-13072d01e502/banners/Imagem%20do%20ChatGPT%209%20de%20out.%20de%202026%2C%2017_22_23.png",
+      "link": "https://lmdee.link/IQDiC3iOZkT3",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-68741d42f54954f6ead8",
       "loja": "Friopeças",
       "tipo": "cupom",
@@ -1599,20 +1595,6 @@
       "titulo": "Kidy Veloz - Melhor Tênis de Rodinha do Brasil",
       "imagem": "https://cdn.lomadee.com.br/offer/02d2a1d5-0129-4b9d-819a-427293614e7a/banners/BANNET-SITE-DESKTOP.jpg",
       "link": "https://lmdee.link/DQ4zxgtYfOlR",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-2e553e7e7f1573682358",
-      "loja": "Lauri Esporte",
-      "tipo": "promocao",
-      "titulo": "Columbia: tênis, jaquetas e mochilas com frete grátis",
-      "imagem": "",
-      "link": "https://lmdee.link/nnVKHtAkXS3W",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1663,26 +1645,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-f6c5bea34d7c09e890bf",
-      "loja": "Vapza Alimentos",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto no site todo!",
-      "imagem": "",
-      "link": "https://lmdee.link/0L3uJFpl7WR8",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "LOMADEE10",
-      "validade": "2027-08-01T02:59:59.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-86233e204d5ef9f6d91e",
+      "id": "lc-2185a8dd97d6e339afa4",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "feed natal premiado 2",
+      "titulo": "story natal premiado 2",
       "imagem": "",
-      "link": "https://lmdee.link/d2E2UFsE5r6Y",
+      "link": "https://lmdee.link/PUWvBDJt7Xf9",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1701,6 +1669,20 @@
       "preco_anterior": null,
       "cupom": "BF30",
       "validade": "2026-12-21T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-3bd2c1db834cf21116a8",
+      "loja": "eles.®",
+      "tipo": "cupom",
+      "titulo": "Preblack",
+      "imagem": "",
+      "link": "https://lmdee.link/iIBsvCOgPe2m",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "Preblack",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1725,20 +1707,6 @@
       "titulo": "Lançamento Rebecca Bonbon",
       "imagem": "https://cdn.lomadee.com.br/offer/20551a3f-6d67-4c0a-911d-0760296c8cab/banners/ChatGPT%20Image%202%20de%20out.%20de%202026%2C%2014_15_15.png",
       "link": "https://lmdee.link/c7Jp0CtiBhb7",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-316c78c018698bf2a7fd",
-      "loja": "Lauri Esporte",
-      "tipo": "promocao",
-      "titulo": "15% de cashback em todas as compras + frete grátis",
-      "imagem": "",
-      "link": "https://lmdee.link/D0GdBuj1W00U",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1775,12 +1743,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-404433c88d57f1654651",
+      "id": "lc-86233e204d5ef9f6d91e",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "story natal premiado 1",
+      "titulo": "feed natal premiado 2",
       "imagem": "",
-      "link": "https://lmdee.link/gWlimqX6LNNm",
+      "link": "https://lmdee.link/d2E2UFsE5r6Y",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1803,6 +1771,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-a6a3f910fb196b6de150",
+      "loja": "eles.®",
+      "tipo": "promocao",
+      "titulo": "PRÉ BLACK FRIDAY EMAGRECIMENTO ELES",
+      "imagem": "https://cdn.lomadee.com.br/offer/938705ff-f523-429f-b809-53ba601b317e/banners/banners_pre_black_eles_10_separados.zip",
+      "link": "https://lmdee.link/QbF7zsGwzdpL",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lp-86a6852f49763f3686c0",
       "loja": "Friopeças",
       "tipo": "produto",
@@ -1814,20 +1796,6 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Inverter Philco 12000 BTUs Frio 220V PAC12FC – Eficiência, conforto e sustentabilidade   O   Ar Condicionado Split Inverter   Philco 12000 BTUs Frio 220V PAC12FC combina tecnologia Eco Inverter, alt",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-3429e60e1eb7f0909053",
-      "loja": "Lauri Esporte",
-      "tipo": "promocao",
-      "titulo": "On Running: revenda oficial com frete grátis e 10% OFF no Pix",
-      "imagem": "",
-      "link": "https://lmdee.link/aI4Irq0svFM5",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -1859,12 +1827,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-8cc9a445a4d3b7d4134c",
+      "id": "lc-404433c88d57f1654651",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "feed natal premiado 1",
+      "titulo": "story natal premiado 1",
       "imagem": "",
-      "link": "https://lmdee.link/X9IxMpvUFgAr",
+      "link": "https://lmdee.link/gWlimqX6LNNm",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1929,12 +1897,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-71ccb9aed4a6f100ef6a",
+      "id": "lc-8cc9a445a4d3b7d4134c",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "story natal monte seu kit 3",
+      "titulo": "feed natal premiado 1",
       "imagem": "",
-      "link": "https://lmdee.link/BUDjjLabeLrP",
+      "link": "https://lmdee.link/X9IxMpvUFgAr",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1999,12 +1967,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-e61277845f669ab7f15b",
+      "id": "lc-71ccb9aed4a6f100ef6a",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "feed natal monte seu kit 3",
+      "titulo": "story natal monte seu kit 3",
       "imagem": "",
-      "link": "https://lmdee.link/BRYDulFENdyb",
+      "link": "https://lmdee.link/BUDjjLabeLrP",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2041,6 +2009,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-4bfe794e2b20b42f123c",
+      "loja": "Sawary",
+      "tipo": "promocao",
+      "titulo": "Temporada de Rodeio",
+      "imagem": "",
+      "link": "https://lmdee.link/xTfMf5WhGpiF",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-eea52423735c4368f992",
       "loja": "Soulier",
       "tipo": "promocao",
@@ -2055,12 +2037,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-bae860cab82cebfad55c",
+      "id": "lc-e61277845f669ab7f15b",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "story natal monte seu kit 2",
+      "titulo": "feed natal monte seu kit 3",
       "imagem": "",
-      "link": "https://lmdee.link/Q3YH6cqJ2B0O",
+      "link": "https://lmdee.link/BRYDulFENdyb",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2097,12 +2079,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-90a7c7f672da5d0ae47a",
+      "id": "lc-bae860cab82cebfad55c",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "feed natal monte seu kit 2",
+      "titulo": "story natal monte seu kit 2",
       "imagem": "",
-      "link": "https://lmdee.link/eZgDBohVEWxt",
+      "link": "https://lmdee.link/Q3YH6cqJ2B0O",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2139,12 +2121,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-7d1b19bfbc53eda51058",
+      "id": "lc-90a7c7f672da5d0ae47a",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "story natal monte seu kit 1",
+      "titulo": "feed natal monte seu kit 2",
       "imagem": "",
-      "link": "https://lmdee.link/TRnR5uT5BNPX",
+      "link": "https://lmdee.link/eZgDBohVEWxt",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2167,12 +2149,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-ebc15de0360b29405a6f",
+      "id": "lc-7d1b19bfbc53eda51058",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "feed natal monte seu kit 1",
+      "titulo": "story natal monte seu kit 1",
       "imagem": "",
-      "link": "https://lmdee.link/zlW8jYzdoA98",
+      "link": "https://lmdee.link/TRnR5uT5BNPX",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2195,12 +2177,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-dbbda5d480316eeaef40",
+      "id": "lc-ebc15de0360b29405a6f",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner natal premiado",
+      "titulo": "feed natal monte seu kit 1",
       "imagem": "",
-      "link": "https://lmdee.link/BPveqGSKxkVc",
+      "link": "https://lmdee.link/zlW8jYzdoA98",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2223,12 +2205,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-2209eb93897eba7c4332",
+      "id": "lc-dbbda5d480316eeaef40",
       "loja": "Amakha Paris",
       "tipo": "promocao",
       "titulo": "banner natal premiado",
       "imagem": "",
-      "link": "https://lmdee.link/Wa0g68feWU8O",
+      "link": "https://lmdee.link/BPveqGSKxkVc",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2251,12 +2233,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-b0e7de5506c0c15f309c",
+      "id": "lc-2209eb93897eba7c4332",
       "loja": "Amakha Paris",
       "tipo": "promocao",
       "titulo": "banner natal premiado",
       "imagem": "",
-      "link": "https://lmdee.link/n8A1FlCh3gtv",
+      "link": "https://lmdee.link/Wa0g68feWU8O",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2279,12 +2261,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-25c28d726594c7c20b36",
+      "id": "lc-b0e7de5506c0c15f309c",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner natal monte seu kit",
+      "titulo": "banner natal premiado",
       "imagem": "",
-      "link": "https://lmdee.link/Dnji5yk8VFLp",
+      "link": "https://lmdee.link/n8A1FlCh3gtv",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2307,12 +2289,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-9fe464fc1fe901531c52",
+      "id": "lc-25c28d726594c7c20b36",
       "loja": "Amakha Paris",
       "tipo": "promocao",
       "titulo": "banner natal monte seu kit",
       "imagem": "",
-      "link": "https://lmdee.link/zA6o1cPSkpug",
+      "link": "https://lmdee.link/Dnji5yk8VFLp",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2335,12 +2317,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-200572f6a02120ae8ca5",
+      "id": "lc-9fe464fc1fe901531c52",
       "loja": "Amakha Paris",
       "tipo": "promocao",
       "titulo": "banner natal monte seu kit",
       "imagem": "",
-      "link": "https://lmdee.link/7qN3MPDGfCmi",
+      "link": "https://lmdee.link/zA6o1cPSkpug",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2363,16 +2345,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-d4cb9f97875862d72b3c",
+      "id": "lc-200572f6a02120ae8ca5",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner elegance",
+      "titulo": "banner natal monte seu kit",
       "imagem": "",
-      "link": "https://lmdee.link/qBvcbqUpBWd7",
+      "link": "https://lmdee.link/7qN3MPDGfCmi",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": null,
+      "validade": "2026-12-25T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2388,6 +2370,20 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Philco 12000 BTUs Frio PAC12FI – 220 Volts    Climatização eficiente para o seu dia a dia   O   Ar Condicionado   Philco 12.000 BTUs Frio é a  escolha ideal para quem busca conforto térmico com prat",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-d4cb9f97875862d72b3c",
+      "loja": "Amakha Paris",
+      "tipo": "promocao",
+      "titulo": "banner elegance",
+      "imagem": "",
+      "link": "https://lmdee.link/qBvcbqUpBWd7",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2711,12 +2707,26 @@
       "validade": null,
       "descricao": "Flush K11 1 Litro para Limpeza de Refrigeração e Ar Condicionado    O   Flush K11 1 Litro para Limpeza de Refrigeração e Ar Condicionado   é um fluido inflamável para limpeza interna dos  sistemas de ar condicionado e re",
       "origem": "Lomadee"
+    },
+    {
+      "id": "lp-f75a452a0e7ef67bc479",
+      "loja": "Friopeças",
+      "tipo": "produto",
+      "titulo": "Ar Condicionado Split Teto Inverter Carrier Connect Xpower 36000 BTU/h Frio 42ZQVD36C5 – 220 Volts",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/230690/536555.jpg?v=638404274338670000",
+      "link": "https://lmdee.link/MAu8HR2ncRWW",
+      "preco": 103.18,
+      "preco_anterior": 147.11,
+      "cupom": null,
+      "validade": null,
+      "descricao": "Ar Condicionado Split Teto Inverter Carrier Connect Xpower 36000 BTU/h Frio 42ZQVD36C5 – 220 Volts    O  Ar Condicionado Split Teto Inverter Carrier Connect Xpower 36000 BTU/h Frio 42ZQVD36C5 – 220 Volts  conta com tecno",
+      "origem": "Lomadee"
     }
   ],
   "status": {
     "integracao": "api_oficial",
-    "com_ofertas": 158,
-    "marcas": 124,
+    "com_ofertas": 159,
+    "marcas": 123,
     "campanhas": 120,
     "produtos": 60,
     "links_solicitados": 45,
