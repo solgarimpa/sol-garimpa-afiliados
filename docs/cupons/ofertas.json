@@ -1,31 +1,9 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-16T05:16:25.305569Z",
-  "total": 131,
+  "atualizado_em": "2026-12-16T16:08:55.022652Z",
+  "total": 130,
   "ofertas": [
-    {
-      "id": "4209998",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "40% OFF em produtos selecionados com o cupom CUPOMZASSO",
-      "descricao": "40% OFF em produtos selecionados com o cupom CUPOMZASSO",
-      "termos": "..",
-      "cupom": "CUPOMZASSO",
-      "validade": "2026-12-16T13:00:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCUPOMZASSO"
-    },
-    {
-      "id": "4209995",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "15% OFF em produtos selecionados com o cupom MIMO15",
-      "descricao": "15% OFF em produtos selecionados com o cupom MIMO15",
-      "termos": "..",
-      "cupom": "MIMO15",
-      "validade": "2026-12-16T14:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMIMO15"
-    },
     {
       "id": "4210008",
       "loja": "Kabum BR",
@@ -905,6 +883,17 @@
       "cupom": "AFFSRBFBO",
       "validade": "2027-01-01T05:56:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=76364&awinaffid=3110826&ued=https%3A%2F%2Fstore.sirui.com%2Fpages%2Fexclusive-deals"
+    },
+    {
+      "id": "4210881",
+      "loja": "Farmácias Indiana BR",
+      "tipo": "cupom",
+      "titulo": "R$ 15 OFF em compras a partir de R$ 149 com o cupom VERAO15",
+      "descricao": "R$ 15 OFF em compras a partir de R$ 149 com o cupom VERAO15",
+      "termos": "..",
+      "cupom": "VERAO15",
+      "validade": "2027-01-02T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2F"
     },
     {
       "id": "4182082",

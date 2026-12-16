@@ -1,11 +1,11 @@
 {
   "titulo": "Os melhores cupons de Desconto atualizados",
-  "atualizado_em": "2026-12-16T05:16:26.155679Z",
-  "total": 130,
-  "total_cupons": 89,
+  "atualizado_em": "2026-12-16T16:08:55.950932Z",
+  "total": 129,
+  "total_cupons": 88,
   "total_promocoes": 41,
   "fontes": {
-    "Awin": 130,
+    "Awin": 129,
     "Rakuten": "desatualizada",
     "Lomadee": "desatualizada"
   },
@@ -383,6 +383,18 @@
       "rede": "Awin"
     },
     {
+      "id": "c11223d14539bbd85f",
+      "loja": "Farmácias Indiana BR",
+      "tipo": "cupom",
+      "titulo": "R$ 15 OFF em compras a partir de R$ 149 com o cupom VERAO15",
+      "descricao": "R$ 15 OFF em compras a partir de R$ 149 com o cupom VERAO15",
+      "termos": "..",
+      "cupom": "VERAO15",
+      "validade": "2027-01-02T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2F",
+      "rede": "Awin"
+    },
+    {
       "id": "26dec64f93509dacb5",
       "loja": "Fast Technology Limited",
       "tipo": "cupom",
@@ -527,18 +539,6 @@
       "rede": "Awin"
     },
     {
-      "id": "c109dd7bcfe723ebc4",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "15% OFF em produtos selecionados com o cupom MIMO15",
-      "descricao": "15% OFF em produtos selecionados com o cupom MIMO15",
-      "termos": "..",
-      "cupom": "MIMO15",
-      "validade": "2026-12-16T14:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMIMO15",
-      "rede": "Awin"
-    },
-    {
       "id": "b9007a4ba7a61b1503",
       "loja": "Kabum BR",
       "tipo": "cupom",
@@ -572,18 +572,6 @@
       "cupom": "JBL25",
       "validade": "2027-09-26T02:59:59Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP3PJBL25OFF",
-      "rede": "Awin"
-    },
-    {
-      "id": "937631c178d611168b",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "40% OFF em produtos selecionados com o cupom CUPOMZASSO",
-      "descricao": "40% OFF em produtos selecionados com o cupom CUPOMZASSO",
-      "termos": "..",
-      "cupom": "CUPOMZASSO",
-      "validade": "2026-12-16T13:00:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCUPOMZASSO",
       "rede": "Awin"
     },
     {
