@@ -1,9 +1,9 @@
 {
   "market": "ifood",
   "name": "iFood",
-  "generatedAt": "2026-12-16T14:53:09+00:00",
+  "generatedAt": "2026-12-16T18:58:48+00:00",
   "refreshMinutes": 30,
-  "count": 34,
+  "count": 39,
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -12,7 +12,7 @@
     },
     "Meliuz": {
       "ok": true,
-      "quantidade": 33
+      "quantidade": 38
     },
     "Seletronic": {
       "ok": true,
@@ -27,7 +27,7 @@
   "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
   "coupons": [
     {
-      "title": "Ganhe R$25 OFF com o cupom iFood",
+      "title": "Cupom iFood com R$25 de economia",
       "couponCode": "GANHE25",
       "discountText": "R$ 25 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -35,19 +35,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "15% OFF no pedido com cupom de desconto iFood",
-      "couponCode": "DESCONTO15",
-      "discountText": "15% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -59,31 +47,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Até R$10 de economia com voucher iFood",
-      "couponCode": "BR4S1L",
-      "discountText": "OFERTA",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Até R$15 OFF aplicando cupom de desconto iFood",
-      "couponCode": "PEDIUBEU",
-      "discountText": "R$ 15 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -95,7 +59,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -107,19 +71,31 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "Compras de mercado com R$20 OFF",
-      "couponCode": "MERCADOTHEO",
-      "discountText": "R$ 20 OFF",
+      "title": "Consiga até R$15 OFF com voucher iFood",
+      "couponCode": "TIGAS",
+      "discountText": "R$ 15 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Corte R$10 do pedido com cupom de desconto iFood",
+      "couponCode": "VIGOROSO10",
+      "discountText": "R$ 10 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -131,7 +107,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -143,7 +119,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -155,11 +131,11 @@
       "sourceUrl": "https://ofertas.seletronic.com.br/loja/ifood/cupons/",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "Desconto de 15% para pedir no Ifood",
+      "title": "Desconto de 15% para pedir no iFood",
       "couponCode": "OFERTA15",
       "discountText": "15% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -167,31 +143,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Economize R$10 com o código promocional iFood",
-      "couponCode": "CUC415",
-      "discountText": "R$ 10 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Economize R$10 nos seus pedidos com cupom iFood",
-      "couponCode": "VIGOROSO10",
-      "discountText": "R$ 10 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -203,23 +155,23 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "Farmácia com até R$15 OFF aplicando código iFood",
-      "couponCode": "FARMAOFF",
-      "discountText": "R$ 15 OFF",
+      "title": "Faça pedidos com R$10 OFF no cupom iFood",
+      "couponCode": "BR4S1L",
+      "discountText": "R$ 10 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "Farmácia com R$20 de desconto no código iFood",
+      "title": "Farmácia com R$20 OFF no cupom de desconto iFood",
       "couponCode": "FARMACOMISA",
       "discountText": "R$ 20 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -227,19 +179,31 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "Farmácia no iFood com até R$20 de desconto",
-      "couponCode": "FARMAON",
-      "discountText": "R$ 20 OFF",
+      "title": "Ganhe até R$30 de desconto no cupom iFood mercado",
+      "couponCode": "VEMMERCADO",
+      "discountText": "R$ 30 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Garanta até R$15 de economia no iFood",
+      "couponCode": "M3LHOR15",
+      "discountText": "R$ 15 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -251,35 +215,71 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "Mercado no iFood com R$40 de economia",
+      "title": "Leve R$40 OFF no cupom de desconto iFood",
       "couponCode": "MERCADO25",
-      "discountText": "OFERTA",
+      "discountText": "R$ 40 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "Obtenha até R$15 OFF com voucher iFood",
-      "couponCode": "TIGAS",
+      "title": "Libere até R$15 OFF no app do iFood",
+      "couponCode": "CUIDADOON",
       "discountText": "R$ 15 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "Peça pelo app com R$10 OFF no cupom iFood",
+      "title": "Mais R$10 OFF com cupom iFood",
+      "couponCode": "CUC415",
+      "discountText": "R$ 10 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Obtenha até R$15 OFF com cupom de desconto iFood",
+      "couponCode": "PEDIUBEU",
+      "discountText": "R$ 15 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Padaria com R$10 OFF no cupom de desconto iFood",
+      "couponCode": "10PAESFR3SC0S",
+      "discountText": "R$ 10 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Peça pelo app com R$10 OFF no código iFood",
       "couponCode": "M4RCO10",
       "discountText": "R$ 10 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -287,7 +287,31 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Pegue até R$20 OFF com cupom de desconto iFood",
+      "couponCode": "FARMAON",
+      "discountText": "R$ 20 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Pet shop com R$15 de desconto no cupom iFood",
+      "couponCode": "MIAUPEDIU",
+      "discountText": "R$ 15 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -299,7 +323,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Poupe R$15 usando cupom de desconto iFood",
+      "couponCode": "PM15OFF",
+      "discountText": "R$ 15 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -311,7 +347,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -323,11 +359,59 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "R$20 OFF nas compras de mercado com cupom iFood",
+      "title": "Receba 15% OFF no pedido com cupom iFood",
+      "couponCode": "DESCONTO15",
+      "discountText": "15% OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Resgate até R$15 OFF no cupom iFood",
+      "couponCode": "FARMA15",
+      "discountText": "R$ 15 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Seu delivery com R$20 OFF no iFood",
+      "couponCode": "MERCADOTHEO",
+      "discountText": "R$ 20 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Tenha até R$15 OFF com cupom de desconto iFood",
+      "couponCode": "FARMAOFF",
+      "discountText": "R$ 15 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Use o cupom iFood e receba R$20 OFF",
       "couponCode": "IFOOD20MERCADO",
       "discountText": "R$ 20 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -335,7 +419,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
@@ -347,91 +431,67 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     },
     {
-      "title": "Farmácia com R$15 OFF usando cupom de desconto iFood",
+      "title": "Almoço a partir de R$10 com entrega grátis",
       "couponCode": "",
-      "discountText": "R$ 15 OFF",
+      "discountText": "OFERTA",
+      "description": "Pratos selecionados a partir de R$10 com entrega grátis no app",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "iFood Turbo com até 50% OFF e entrega rápida",
+      "couponCode": "",
+      "discountText": "50% OFF",
+      "description": "Pedidos do iFood Turbo com até 50% de desconto e entrega em até 20 minutos",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Ofertas imperdíveis no iFood com até 50% OFF",
+      "couponCode": "",
+      "discountText": "50% OFF",
+      "description": "Restaurantes e lojas selecionados com até 50% de desconto no app",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Promoções de mercado e farmácia no iFood",
+      "couponCode": "",
+      "discountText": "OFERTA",
+      "description": "Promoções em mercados e farmácias parceiros no app",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-16T18:58:48+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Restaurantes com R$12 OFF no cupom de desconto iFood",
+      "couponCode": "",
+      "discountText": "R$ 12 OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Garanta até R$15 de economia no código promocional iFood",
-      "couponCode": "",
-      "discountText": "R$ 15 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Itens de farmácia e mercado com até R$15 OFF no app",
-      "couponCode": "",
-      "discountText": "R$ 15 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Mercado e farmácia no iFood com até R$30 de desconto",
-      "couponCode": "",
-      "discountText": "R$ 30 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Padaria com R$10 de desconto no código promocional iFood",
-      "couponCode": "",
-      "discountText": "R$ 10 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Pet shop no iFood com R$15 de desconto no cupom iFood",
-      "couponCode": "",
-      "discountText": "R$ 15 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Produtos de farmácia com até R$15 OFF no cupom iFood",
-      "couponCode": "",
-      "discountText": "R$ 15 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-16T14:53:09+00:00",
+      "observedAt": "2026-12-16T18:58:48+00:00",
       "status": "listed"
     }
   ]
