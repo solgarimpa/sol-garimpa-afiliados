@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-16T18:03:56+00:00",
+  "atualizado_em": "2026-12-17T00:16:24+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -1103,16 +1103,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-ec5faf0c3f105806da22",
+      "id": "lc-0015e0e5ee4fb0b5cf5b",
       "loja": "Vapza Alimentos",
       "tipo": "promocao",
-      "titulo": "Verão com Vapza - 15% OFF",
-      "imagem": "https://cdn.lomadee.com.br/offer/989c3fa4-a605-46c4-820f-dd754d86932f/banners/Lomadee%20Ver%C3%A3o%20%20%283%29.png",
-      "link": "https://lmdee.link/GSZmvcGoIutB",
+      "titulo": "Todos os kits com até 20% OFF",
+      "imagem": "https://cdn.lomadee.com.br/offer/0c46764c-2886-40d9-899a-7ec01b1a0467/banners/AF126%202026%20-%2012436%20PECAS%20ECOM%20AGOSTO%20TODOS%20OS%20KITS_1200x1200.jpg",
+      "link": "https://lmdee.link/jdr0zv965aUb",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-02-01T02:30:00.000Z",
+      "validade": "2027-03-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1341,20 +1341,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-88db0c926054a9af9da1",
-      "loja": "Mundo Vem",
-      "tipo": "promocao",
-      "titulo": "[CATEGORIA] Ramequins",
-      "imagem": "",
-      "link": "https://lmdee.link/7MISKfU0QDZI",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-7b0567b592bd87d36870",
       "loja": "POMANDER",
       "tipo": "cupom",
@@ -1453,16 +1439,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-715fd1fb12d2a211fe00",
+      "id": "lc-ec5faf0c3f105806da22",
       "loja": "Vapza Alimentos",
       "tipo": "promocao",
-      "titulo": "Natal Sem Perrengue - 15% OFF em produtos para a Ceia!",
-      "imagem": "https://cdn.lomadee.com.br/offer/429ce8e7-af95-4955-beb6-438c93031ded/banners/NATAL-SEM-PERRENGUE---1920-X-600.png",
-      "link": "https://lmdee.link/nM0rNhqgVwNB",
+      "titulo": "Verão com Vapza - 15% OFF",
+      "imagem": "https://cdn.lomadee.com.br/offer/989c3fa4-a605-46c4-820f-dd754d86932f/banners/Lomadee%20Ver%C3%A3o%20%20%283%29.png",
+      "link": "https://lmdee.link/GSZmvcGoIutB",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-01T02:30:00.000Z",
+      "validade": "2027-02-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1649,16 +1635,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-f6c5bea34d7c09e890bf",
+      "id": "lc-715fd1fb12d2a211fe00",
       "loja": "Vapza Alimentos",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto no site todo!",
-      "imagem": "",
-      "link": "https://lmdee.link/0L3uJFpl7WR8",
+      "tipo": "promocao",
+      "titulo": "Natal Sem Perrengue - 15% OFF em produtos para a Ceia!",
+      "imagem": "https://cdn.lomadee.com.br/offer/429ce8e7-af95-4955-beb6-438c93031ded/banners/NATAL-SEM-PERRENGUE---1920-X-600.png",
+      "link": "https://lmdee.link/nM0rNhqgVwNB",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "LOMADEE10",
-      "validade": "2027-08-01T02:59:59.000Z",
+      "cupom": null,
+      "validade": "2027-01-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1757,6 +1743,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-f6c5bea34d7c09e890bf",
+      "loja": "Vapza Alimentos",
+      "tipo": "cupom",
+      "titulo": "Cupom de 10% de desconto no site todo!",
+      "imagem": "",
+      "link": "https://lmdee.link/0L3uJFpl7WR8",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "LOMADEE10",
+      "validade": "2027-08-01T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
