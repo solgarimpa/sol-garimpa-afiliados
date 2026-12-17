@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-17T18:29:50+00:00",
+  "atualizado_em": "2026-12-17T22:51:46+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -179,10 +179,6 @@
       "loja": "Óticas Foto Paulo"
     },
     {
-      "id": "5c3bec7a-fe41-40bb-9a16-684289117b36",
-      "loja": "Mérito Comercial"
-    },
-    {
       "id": "47bd349b-102f-408e-957c-dd0f5a5a82fe",
       "loja": "Super Pro Atacado"
     },
@@ -205,6 +201,10 @@
     {
       "id": "4df457ad-c0ca-469d-8608-7bb9620392fa",
       "loja": "Angeloni"
+    },
+    {
+      "id": "7f241a92-3f89-4346-86ab-babace37ef8a",
+      "loja": "Ferramentas Kennedy"
     },
     {
       "id": "7ca3d59d-fd91-4759-82f4-cc4f4ce65d42",
@@ -267,8 +267,8 @@
       "loja": "Shopinfo"
     },
     {
-      "id": "7f241a92-3f89-4346-86ab-babace37ef8a",
-      "loja": "Ferramentas Kennedy"
+      "id": "ac21d19c-3590-4a86-a9df-16bf6151e570",
+      "loja": "Noble Nature"
     },
     {
       "id": "9efd44a3-ec80-488e-afe3-86b2394d5f93",
@@ -335,12 +335,12 @@
       "loja": "UVLine"
     },
     {
-      "id": "ae6c268a-3b83-4d4a-9e51-6dc4bf6408e5",
-      "loja": "Itatiaia"
+      "id": "cb4ebfb0-1586-446d-a86b-b894d92d4dea",
+      "loja": "Mobly"
     },
     {
-      "id": "ac21d19c-3590-4a86-a9df-16bf6151e570",
-      "loja": "Noble Nature"
+      "id": "ae6c268a-3b83-4d4a-9e51-6dc4bf6408e5",
+      "loja": "Itatiaia"
     },
     {
       "id": "c364d4e3-56e2-4da9-a6ea-195716da559a",
@@ -423,12 +423,12 @@
       "loja": "Vapza Alimentos"
     },
     {
-      "id": "cb4ebfb0-1586-446d-a86b-b894d92d4dea",
-      "loja": "Mobly"
-    },
-    {
       "id": "d9a040f8-bb54-40d2-804b-150f007305d0",
       "loja": "Toymania"
+    },
+    {
+      "id": "eea9e7f4-4b3a-4ef1-ab69-c2f550b6bc84",
+      "loja": "Cicatrissim"
     },
     {
       "id": "e783798e-b219-48d6-9855-a7ad62d1d2c6",
@@ -481,10 +481,6 @@
     {
       "id": "e5f81b99-b74b-488f-9fd8-ef44e2c7aa87",
       "loja": "Webfones"
-    },
-    {
-      "id": "eea9e7f4-4b3a-4ef1-ab69-c2f550b6bc84",
-      "loja": "Cicatrissim"
     },
     {
       "id": "efd916a7-faa3-417b-8581-d3afe03e849c",
@@ -2744,7 +2740,7 @@
   "status": {
     "integracao": "api_oficial",
     "com_ofertas": 160,
-    "marcas": 124,
+    "marcas": 123,
     "campanhas": 120,
     "produtos": 60,
     "links_solicitados": 45,
