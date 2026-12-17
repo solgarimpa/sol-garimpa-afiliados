@@ -1,20 +1,9 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-17T10:38:27.084706Z",
-  "total": 131,
+  "atualizado_em": "2026-12-17T16:58:36.362030Z",
+  "total": 144,
   "ofertas": [
-    {
-      "id": "4210887",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em itens selecionados com o cupom KORUJAO. Válido das 20h do dia 16/12 até as 9h do dia 17/12",
-      "descricao": "10% OFF em itens selecionados com o cupom KORUJAO. Válido das 20h do dia 16/12 até as 9h do dia 17/12",
-      "termos": "..",
-      "cupom": "KORUJAO",
-      "validade": "2026-12-17T12:00:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FKORUJAO"
-    },
     {
       "id": "4209921",
       "loja": "Kabum BR",
@@ -27,6 +16,83 @@
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMAGA5OFF"
     },
     {
+      "id": "4212949",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "8% OFF em produtos selecionados com o cupom CASADINHO",
+      "descricao": "8% OFF em produtos selecionados com o cupom CASADINHO",
+      "termos": "..",
+      "cupom": "CASADINHO",
+      "validade": "2026-12-18T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1CASADINHO"
+    },
+    {
+      "id": "4212925",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em produtos selecionados com o cupom ARIEL10",
+      "descricao": "10% OFF em produtos selecionados com o cupom ARIEL10",
+      "termos": "..",
+      "cupom": "ARIEL10",
+      "validade": "2026-12-18T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FARIEL10"
+    },
+    {
+      "id": "4213039",
+      "loja": "Kabum BR",
+      "tipo": "promocao",
+      "titulo": "Monitor Gamer Asus ROG Strix 27\" QHD 220Hz 0.3ms Fast IPS VRR G-Sync FreeSync HDR 400 Altura Ajustável - XG27ACSR",
+      "descricao": "Monitor Gamer Asus ROG Strix 27\" QHD 220Hz 0.3ms Fast IPS VRR G-Sync FreeSync HDR 400 Altura Ajustável - XG27ACSR",
+      "termos": "..",
+      "cupom": "",
+      "validade": "2026-12-18T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1017204"
+    },
+    {
+      "id": "4213038",
+      "loja": "Kabum BR",
+      "tipo": "promocao",
+      "titulo": "Placa de Vídeo Husky Alpha RTX 3060 Nvidia 12GB GDDR6 192-Bit Dual Fan HDMI 3x DisplayPort - HVG023060",
+      "descricao": "Placa de Vídeo Husky Alpha RTX 3060 Nvidia 12GB GDDR6 192-Bit Dual Fan HDMI 3x DisplayPort - HVG023060",
+      "termos": "..",
+      "cupom": "",
+      "validade": "2026-12-18T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F996572"
+    },
+    {
+      "id": "4213037",
+      "loja": "Kabum BR",
+      "tipo": "promocao",
+      "titulo": "Robô Aspirador e Passa Pano KaBuM! Smart K800 Mapeia a Laser 5 Modos de Limpeza 5000Pa App Recarga Automática Preto - KSAR800PT",
+      "descricao": "Robô Aspirador e Passa Pano KaBuM! Smart K800 Mapeia a Laser 5 Modos de Limpeza 5000Pa App Recarga Automática Preto - KSAR800PT",
+      "termos": "..",
+      "cupom": "",
+      "validade": "2026-12-18T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1007404"
+    },
+    {
+      "id": "4213036",
+      "loja": "Kabum BR",
+      "tipo": "promocao",
+      "titulo": "Ar Condicionado Portátil KaBuM! Smart 700 12000 BTUs Quente e Frio Controle via App Alexa/Google Assistente 127V Branco - KSAC700BR127",
+      "descricao": "Ar Condicionado Portátil KaBuM! Smart 700 12000 BTUs Quente e Frio Controle via App Alexa/Google Assistente 127V Branco - KSAC700BR127",
+      "termos": "..",
+      "cupom": "",
+      "validade": "2026-12-18T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F518298"
+    },
+    {
+      "id": "4213035",
+      "loja": "Kabum BR",
+      "tipo": "promocao",
+      "titulo": "Fonte XPG Core Reactor II VE 850W 80 Plus Gold Modular PFC Ativo Preto - 75261436",
+      "descricao": "Fonte XPG Core Reactor II VE 850W 80 Plus Gold Modular PFC Ativo Preto - 75261436",
+      "termos": "..",
+      "cupom": "",
+      "validade": "2026-12-18T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F514896"
+    },
+    {
       "id": "4206621",
       "loja": "Kabum BR",
       "tipo": "cupom",
@@ -36,6 +102,50 @@
       "cupom": "CASATECH20",
       "validade": "2026-12-18T13:00:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCASATECH20"
+    },
+    {
+      "id": "4212954",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "R$ 300 OFF no Bundle Console Nintendo Switch 2 256GB com Sports Resort Digital e 3 Meses de Nintendo Switch Online com o cupom 300DEPRAIA",
+      "descricao": "R$ 300 OFF no Bundle Console Nintendo Switch 2 256GB com Sports Resort Digital e 3 Meses de Nintendo Switch Online com o cupom 300DEPRAIA",
+      "termos": "..",
+      "cupom": "300DEPRAIA",
+      "validade": "2026-12-18T14:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1074649%2Fbundle-console-nintendo-switch-2-com-sports-resort-digital-e-3-meses-nintendo-switch-online-256gb-tela-lcd-7-9-12-esportes-joy-con-2-ate-4-jogadores-locais-e-multiplayer-online"
+    },
+    {
+      "id": "4212946",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "25% OFF no Jogo God of War Laufey para PS5 com o cupom CHAMAOPAI",
+      "descricao": "25% OFF no Jogo God of War Laufey para PS5 com o cupom CHAMAOPAI",
+      "termos": "..",
+      "cupom": "CHAMAOPAI",
+      "validade": "2026-12-18T14:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1076394%2Fjogo-god-of-war-laufey-para-ps5-1000052677"
+    },
+    {
+      "id": "4212942",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "45% OFF no Jogo Marvel's Wolverine para PS5 com o cupom TIOLOGAN",
+      "descricao": "45% OFF no Jogo Marvel's Wolverine para PS5 com o cupom TIOLOGAN",
+      "termos": "..",
+      "cupom": "TIOLOGAN",
+      "validade": "2026-12-18T14:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1028028%2Fjogo-marvel-s-wolverine-ps5-1000052329"
+    },
+    {
+      "id": "4212937",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "45% OFF no Jogo EA Sports FC 26 para PS5 com o cupom TAIMPEDIDO",
+      "descricao": "45% OFF no Jogo EA Sports FC 26 para PS5 com o cupom TAIMPEDIDO",
+      "termos": "..",
+      "cupom": "TAIMPEDIDO",
+      "validade": "2026-12-18T14:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F916677%2Fjogo-ea-sports-fc-26-ps5-ea000011ps5"
     },
     {
       "id": "4210009",
@@ -148,6 +258,17 @@
       "link": "https://www.awin1.com/cread.php?awinmid=76364&awinaffid=3110826&ued=https%3A%2F%2Fstore.sirui.com%2Fpages%2Fsales-1"
     },
     {
+      "id": "4212929",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "15% OFF em produtos selecionados com o cupom FRIOZINHO",
+      "descricao": "15% OFF em produtos selecionados com o cupom FRIOZINHO",
+      "termos": "..",
+      "cupom": "FRIOZINHO",
+      "validade": "2026-12-21T12:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FFRIOZINHO"
+    },
+    {
       "id": "4211615",
       "loja": "Kabum BR",
       "tipo": "cupom",
@@ -181,6 +302,17 @@
       "link": "https://www.awin1.com/cread.php?awinmid=127159&awinaffid=3110826&ued=https%3A%2F%2Fwww.oceane.com.br%2Fkits-de-natal"
     },
     {
+      "id": "4212933",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "5% OFF em produtos selecionados com o cupom AJAZZ5",
+      "descricao": "5% OFF em produtos selecionados com o cupom AJAZZ5",
+      "termos": "..",
+      "cupom": "AJAZZ5",
+      "validade": "2026-12-24T13:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FAJAZZ5"
+    },
+    {
       "id": "4178339",
       "loja": "Lauri Esporte",
       "tipo": "promocao",
@@ -190,6 +322,17 @@
       "cupom": "",
       "validade": "2026-12-25T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=118977&awinaffid=3110826&ued=https%3A%2F%2Fwww.lauriesporte.com.br%2Fmarcas%2Fon-running%3Fsort_by%3Drelevance"
+    },
+    {
+      "id": "4212961",
+      "loja": "VX Case BR",
+      "tipo": "cupom",
+      "titulo": "Cupom de 10% OFF em todo o site. Válido de 14/12 a 26/12.",
+      "descricao": "Cupom de 10% OFF em todo o site. Válido de 14/12 a 26/12.",
+      "termos": "..",
+      "cupom": "NATALVX",
+      "validade": "2026-12-27T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=117795&awinaffid=3110826&ued=https%3A%2F%2Fwww.vxcase.com.br%2Fpages%2Fnatal-vx-case"
     },
     {
       "id": "4205131",
