@@ -1,13 +1,13 @@
 {
   "titulo": "Os melhores cupons de Desconto atualizados",
-  "atualizado_em": "2026-12-18T01:01:38.685486Z",
-  "total": 344,
-  "total_cupons": 150,
-  "total_promocoes": 194,
+  "atualizado_em": "2026-12-18T06:42:58.490665Z",
+  "total": 266,
+  "total_cupons": 117,
+  "total_promocoes": 149,
   "fontes": {
-    "Awin": 182,
+    "Awin": 135,
     "Rakuten": 131,
-    "Lomadee": 31
+    "Lomadee": "desatualizada"
   },
   "ofertas": [
     {
@@ -21,30 +21,6 @@
       "validade": "2028-01-05T13:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=123238&awinaffid=3110826&ued=https%3A%2F%2Fgestao.galiciaeducacao.com.br",
       "rede": "Awin"
-    },
-    {
-      "id": "3087181d05808d7ae4",
-      "loja": "Autoamerica Store",
-      "tipo": "cupom",
-      "titulo": "Lançamento FOG FREE 10%OFF",
-      "descricao": "",
-      "termos": "",
-      "cupom": "FOG10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/k09qDyTHAOyy",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "99b76a5df4db8baf29",
-      "loja": "BALAROTI",
-      "tipo": "cupom",
-      "titulo": "10% OFF nas seguintes categorias: Jardinagem, Casa e decoração, Ferramentas, Iluminação, Louças, Pisos e porcelanatos, Elétrica, Metais, Portas e janelas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE",
-      "validade": "2027-02-11T02:30:00Z",
-      "link": "https://lmdee.link/vuU8UnjsKTuM",
-      "rede": "Lomadee"
     },
     {
       "id": "25c8608776b2a8194f",
@@ -107,90 +83,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "326be716b1fd788d52",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% off em todo o site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "Lomadee10",
-      "validade": null,
-      "link": "https://lmdee.link/B3ZrjMqddZCX",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "69dc36be630e66db4f",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 15,00 de desconto",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF15",
-      "validade": "2026-12-21T02:59:59Z",
-      "link": "https://lmdee.link/dmjDKSrBDuLU",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "ff5c81c47be235220b",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 25,00 de desconto",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF25",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/GqRkhjRYPgqQ",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "ef7d6e831df5c9e16d",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 30,00 de desconto",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF30",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/ZRRmk8yWNuhM",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "6fb8b62ade35b1c2c6",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 50,00 de desconto na Panela de Pressão Indução Brinox Antiaderente Ceramic Life Pressure 6,8 Litros Ø24cm Vanilla",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF50EXTRA",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/jqpvsnRfWwhm",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "af19a5a02d0026f911",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "R$ 100 em compras acima de R$699",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF100",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/mGEeBYw6ZwcY",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "f13eaa0f3f9143359b",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "R$ 50 em compras acima de R$399",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF50",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/nRs51ZGLWI6v",
-      "rede": "Lomadee"
-    },
-    {
       "id": "46414c611ad3e8fa67",
       "loja": "C&A BR",
       "tipo": "cupom",
@@ -201,30 +93,6 @@
       "validade": "2030-01-02T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17648&awinaffid=3110826&ued=https%3A%2F%2Fwww.cea.com.br%2F",
       "rede": "Awin"
-    },
-    {
-      "id": "7e24d56327ffdea3ba",
-      "loja": "China in Box",
-      "tipo": "cupom",
-      "titulo": "CHINAVALIDO",
-      "descricao": "",
-      "termos": "",
-      "cupom": "25%",
-      "validade": "2026-12-31T04:00:00Z",
-      "link": "https://lmdee.link/3127yTc4Iirh",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "588eaee50ddad11f81",
-      "loja": "Coza",
-      "tipo": "cupom",
-      "titulo": "Cupom de 20% off em todo o site!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "Lomadee20",
-      "validade": null,
-      "link": "https://lmdee.link/EXXfFSuBtslm",
-      "rede": "Lomadee"
     },
     {
       "id": "7d4a5dbb2653d78cc5",
@@ -249,18 +117,6 @@
       "validade": "2028-01-01T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=129043&awinaffid=3110826&ued=https%3A%2F%2Fwww.dafiti.com.br%2F",
       "rede": "Awin"
-    },
-    {
-      "id": "6e83bf98d0b2b4192e",
-      "loja": "Desconto Aqui",
-      "tipo": "cupom",
-      "titulo": "10% off nos livros selecionados (Valor mínimo: R$ 129,90)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "NATAL10",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/9h38Ubv5EC0n",
-      "rede": "Lomadee"
     },
     {
       "id": "1c2e91a8ab21a85834",
@@ -671,42 +527,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "a4f836142a3b9bdde1",
-      "loja": "Friopeças",
-      "tipo": "cupom",
-      "titulo": "R$150 off em itens selecionados LG",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAISLG150",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/oEKZnhzv9m9e",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "e49816b0db7e69c38d",
-      "loja": "Friopeças",
-      "tipo": "cupom",
-      "titulo": "R$150 off em itens selecionados Midea",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAISMIDEA150",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/Md3vefBwuoVQ",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "6c129447d21d749121",
-      "loja": "Friopeças",
-      "tipo": "cupom",
-      "titulo": "R$200 off em itens selecionados VIX",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAISVIX200",
-      "validade": null,
-      "link": "https://lmdee.link/3Nt3EQeKpyAP",
-      "rede": "Lomadee"
-    },
-    {
       "id": "a4c9a41cc74e2f6e9b",
       "loja": "Hipervarejo BR",
       "tipo": "cupom",
@@ -788,18 +608,6 @@
       "cupom": "PERI10",
       "validade": "2027-01-01T02:59:59Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FPERI10",
-      "rede": "Awin"
-    },
-    {
-      "id": "4c0196fbea7235b2c1",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em produtos selecionados com o cupom ARIEL10",
-      "descricao": "10% OFF em produtos selecionados com o cupom ARIEL10",
-      "termos": "..",
-      "cupom": "ARIEL10",
-      "validade": "2026-12-18T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FARIEL10",
       "rede": "Awin"
     },
     {
@@ -1067,18 +875,6 @@
       "rede": "Awin"
     },
     {
-      "id": "9c935040aae58f4666",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "8% OFF em produtos selecionados com o cupom CASADINHO",
-      "descricao": "8% OFF em produtos selecionados com o cupom CASADINHO",
-      "termos": "..",
-      "cupom": "CASADINHO",
-      "validade": "2026-12-18T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1CASADINHO",
-      "rede": "Awin"
-    },
-    {
       "id": "50c30ed222b2e0b5af",
       "loja": "Kabum BR",
       "tipo": "cupom",
@@ -1235,18 +1031,6 @@
       "rede": "Awin"
     },
     {
-      "id": "fd71ccd13ba25c6fba",
-      "loja": "Kidy Calçados",
-      "tipo": "cupom",
-      "titulo": "15% de desconto e frete gratis compras acima de 99",
-      "descricao": "",
-      "termos": "",
-      "cupom": "FESTAKIDY",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/3bXXqxFtsNS9",
-      "rede": "Lomadee"
-    },
-    {
       "id": "90072377eff1fdf178",
       "loja": "Lauri Esporte",
       "tipo": "cupom",
@@ -1343,18 +1127,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "47a3944f629f35be31",
-      "loja": "Livrarias Curitiba",
-      "tipo": "cupom",
-      "titulo": "10% off nos livros selecionados (valor mínino R$ 129,90)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "NATAL10",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/zAPCVQB09KHI",
-      "rede": "Lomadee"
-    },
-    {
       "id": "b9600c0a6e6105384a",
       "loja": "Loja Madesa",
       "tipo": "cupom",
@@ -1365,42 +1137,6 @@
       "validade": "2031-02-12T02:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1314228.285&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "c041e22610d6ba9d19",
-      "loja": "Lojão dos Esportes",
-      "tipo": "cupom",
-      "titulo": "Cupom de 15% de desconto em todo o site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": null,
-      "link": "https://lmdee.link/SQ995ufDCLn9",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "3b10743ee4404d2ee9",
-      "loja": "Líquido",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto (Regra: não válido para peças promocionais/outlet)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/lJLkInykeDxg",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "29d901cb62552bddec",
-      "loja": "Mais Mu",
-      "tipo": "cupom",
-      "titulo": "15% EM TODO SITE CUMULATIVO COM OUTRAS OFERTAS",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE15",
-      "validade": null,
-      "link": "https://lmdee.link/haKYLZYmzPPR",
-      "rede": "Lomadee"
     },
     {
       "id": "260aa271b25df2006d",
@@ -1487,18 +1223,6 @@
       "rede": "Awin"
     },
     {
-      "id": "ac681230be5861174b",
-      "loja": "PCYES",
-      "tipo": "cupom",
-      "titulo": "10% off na sua primeira compra",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BEMVINDO10",
-      "validade": null,
-      "link": "https://lmdee.link/jk2E9pzFLxY1",
-      "rede": "Lomadee"
-    },
-    {
       "id": "b4a6c92378cd04e56d",
       "loja": "Perfumaria Sumire",
       "tipo": "cupom",
@@ -1509,18 +1233,6 @@
       "validade": "2032-11-23T00:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2097180.18&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "38222493f60816530b",
-      "loja": "POMANDER",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto nos produtos selecionados",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMA10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/dguRKAuTzpSV",
-      "rede": "Lomadee"
     },
     {
       "id": "a3ac18320162620c8b",
@@ -1545,18 +1257,6 @@
       "validade": "2026-12-31T03:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.104&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "d75c4445f85a6e0482",
-      "loja": "Shopee",
-      "tipo": "cupom",
-      "titulo": "20% OFF a partir de R$25 desconto máx. R$5",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE05PB",
-      "validade": "2026-12-31T02:30:00Z",
-      "link": "https://lmdee.link/DQfcY8vyfmte",
-      "rede": "Lomadee"
     },
     {
       "id": "8f29578c019b20c2d7",
@@ -1643,18 +1343,6 @@
       "rede": "Awin"
     },
     {
-      "id": "353f7ed905d3156e7d",
-      "loja": "Soulier",
-      "tipo": "cupom",
-      "titulo": "12% de desconto não cumulativo com outras promoções",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE12",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/Sw3sUzNLNSN9",
-      "rede": "Lomadee"
-    },
-    {
       "id": "db59f7af84daf85888",
       "loja": "Spicy BR",
       "tipo": "cupom",
@@ -1703,42 +1391,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "6cb8c8cdfb7e42232e",
-      "loja": "UP Kids",
-      "tipo": "cupom",
-      "titulo": "Cupom de 20% de desconto",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAGIA20",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/f7KNxXbDvxEZ",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "b97f67d01a215f81d2",
-      "loja": "Vapza Alimentos",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto no site todo!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": "2027-08-01T02:59:59Z",
-      "link": "https://lmdee.link/0L3uJFpl7WR8",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "9595582374b870aabf",
-      "loja": "Vinícola Jolimont",
-      "tipo": "cupom",
-      "titulo": "LOMADEE5",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE5",
-      "validade": null,
-      "link": "https://lmdee.link/nMcyRpYywbkK",
-      "rede": "Lomadee"
-    },
-    {
       "id": "451715af7e7d96a240",
       "loja": "VX Case BR",
       "tipo": "cupom",
@@ -1761,54 +1413,6 @@
       "validade": "2026-12-27T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=117795&awinaffid=3110826&ued=https%3A%2F%2Fwww.vxcase.com.br%2Fpages%2Fnatal-vx-case",
       "rede": "Awin"
-    },
-    {
-      "id": "2352ff048a0a69653a",
-      "loja": "Walita",
-      "tipo": "cupom",
-      "titulo": "10% em todo site com limitação de R$ 200 para cafeteiras. Não cumulativo com outras ofertas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE",
-      "validade": null,
-      "link": "https://lmdee.link/1ZOrSK4goA4S",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "43e498746ad3f5fe71",
-      "loja": "Zupper",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 25,00 de desconto (apenas para primeira compra 1 por CPF)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "ZUPPLOM40",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/goTvpMKdOivt",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "0f301a486e8c36849c",
-      "loja": "Zupper",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 25,00 de desconto (uso ilimitado)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "ZUPPLOM25",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/geL8GLQ5Mgns",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "2eadc70b9c1b1cfed3",
-      "loja": "Óticas Foto Paulo",
-      "tipo": "cupom",
-      "titulo": "5% OFF em todo site cumulativo com outras ofertas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE5",
-      "validade": null,
-      "link": "https://lmdee.link/Im8Dkr3oDJbO",
-      "rede": "Lomadee"
     },
     {
       "id": "707052ca3d7e6b2a24",
@@ -2241,546 +1845,6 @@
       "validade": "2027-01-01T01:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.213&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "6b4d00ed68a98ccb67",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "AirPods 5 Apple Chip H2 Estojo de Recarga Sem Fio Bluetooth 5.3 Branco - MKFT4BZ/A",
-      "descricao": "AirPods 5 Apple Chip H2 Estojo de Recarga Sem Fio Bluetooth 5.3 Branco - MKFT4BZ/A",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1072524",
-      "rede": "Awin"
-    },
-    {
-      "id": "a4882e1b09a9a7874f",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Apoio Ergonômico para os Pés Multivisão MDF Preto Desmontado - APOIO-PR",
-      "descricao": "Apoio Ergonômico para os Pés Multivisão MDF Preto Desmontado - APOIO-PR",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F24339",
-      "rede": "Awin"
-    },
-    {
-      "id": "f89e1a54e054329c32",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Ar Condicionado Portátil KaBuM! Smart 700 12000 BTUs Quente e Frio Controle via App Alexa/Google Assistente 127V Branco - KSAC700BR127",
-      "descricao": "Ar Condicionado Portátil KaBuM! Smart 700 12000 BTUs Quente e Frio Controle via App Alexa/Google Assistente 127V Branco - KSAC700BR127",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F518298",
-      "rede": "Awin"
-    },
-    {
-      "id": "d9e451cff8869f3aa7",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Cadeira Gamer Husky Tempest 700 Até 145kg Almofadas Reclinável 150º PU Descanso para Pés Cinza - HCG700CZ",
-      "descricao": "Cadeira Gamer Husky Tempest 700 Até 145kg Almofadas Reclinável 150º PU Descanso para Pés Cinza - HCG700CZ",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F134178",
-      "rede": "Awin"
-    },
-    {
-      "id": "e83fd3cd76f1055f19",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Cadeira Gamer Husky Tempest 700 Até 145kg Almofadas Reclinável 150º PU Descanso para Pés Preta e Vermelha - HCG700PTVR",
-      "descricao": "Cadeira Gamer Husky Tempest 700 Até 145kg Almofadas Reclinável 150º PU Descanso para Pés Preta e Vermelha - HCG700PTVR",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F134177",
-      "rede": "Awin"
-    },
-    {
-      "id": "143beb1763b4e63f3b",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Cadeira Gamer Rise Mode X06 Ângulo Ajustável Apoio para os Pés Retrátil Preto e Vermelho - RM-CG-X06-BR",
-      "descricao": "Cadeira Gamer Rise Mode X06 Ângulo Ajustável Apoio para os Pés Retrátil Preto e Vermelho - RM-CG-X06-BR",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F892586",
-      "rede": "Awin"
-    },
-    {
-      "id": "c13c7de89ebdc70636",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Cadeira Gamer Rise Mode Z11 Ângulo Ajustável Tecido Preto e Branco - RM-CG-Z11-BW",
-      "descricao": "Cadeira Gamer Rise Mode Z11 Ângulo Ajustável Tecido Preto e Branco - RM-CG-Z11-BW",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F881791",
-      "rede": "Awin"
-    },
-    {
-      "id": "4c88579da089ca663c",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Cadeira Gamer XT Racer Viking Series Até 120kg com Almofadas Reclinável Descanso de Braço 3D Preto - XTR-014",
-      "descricao": "Cadeira Gamer XT Racer Viking Series Até 120kg com Almofadas Reclinável Descanso de Braço 3D Preto - XTR-014",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F415904",
-      "rede": "Awin"
-    },
-    {
-      "id": "e8c3784b7e5e0e4850",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Climatizador de Ar Philco PCL05A Frio 5 Litros 127V Branco - 56251024",
-      "descricao": "Climatizador de Ar Philco PCL05A Frio 5 Litros 127V Branco - 56251024",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1069535",
-      "rede": "Awin"
-    },
-    {
-      "id": "f0deb8f707c60fd3d9",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Controle Sem Fio Xbox 8BitDo Ultimate Preto - 81HB02D",
-      "descricao": "Controle Sem Fio Xbox 8BitDo Ultimate Preto - 81HB02D",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F619953",
-      "rede": "Awin"
-    },
-    {
-      "id": "b96fbd82f7b97fcd41",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Câmera Interna KaBuM! Smart Sentinela 360° Detecção IA Visão Noturna Áudio Bidirecional App KaBuM! Smart - KSSG002",
-      "descricao": "Câmera Interna KaBuM! Smart Sentinela 360° Detecção IA Visão Noturna Áudio Bidirecional App KaBuM! Smart - KSSG002",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F617564",
-      "rede": "Awin"
-    },
-    {
-      "id": "8b4d052a11afe7c445",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Fonte Husky Sledger 650W 80 Plus Bronze Cybenetics Bronze PFC Ativo Bivolt - HFN650PT",
-      "descricao": "Fonte Husky Sledger 650W 80 Plus Bronze Cybenetics Bronze PFC Ativo Bivolt - HFN650PT",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F603223",
-      "rede": "Awin"
-    },
-    {
-      "id": "e8388e8bd362d1978f",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Fonte XPG Core Reactor II VE 850W 80 Plus Gold Modular PFC Ativo Preto - 75261436",
-      "descricao": "Fonte XPG Core Reactor II VE 850W 80 Plus Gold Modular PFC Ativo Preto - 75261436",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F514896",
-      "rede": "Awin"
-    },
-    {
-      "id": "14e6faeb6f73e87863",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Gabinete Gamer Corsair 3500X RSR ARGB Mid Tower Lateral e Frontal em Vidro Temperado 3 Ventoinhas RSR ARGB Preto - CC-9011322-WW",
-      "descricao": "Gabinete Gamer Corsair 3500X RSR ARGB Mid Tower Lateral e Frontal em Vidro Temperado 3 Ventoinhas RSR ARGB Preto - CC-9011322-WW",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F989686",
-      "rede": "Awin"
-    },
-    {
-      "id": "b987ed2e177096492c",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Gabinete Gamer Liketec Heydar Dark Mid Tower ATX Lateral e Frontal em Vidro Temperado Sem Fan Preto - LC-CB-HEYDAR-2084",
-      "descricao": "Gabinete Gamer Liketec Heydar Dark Mid Tower ATX Lateral e Frontal em Vidro Temperado Sem Fan Preto - LC-CB-HEYDAR-2084",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F614895",
-      "rede": "Awin"
-    },
-    {
-      "id": "f42b540b1a70ace9d0",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Gabinete Gamer Montech X3 Glass Mid-Tower Painel Frontal em Vidro com 6 Fans Preto - X3GLASSBK",
-      "descricao": "Gabinete Gamer Montech X3 Glass Mid-Tower Painel Frontal em Vidro com 6 Fans Preto - X3GLASSBK",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F905397",
-      "rede": "Awin"
-    },
-    {
-      "id": "5ea6e49abca1ce35ed",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Gabinete Gamer Rise Mode Galaxy Glass M Mini M-ATX Lateral e Frontal em Vidro Temperado Sem Fans Preto - RM-GA-GGMN-FB",
-      "descricao": "Gabinete Gamer Rise Mode Galaxy Glass M Mini M-ATX Lateral e Frontal em Vidro Temperado Sem Fans Preto - RM-GA-GGMN-FB",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F485726",
-      "rede": "Awin"
-    },
-    {
-      "id": "f6328051dd97a399d0",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Headset Gamer Husky Matilha P3 3.5mm Driver 40mm Microfone Omnidirecional Cabo 2m 165g Preto - HHG100PT",
-      "descricao": "Headset Gamer Husky Matilha P3 3.5mm Driver 40mm Microfone Omnidirecional Cabo 2m 165g Preto - HHG100PT",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F908913",
-      "rede": "Awin"
-    },
-    {
-      "id": "afc7bbccfb74d6db58",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Memória RAM Corsair Vengeance 32GB (2x16GB) 6000MHz DDR5 CL36 Preto - CMK32GX5M2E6000C36",
-      "descricao": "Memória RAM Corsair Vengeance 32GB (2x16GB) 6000MHz DDR5 CL36 Preto - CMK32GX5M2E6000C36",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F506124",
-      "rede": "Awin"
-    },
-    {
-      "id": "dc51df57195a4c0f46",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Microfone Dinâmico Gamer Fifine AmpliGame AM8PROT XLR/USB-C RGB Touch Mute com Braço Articulado - AM8PROT",
-      "descricao": "Microfone Dinâmico Gamer Fifine AmpliGame AM8PROT XLR/USB-C RGB Touch Mute com Braço Articulado - AM8PROT",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F910577",
-      "rede": "Awin"
-    },
-    {
-      "id": "e4767a38df85566ef2",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Microfone Gamer Fifine A6V AmpliGame RGB USB Condensador com Suporte Tripé PC PS4 PS5 Preto - A6V",
-      "descricao": "Microfone Gamer Fifine A6V AmpliGame RGB USB Condensador com Suporte Tripé PC PS4 PS5 Preto - A6V",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F486194",
-      "rede": "Awin"
-    },
-    {
-      "id": "0059b3c4a5ed19db2c",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Monitor Gamer Asus ROG Strix 27\" QHD 220Hz 0.3ms Fast IPS VRR G-Sync FreeSync HDR 400 Altura Ajustável - XG27ACSR",
-      "descricao": "Monitor Gamer Asus ROG Strix 27\" QHD 220Hz 0.3ms Fast IPS VRR G-Sync FreeSync HDR 400 Altura Ajustável - XG27ACSR",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1017204",
-      "rede": "Awin"
-    },
-    {
-      "id": "726b583e4609663d5f",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Mouse Gamer Redragon Cobra Chroma RGB 12400 DPI 8 Botões Preto - M711",
-      "descricao": "Mouse Gamer Redragon Cobra Chroma RGB 12400 DPI 8 Botões Preto - M711",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F94555",
-      "rede": "Awin"
-    },
-    {
-      "id": "9554b27745cae50f52",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Mouse Gamer Sem Fio Attack Shark V6 RGB 25000 DPI Tri-Mode Wireless Bluetooth USB-C Preto - V6",
-      "descricao": "Mouse Gamer Sem Fio Attack Shark V6 RGB 25000 DPI Tri-Mode Wireless Bluetooth USB-C Preto - V6",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F998709",
-      "rede": "Awin"
-    },
-    {
-      "id": "cb8a9419512cf3f0cd",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Mousepad Gamer Corsair MM300 Speed Extra Grande 930x300mm - CH-9000108-WW",
-      "descricao": "Mousepad Gamer Corsair MM300 Speed Extra Grande 930x300mm - CH-9000108-WW",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F75089",
-      "rede": "Awin"
-    },
-    {
-      "id": "749226c723c044b307",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Mousepad Gamer Husky Black Frost Control Extra Grande 900x400mm Preto - HMSP003",
-      "descricao": "Mousepad Gamer Husky Black Frost Control Extra Grande 900x400mm Preto - HMSP003",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F149803",
-      "rede": "Awin"
-    },
-    {
-      "id": "0525df98ded8f0277d",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Mousepad Gamer Razer Gigantus V2 Control/Speed Grande 450x400mm - RZ02-03330300-R3U1",
-      "descricao": "Mousepad Gamer Razer Gigantus V2 Control/Speed Grande 450x400mm - RZ02-03330300-R3U1",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F117219",
-      "rede": "Awin"
-    },
-    {
-      "id": "908355ac357e7ffa9b",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Mousepad Gamer Rise Mode RGB Estendido 900x300mm Preto - RM-MP-07-RGB",
-      "descricao": "Mousepad Gamer Rise Mode RGB Estendido 900x300mm Preto - RM-MP-07-RGB",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F103960",
-      "rede": "Awin"
-    },
-    {
-      "id": "cddc9997c2f22301cc",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Mousepad Gamer Rise Mode Speed Estendido 900x300mm Costura Branca - RG-MP-06-ZW",
-      "descricao": "Mousepad Gamer Rise Mode Speed Estendido 900x300mm Costura Branca - RG-MP-06-ZW",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F97236",
-      "rede": "Awin"
-    },
-    {
-      "id": "e3833ae95bdbc67c63",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Mousepad Gamer Rise Mode Speed Sniper Estendido 900x300mm Cinza Borda Costurada - RG-MP-06-SPG",
-      "descricao": "Mousepad Gamer Rise Mode Speed Sniper Estendido 900x300mm Cinza Borda Costurada - RG-MP-06-SPG",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F100632",
-      "rede": "Awin"
-    },
-    {
-      "id": "713879e502721b38ca",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Pen Drive 64GB Kingston DataTraveler Exodia USB 3.2 Preto - DTXG2/64GB",
-      "descricao": "Pen Drive 64GB Kingston DataTraveler Exodia USB 3.2 Preto - DTXG2/64GB",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1034401",
-      "rede": "Awin"
-    },
-    {
-      "id": "7d36b6fe1d0880e35a",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Placa de Vídeo Asus RTX 5060 Dual OC Nvidia GeForce 8GB GDDR7 - 90YV0PS0-M0NA00",
-      "descricao": "Placa de Vídeo Asus RTX 5060 Dual OC Nvidia GeForce 8GB GDDR7 - 90YV0PS0-M0NA00",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1052410",
-      "rede": "Awin"
-    },
-    {
-      "id": "f887f8edd6a51c9a26",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Placa de Vídeo Husky Alpha RTX 3060 Nvidia 12GB GDDR6 192-Bit Dual Fan HDMI 3x DisplayPort - HVG023060",
-      "descricao": "Placa de Vídeo Husky Alpha RTX 3060 Nvidia 12GB GDDR6 192-Bit Dual Fan HDMI 3x DisplayPort - HVG023060",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F996572",
-      "rede": "Awin"
-    },
-    {
-      "id": "8f0718213a7097e397",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Placa-Mãe Asus Prime H610M-A D4 LGA 1700 H610 MATX DDR4 Preto - 90MB19P0-M0EAY0",
-      "descricao": "Placa-Mãe Asus Prime H610M-A D4 LGA 1700 H610 MATX DDR4 Preto - 90MB19P0-M0EAY0",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F276263",
-      "rede": "Awin"
-    },
-    {
-      "id": "212dc2c2d7ad5d09d7",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Robô Aspirador e Passa Pano KaBuM! Smart K800 Mapeia a Laser 5 Modos de Limpeza 5000Pa App Recarga Automática Preto - KSAR800PT",
-      "descricao": "Robô Aspirador e Passa Pano KaBuM! Smart K800 Mapeia a Laser 5 Modos de Limpeza 5000Pa App Recarga Automática Preto - KSAR800PT",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1007404",
-      "rede": "Awin"
-    },
-    {
-      "id": "aa098aa6a030998a81",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Suporte de Mesa Articulado para Monitor de 17 a 32 Polegadas Flexispot F5 Ajustes com Pistão a Gás VESA Preto - F5B",
-      "descricao": "Suporte de Mesa Articulado para Monitor de 17 a 32 Polegadas Flexispot F5 Ajustes com Pistão a Gás VESA Preto - F5B",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F921476",
-      "rede": "Awin"
-    },
-    {
-      "id": "e54f985d5c984ff37c",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Teclado Magnético Gamer Redragon Nova 65% RGB Switch UltraMag Linear ABNT2 Preto - K709RGB-M",
-      "descricao": "Teclado Magnético Gamer Redragon Nova 65% RGB Switch UltraMag Linear ABNT2 Preto - K709RGB-M",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F999732",
-      "rede": "Awin"
-    },
-    {
-      "id": "63e9390f8d8aacb88b",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Teclado Mecânico Gamer Rise Mode GM1 White RGB Switch Outemu Red - RM-TCM-GM1-WRED",
-      "descricao": "Teclado Mecânico Gamer Rise Mode GM1 White RGB Switch Outemu Red - RM-TCM-GM1-WRED",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F506052",
-      "rede": "Awin"
-    },
-    {
-      "id": "caabeace05a3d7d659",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Water Cooler Gigabyte Eagle 360 ARGB 360mm AMD e Intel Preto - GP-GIGABYTE EAGLE 360",
-      "descricao": "Water Cooler Gigabyte Eagle 360 ARGB 360mm AMD e Intel Preto - GP-GIGABYTE EAGLE 360",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1019513",
-      "rede": "Awin"
-    },
-    {
-      "id": "1a35257cd56000c979",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Water Cooler Gigabyte Gaming 360 ARGB 360mm AMD/Intel Branco - GP-GIGABYTE GME 360I",
-      "descricao": "Water Cooler Gigabyte Gaming 360 ARGB 360mm AMD/Intel Branco - GP-GIGABYTE GME 360I",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F776520",
-      "rede": "Awin"
-    },
-    {
-      "id": "760555baafe9415328",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Water Cooler Husky Freezy ARGB 240mm AMD e Intel Branco - HWT200BR",
-      "descricao": "Water Cooler Husky Freezy ARGB 240mm AMD e Intel Branco - HWT200BR",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F593859",
-      "rede": "Awin"
-    },
-    {
-      "id": "d7e6ea1b5d154728c0",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Water Cooler Husky Freezy Iluminação ARGB 240mm AMD e Intel Preto - HWT200PT",
-      "descricao": "Water Cooler Husky Freezy Iluminação ARGB 240mm AMD e Intel Preto - HWT200PT",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F593858",
-      "rede": "Awin"
-    },
-    {
-      "id": "58f4fe41bb3b4751c9",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Water Cooler Husky Freezy Iluminação ARGB 360mm AMD e Intel Preto - HWT300PT",
-      "descricao": "Water Cooler Husky Freezy Iluminação ARGB 360mm AMD e Intel Preto - HWT300PT",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F593860",
-      "rede": "Awin"
-    },
-    {
-      "id": "2f1c158f09b5c7ae8e",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Water Cooler Husky Glacier Iluminação ARGB 360mm AMD e Intel Preto - HWT700PT",
-      "descricao": "Water Cooler Husky Glacier Iluminação ARGB 360mm AMD e Intel Preto - HWT700PT",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F593864",
-      "rede": "Awin"
-    },
-    {
-      "id": "f8ef54ae808c4cd1fc",
-      "loja": "Kabum BR",
-      "tipo": "promocao",
-      "titulo": "Webcam + Suporte Logitech Brio 500 Full HD 1080p 30 FPS com Microfones Duplos USB Suporte Incluso Grafite - 960-001412",
-      "descricao": "Webcam + Suporte Logitech Brio 500 Full HD 1080p 30 FPS com Microfones Duplos USB Suporte Incluso Grafite - 960-001412",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2026-12-18T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F399007",
-      "rede": "Awin"
     },
     {
       "id": "7771bf420ad72a1961",
@@ -3271,7 +2335,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-06-23T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2065106.4&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2065106.3&type=4",
       "rede": "Rakuten"
     },
     {
@@ -3331,7 +2395,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-10-09T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.4&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.3&type=4",
       "rede": "Rakuten"
     },
     {
@@ -3619,7 +2683,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-06-09T03:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1752486.818&type=3&subid=0",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1752486.819&type=3&subid=0",
       "rede": "Rakuten"
     },
     {
@@ -3691,7 +2755,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-04-08T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.373&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.370&type=4",
       "rede": "Rakuten"
     },
     {
