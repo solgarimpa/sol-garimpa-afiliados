@@ -1,7 +1,7 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-18T18:26:52.001486Z",
+  "atualizado_em": "2026-12-18T22:28:54.700354Z",
   "total": 136,
   "ofertas": [
     {
@@ -93,17 +93,6 @@
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1008206%2Fheadset-sem-fio-pulse-el"
     },
     {
-      "id": "4205163",
-      "loja": "Nike BR",
-      "tipo": "cupom",
-      "titulo": "20% OFF em produtos selecionados Nike. Desconto acumulativo com produtos já em oferta na lista.",
-      "descricao": "20% OFF em produtos selecionados Nike. Desconto acumulativo com produtos já em oferta na lista.",
-      "termos": ".",
-      "cupom": "NIKE20",
-      "validade": "2026-12-21T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=3110826&ued=https%3A%2F%2Fwww.nike.com.br%2Fhotsite%2Fnike20"
-    },
-    {
       "id": "4203103",
       "loja": "SIRUI",
       "tipo": "promocao",
@@ -146,6 +135,17 @@
       "cupom": "EDIFIER8",
       "validade": "2026-12-22T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FEDIFIER8"
+    },
+    {
+      "id": "4205163",
+      "loja": "Nike BR",
+      "tipo": "cupom",
+      "titulo": "20% OFF em produtos selecionados Nike. Desconto acumulativo com produtos já em oferta na lista.",
+      "descricao": "20% OFF em produtos selecionados Nike. Desconto acumulativo com produtos já em oferta na lista.",
+      "termos": ".",
+      "cupom": "NIKE20",
+      "validade": "2026-12-22T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=3110826&ued=https%3A%2F%2Fwww.nike.com.br%2Fhotsite%2Fnike20"
     },
     {
       "id": "4214204",
