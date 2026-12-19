@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-18T20:37:07+00:00",
+  "atualizado_em": "2026-12-19T00:37:52+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -917,6 +917,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-b92966ccbc49185c0468",
+      "loja": "Metaloart",
+      "tipo": "cupom",
+      "titulo": "20% OFF no pix ou 10% no cartão (Valido apenas para compras no cartão e não cumulativo com desconto do pix)",
+      "imagem": "",
+      "link": "https://lmdee.link/enSHxEgIRly0",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "NATAL10",
+      "validade": "2026-12-26T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-744d5d3d79fa44bc047a",
       "loja": "Morena Rosa",
       "tipo": "promocao",
@@ -1361,20 +1375,6 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": "2026-12-26T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-6ad4e0b34b00deda15b0",
-      "loja": "Kidy Calçados",
-      "tipo": "promocao",
-      "titulo": "Brinca Flex o Melhor Tênis do Brasil",
-      "imagem": "https://cdn.lomadee.com.br/offer/fb70c21c-d1d9-4313-a1ca-077d44a588f4/banners/tiktok.jpg",
-      "link": "https://lmdee.link/0dFVcqxoBKaU",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
