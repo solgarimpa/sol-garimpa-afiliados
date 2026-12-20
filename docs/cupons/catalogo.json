@@ -1,13 +1,13 @@
 {
   "titulo": "Os melhores cupons de Desconto atualizados",
-  "atualizado_em": "2026-12-20T00:07:04.212138Z",
-  "total": 289,
-  "total_cupons": 140,
-  "total_promocoes": 149,
+  "atualizado_em": "2026-12-20T05:14:33.428170Z",
+  "total": 259,
+  "total_cupons": 112,
+  "total_promocoes": 147,
   "fontes": {
     "Awin": 130,
-    "Rakuten": 131,
-    "Lomadee": 28
+    "Rakuten": 129,
+    "Lomadee": "desatualizada"
   },
   "ofertas": [
     {
@@ -21,30 +21,6 @@
       "validade": "2028-01-05T13:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=123238&awinaffid=3110826&ued=https%3A%2F%2Fgestao.galiciaeducacao.com.br",
       "rede": "Awin"
-    },
-    {
-      "id": "3087181d05808d7ae4",
-      "loja": "Autoamerica Store",
-      "tipo": "cupom",
-      "titulo": "Lançamento FOG FREE 10%OFF",
-      "descricao": "",
-      "termos": "",
-      "cupom": "FOG10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/k09qDyTHAOyy",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "99b76a5df4db8baf29",
-      "loja": "BALAROTI",
-      "tipo": "cupom",
-      "titulo": "10% OFF nas seguintes categorias: Jardinagem, Casa e decoração, Ferramentas, Iluminação, Louças, Pisos e porcelanatos, Elétrica, Metais, Portas e janelas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE",
-      "validade": "2027-02-11T02:30:00Z",
-      "link": "https://lmdee.link/vuU8UnjsKTuM",
-      "rede": "Lomadee"
     },
     {
       "id": "25c8608776b2a8194f",
@@ -107,66 +83,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "326be716b1fd788d52",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% off em todo o site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "Lomadee10",
-      "validade": null,
-      "link": "https://lmdee.link/B3ZrjMqddZCX",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "69dc36be630e66db4f",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 15,00 de desconto",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF15",
-      "validade": "2026-12-21T02:59:59Z",
-      "link": "https://lmdee.link/dmjDKSrBDuLU",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "ff5c81c47be235220b",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 25,00 de desconto",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF25",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/GqRkhjRYPgqQ",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "ef7d6e831df5c9e16d",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 30,00 de desconto",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF30",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/ZRRmk8yWNuhM",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "6fb8b62ade35b1c2c6",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 50,00 de desconto na Panela de Pressão Indução Brinox Antiaderente Ceramic Life Pressure 6,8 Litros Ø24cm Vanilla",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BF50EXTRA",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/jqpvsnRfWwhm",
-      "rede": "Lomadee"
-    },
-    {
       "id": "46414c611ad3e8fa67",
       "loja": "C&A BR",
       "tipo": "cupom",
@@ -177,30 +93,6 @@
       "validade": "2030-01-02T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17648&awinaffid=3110826&ued=https%3A%2F%2Fwww.cea.com.br%2F",
       "rede": "Awin"
-    },
-    {
-      "id": "7e24d56327ffdea3ba",
-      "loja": "China in Box",
-      "tipo": "cupom",
-      "titulo": "CHINAVALIDO",
-      "descricao": "",
-      "termos": "",
-      "cupom": "25%",
-      "validade": "2026-12-31T04:00:00Z",
-      "link": "https://lmdee.link/3127yTc4Iirh",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "588eaee50ddad11f81",
-      "loja": "Coza",
-      "tipo": "cupom",
-      "titulo": "Cupom de 20% off em todo o site!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "Lomadee20",
-      "validade": null,
-      "link": "https://lmdee.link/EXXfFSuBtslm",
-      "rede": "Lomadee"
     },
     {
       "id": "7d4a5dbb2653d78cc5",
@@ -225,18 +117,6 @@
       "validade": "2028-01-01T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=129043&awinaffid=3110826&ued=https%3A%2F%2Fwww.dafiti.com.br%2F",
       "rede": "Awin"
-    },
-    {
-      "id": "6e83bf98d0b2b4192e",
-      "loja": "Desconto Aqui",
-      "tipo": "cupom",
-      "titulo": "10% off nos livros selecionados (Valor mínimo: R$ 129,90)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "NATAL10",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/9h38Ubv5EC0n",
-      "rede": "Lomadee"
     },
     {
       "id": "1c2e91a8ab21a85834",
@@ -645,42 +525,6 @@
       "validade": "2027-01-01T01:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.212&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "a4f836142a3b9bdde1",
-      "loja": "Friopeças",
-      "tipo": "cupom",
-      "titulo": "R$150 off em itens selecionados LG",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAISLG150",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/oEKZnhzv9m9e",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "e49816b0db7e69c38d",
-      "loja": "Friopeças",
-      "tipo": "cupom",
-      "titulo": "R$150 off em itens selecionados Midea",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAISMIDEA150",
-      "validade": "2026-12-21T02:30:00Z",
-      "link": "https://lmdee.link/Md3vefBwuoVQ",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "6c129447d21d749121",
-      "loja": "Friopeças",
-      "tipo": "cupom",
-      "titulo": "R$200 off em itens selecionados VIX",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAISVIX200",
-      "validade": null,
-      "link": "https://lmdee.link/3Nt3EQeKpyAP",
-      "rede": "Lomadee"
     },
     {
       "id": "a4c9a41cc74e2f6e9b",
@@ -1115,18 +959,6 @@
       "rede": "Awin"
     },
     {
-      "id": "fd71ccd13ba25c6fba",
-      "loja": "Kidy Calçados",
-      "tipo": "cupom",
-      "titulo": "15% de desconto e frete gratis compras acima de 99",
-      "descricao": "",
-      "termos": "",
-      "cupom": "FESTAKIDY",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/3bXXqxFtsNS9",
-      "rede": "Lomadee"
-    },
-    {
       "id": "90072377eff1fdf178",
       "loja": "Lauri Esporte",
       "tipo": "cupom",
@@ -1223,18 +1055,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "47a3944f629f35be31",
-      "loja": "Livrarias Curitiba",
-      "tipo": "cupom",
-      "titulo": "10% off nos livros selecionados (valor mínino R$ 129,90)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "NATAL10",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/zAPCVQB09KHI",
-      "rede": "Lomadee"
-    },
-    {
       "id": "b9600c0a6e6105384a",
       "loja": "Loja Madesa",
       "tipo": "cupom",
@@ -1245,54 +1065,6 @@
       "validade": "2031-02-12T02:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1314228.285&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "c041e22610d6ba9d19",
-      "loja": "Lojão dos Esportes",
-      "tipo": "cupom",
-      "titulo": "Cupom de 15% de desconto em todo o site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": null,
-      "link": "https://lmdee.link/SQ995ufDCLn9",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "3b10743ee4404d2ee9",
-      "loja": "Líquido",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto (Regra: não válido para peças promocionais/outlet)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/lJLkInykeDxg",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "29d901cb62552bddec",
-      "loja": "Mais Mu",
-      "tipo": "cupom",
-      "titulo": "15% EM TODO SITE CUMULATIVO COM OUTRAS OFERTAS",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE15",
-      "validade": null,
-      "link": "https://lmdee.link/haKYLZYmzPPR",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "ddc58a129b723b494f",
-      "loja": "Metaloart",
-      "tipo": "cupom",
-      "titulo": "20% OFF no pix ou 10% no cartão (Valido apenas para compras no cartão e não cumulativo com desconto do pix)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "NATAL10",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/enSHxEgIRly0",
-      "rede": "Lomadee"
     },
     {
       "id": "260aa271b25df2006d",
@@ -1391,18 +1163,6 @@
       "rede": "Awin"
     },
     {
-      "id": "ac681230be5861174b",
-      "loja": "PCYES",
-      "tipo": "cupom",
-      "titulo": "10% off na sua primeira compra",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BEMVINDO10",
-      "validade": null,
-      "link": "https://lmdee.link/jk2E9pzFLxY1",
-      "rede": "Lomadee"
-    },
-    {
       "id": "b4a6c92378cd04e56d",
       "loja": "Perfumaria Sumire",
       "tipo": "cupom",
@@ -1413,18 +1173,6 @@
       "validade": "2032-11-23T00:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2097180.18&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "38222493f60816530b",
-      "loja": "POMANDER",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto nos produtos selecionados",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMA10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/dguRKAuTzpSV",
-      "rede": "Lomadee"
     },
     {
       "id": "a3ac18320162620c8b",
@@ -1449,18 +1197,6 @@
       "validade": "2026-12-31T03:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.104&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "d75c4445f85a6e0482",
-      "loja": "Shopee",
-      "tipo": "cupom",
-      "titulo": "20% OFF a partir de R$25 desconto máx. R$5",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE05PB",
-      "validade": "2026-12-31T02:30:00Z",
-      "link": "https://lmdee.link/DQfcY8vyfmte",
-      "rede": "Lomadee"
     },
     {
       "id": "8f29578c019b20c2d7",
@@ -1547,18 +1283,6 @@
       "rede": "Awin"
     },
     {
-      "id": "353f7ed905d3156e7d",
-      "loja": "Soulier",
-      "tipo": "cupom",
-      "titulo": "12% de desconto não cumulativo com outras promoções",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE12",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/Sw3sUzNLNSN9",
-      "rede": "Lomadee"
-    },
-    {
       "id": "db59f7af84daf85888",
       "loja": "Spicy BR",
       "tipo": "cupom",
@@ -1607,42 +1331,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "6cb8c8cdfb7e42232e",
-      "loja": "UP Kids",
-      "tipo": "cupom",
-      "titulo": "Cupom de 20% de desconto",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAGIA20",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/f7KNxXbDvxEZ",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "b97f67d01a215f81d2",
-      "loja": "Vapza Alimentos",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto no site todo!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": "2027-08-01T02:59:59Z",
-      "link": "https://lmdee.link/0L3uJFpl7WR8",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "9595582374b870aabf",
-      "loja": "Vinícola Jolimont",
-      "tipo": "cupom",
-      "titulo": "LOMADEE5",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE5",
-      "validade": null,
-      "link": "https://lmdee.link/nMcyRpYywbkK",
-      "rede": "Lomadee"
-    },
-    {
       "id": "451715af7e7d96a240",
       "loja": "VX Case BR",
       "tipo": "cupom",
@@ -1665,30 +1353,6 @@
       "validade": "2026-12-27T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=117795&awinaffid=3110826&ued=https%3A%2F%2Fwww.vxcase.com.br%2Fpages%2Fnatal-vx-case",
       "rede": "Awin"
-    },
-    {
-      "id": "2352ff048a0a69653a",
-      "loja": "Walita",
-      "tipo": "cupom",
-      "titulo": "10% em todo site com limitação de R$ 200 para cafeteiras. Não cumulativo com outras ofertas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE",
-      "validade": null,
-      "link": "https://lmdee.link/1ZOrSK4goA4S",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "2eadc70b9c1b1cfed3",
-      "loja": "Óticas Foto Paulo",
-      "tipo": "cupom",
-      "titulo": "5% OFF em todo site cumulativo com outras ofertas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE5",
-      "validade": null,
-      "link": "https://lmdee.link/Im8Dkr3oDJbO",
-      "rede": "Lomadee"
     },
     {
       "id": "707052ca3d7e6b2a24",
@@ -2611,7 +2275,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-06-23T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2065106.3&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2065106.4&type=4",
       "rede": "Rakuten"
     },
     {
@@ -2771,18 +2435,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "f139f43c6c12a4c694",
-      "loja": "Netshoes WL",
-      "tipo": "promocao",
-      "titulo": "20% OFF em produtos do Flamengo!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2026-12-20T03:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1822618.2772&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
       "id": "e6d559d3cb4bf38acd",
       "loja": "Netshoes WL",
       "tipo": "promocao",
@@ -2816,18 +2468,6 @@
       "cupom": "",
       "validade": "2030-11-07T23:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1822618.2224&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "2a96e8f44aff66d133",
-      "loja": "Netshoes WL",
-      "tipo": "promocao",
-      "titulo": "R$200 desconto em Bicicletas!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2026-12-20T03:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1822618.2774&type=3&subid=0",
       "rede": "Rakuten"
     },
     {
@@ -2959,7 +2599,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-06-09T03:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1752486.818&type=3&subid=0",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1752486.819&type=3&subid=0",
       "rede": "Rakuten"
     },
     {
@@ -3031,7 +2671,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-04-08T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.364&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.363&type=4",
       "rede": "Rakuten"
     },
     {
