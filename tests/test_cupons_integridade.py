@@ -44,6 +44,14 @@ class CupomIntegridade(unittest.TestCase):
         agregado = normalizar(item, "Rakuten", datetime.now(timezone.utc))
         self.assertEqual(agregado["tipo"], "promocao")
 
+    def test_instrucoes_e_nome_de_loja(self):
+        for texto in ("ATIVENOLINK", "ACESSEEGANHE", "MAGAZINE"):
+            self.assertEqual(actual_code(texto + " Copiar"), "")
+            self.assertEqual(record("Cupom de 10% OFF", texto, "", "Meliuz", "")["couponCode"], "")
+        self.assertIsNone(record("Cupom Magazine Luiza que funciona!", "MAGAZINE", "", "Meliuz", ""))
+        self.assertEqual(actual_code("Pegar cupom Magazine Luiza Pegar cupom NATAL20"), "NATAL20")
+        self.assertEqual(actual_code("Pegar cupom " + "A"*40 + " Copiar"), "")
+
     def test_placeholder_do_worker_nao_vira_codigo(self):
         item = record("Cupom Amazon 35% de desconto", "OFERTANOLINK", "",
                       "Worker existente", "https://exemplo.com")

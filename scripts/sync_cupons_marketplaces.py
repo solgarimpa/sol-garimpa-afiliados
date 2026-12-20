@@ -75,6 +75,8 @@ INVALID_CODES = frozenset({
     "CUPOMAUTOMATICO", "PROMONOLINK", "PEGUEAQUI", "CONFIRANOLINK",
     "GANHEAQUI", "ATIVEAPROMO", "APROVEITEAQUI", "DESCONTOJAATIVO",
     "CLIQUEEGANHE", "RESGATEAQUI", "ALIEXPRESS",
+    "ACESSEEGANHE", "ATIVENOLINK", "MAGAZINE", "MAGALU", "AMAZON",
+    "SHEIN", "IFOOD", "MERCADOLIVRE", "MERCADO",
 })
 
 EXCLUDE = re.compile(
@@ -84,7 +86,7 @@ EXCLUDE = re.compile(
     r"cadastre-se|instale a extensao|teste descontos|"
     r"descubra os melhores|regras e excecoes|"
     r"o cupom expira|tem como acumular|"
-    r"compra segura|programa de afiliados|cupom amazon que funciona|economize com o cupom|"
+    r"compra segura|programa de afiliados|cupom .{1,35} que funciona|economize com o cupom|"
     r"voce ainda pode ganhar cashback",
     re.I,
 )
@@ -127,11 +129,10 @@ def percentage_or_amount(title):
 def actual_code(block):
     # Nunca interpretar "CUPOMNOLINK" ou "GANHECUPOM" como codigo.
     for pat in (
-        r"(?:Pegar|Ver|Usar)\s+cupom\s+([A-Z0-9][A-Z0-9_-]{3,34})",
-        r"\b([A-Z0-9][A-Z0-9_-]{3,34})\s+Copiar\b",
+        r"(?:Pegar|Ver|Usar)\s+cupom\s+([A-Z0-9][A-Z0-9_-]{3,34})(?![\w-])",
+        r"(?<![\w-])([A-Z0-9][A-Z0-9_-]{3,34})\s+Copiar\b",
     ):
-        m = re.search(pat, block, re.I)
-        if m:
+        for m in re.finditer(pat, block, re.I):
             cod = m.group(1).upper()
             if cod not in INVALID_CODES:
                 return cod

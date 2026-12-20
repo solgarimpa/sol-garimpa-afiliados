@@ -98,8 +98,18 @@ const PRIORITARIA=["mercado-livre","shopee"].includes(escolhido);
 const el=id=>document.getElementById(id);
 const fmt=new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",timeZone:"America/Sao_Paulo"});
 let todos=[], filtro="todos",pagina=0,buscaAnterior="",filtroAnterior="todos";
+const rotulos=new Set(["CUPOM","CUPOMAQUI","CUPOMNOLINK","GANHECUPOM","GARANTADESCONTO","GANHEDESCONTO","RESGATECUPONS","DESCONTONOLINK","DESCONTOAQUI","OFERTANOLINK","COPIAR","SHOPEE","VERCUPOM","PEGARCUPOM","CUPOMAUTOMATICO","PROMONOLINK","PEGUEAQUI","CONFIRANOLINK","GANHEAQUI","ATIVEAPROMO","APROVEITEAQUI","DESCONTOJAATIVO","CLIQUEEGANHE","RESGATEAQUI","ALIEXPRESS","ACESSEEGANHE","ATIVENOLINK","MAGAZINE","MAGALU","AMAZON","SHEIN","IFOOD","MERCADOLIVRE","MERCADO"]);
+function codigoValido(valor){
+  const codigo=txt(valor).toUpperCase();
+  return /^[A-Z0-9_-]{4,50}$/.test(codigo)&&!rotulos.has(codigo)?codigo:"";
+}
+function selecionarCupons(dados){
+  return dados.coupons.filter(c=>c&&c.title&&["listed","unverified"].includes(c.status)&&!indisponivel(c)&&aindaValido(c))
+    .map(c=>({...c,couponCode:codigoValido(c.couponCode)}));
+}
 function indisponivel(c){
   const title=norm(c.title);
+  if(/cupom .{1,35} que funciona/.test(title))return true;
   return /^(?:\[\s*(?:resgatad[oa]|esgotad[oa]|expirad[oa]|vencid[oa]|encerrad[oa]|finalizad[oa])\s*\]|(?:cupom\s+)?(?:esgotad[oa]|expirad[oa]|vencid[oa]|encerrad[oa]|finalizad[oa])\b)/.test(title);
 }
 function aindaValido(c){
@@ -161,7 +171,8 @@ function desenhar(){
   if(busca!==buscaAnterior||filtro!==filtroAnterior)pagina=0;
   buscaAnterior=busca;filtroAnterior=filtro;
   const itens=todos.filter(c=>(filtro==="todos"||(filtro==="codigo"?Boolean(c.couponCode):!c.couponCode))&&norm([c.title,c.description,c.couponCode,c.discountText].join(" ")).includes(busca));
-  el("quantidade").textContent=itens.length+" cupom(ns) e oferta(s) nesta seleção";
+  const codigos=itens.filter(c=>c.couponCode).length;
+  el("quantidade").textContent=codigos+" com código · "+(itens.length-codigos)+" sem código nesta seleção";
   const paginar=escolhido==="ifood",porPagina=paginar?(window.innerWidth<=560?3:6):250;
   const paginas=Math.max(1,Math.ceil(itens.length/porPagina));
   pagina=Math.min(pagina,paginas-1);
@@ -201,8 +212,7 @@ async function marketplaceAoVivo(){
     for(const c of linhas(bruto)){
       const publicada=Date.parse(c.createdAt||c.publishedAt||"");
       if(!["active","ativo","listed"].includes(norm(c.status||"active"))||!norm(c.solGarimpaSource).includes("pelando")||!Number.isFinite(publicada)||publicada>agora+300000||agora-publicada>86400000)continue;
-      let codigo=txt(c.couponCode||c.code).toUpperCase();
-      if(!/^[A-Z0-9_-]{4,50}$/.test(codigo)||["CUPOM","CUPOMAQUI","CUPOMNOLINK","OFERTANOLINK","COPIAR","VERCUPOM","GANHECUPOM","PEGARCUPOM","CUPOMAUTOMATICO","PROMONOLINK","PEGUEAQUI","CONFIRANOLINK","GANHEAQUI","ATIVEAPROMO","APROVEITEAQUI","DESCONTOJAATIVO","CLIQUEEGANHE"].includes(codigo))codigo="";
+      const codigo=codigoValido(c.couponCode||c.code);
       if(!codigo&&escolhido==="mercado-livre")continue;
       const title=txt(c.title),expiresAt=c.expiresAt||c.expirationDate||c.validUntil||c.endDate||null;
       const chave=codigo||norm(title);
@@ -241,14 +251,14 @@ async function atualizar(){
     const recente=x=>x&&Date.now()-x.data.getTime()<=IDADE_MAXIMA_MS;
     if(recente(catalogo)){
       const {dados,data}=catalogo;
-      todos=dados.coupons.filter(c=>c&&c.title&&(c.status==="listed"||c.status==="unverified")&&!indisponivel(c)&&aindaValido(c));
+      todos=selecionarCupons(dados);
       if(!todos.length&&await marketplaceAoVivo())return;
       el("data").textContent="Última coleta automática: "+fmt.format(data);
       el("fontes").textContent="Cupons divulgados publicamente. Podem se esgotar antes da próxima atualização. Confira as condições na "+atual.nome+".";
     }else{
       if(await marketplaceAoVivo())return;
       if(catalogo&&Date.now()-catalogo.data.getTime()<=CONTINGENCIA_MS){
-        todos=catalogo.dados.coupons.filter(c=>c&&c.title&&(c.status==="listed"||c.status==="unverified")&&!indisponivel(c)&&aindaValido(c));
+        todos=selecionarCupons(catalogo.dados);
         el("data").textContent="Coleta atrasada · último catálogo: "+fmt.format(catalogo.data);
         el("fontes").textContent="Seleção anterior, sem confirmação recente. Os cupons podem ter expirado ou esgotado. Confira diretamente na loja.";
         desenhar();return;
