@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-21T09:03:45+00:00",
+  "atualizado_em": "2026-12-21T19:08:36+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -163,10 +163,6 @@
       "loja": "ECO FLAME GARDEN"
     },
     {
-      "id": "6d69265c-6b83-4ff4-916f-95a75057947d",
-      "loja": "PromoFarma"
-    },
-    {
       "id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
       "loja": "Mundo Vem"
     },
@@ -185,6 +181,10 @@
     {
       "id": "5c9d64b4-a490-41d0-9106-26598526f600",
       "loja": "Shein"
+    },
+    {
+      "id": "7fc90997-0db2-46e2-8a73-882d1cf5affc",
+      "loja": "Clovis Calçados"
     },
     {
       "id": "4307f0ec-7738-4e28-8bfb-67ab518f2aa9",
@@ -219,8 +219,8 @@
       "loja": "Hunter Fan"
     },
     {
-      "id": "4a2f41d4-099d-4c8d-a003-5a37bef52ac8",
-      "loja": "Hipervarejo"
+      "id": "83f1f988-d5ca-489a-938d-1bcd2824f448",
+      "loja": "Cirurgica Sinete"
     },
     {
       "id": "50576b61-e281-4518-b03f-ddbe75c5bc68",
@@ -255,12 +255,12 @@
       "loja": "Komo Wellness"
     },
     {
-      "id": "7fc90997-0db2-46e2-8a73-882d1cf5affc",
-      "loja": "Clovis Calçados"
-    },
-    {
       "id": "9c5602b5-365f-4a43-b7d6-fb69643e55b0",
       "loja": "iRobot"
+    },
+    {
+      "id": "ae6c268a-3b83-4d4a-9e51-6dc4bf6408e5",
+      "loja": "Itatiaia"
     },
     {
       "id": "99d04b75-a41a-4c87-a016-543c7e3634f3",
@@ -279,10 +279,6 @@
       "loja": "Aéropostale Brasil"
     },
     {
-      "id": "83f1f988-d5ca-489a-938d-1bcd2824f448",
-      "loja": "Cirurgica Sinete"
-    },
-    {
       "id": "a0124a6a-c622-4b7d-a560-bc75a515b542",
       "loja": "Kidy Calçados"
     },
@@ -293,6 +289,10 @@
     {
       "id": "a7e37619-acd3-4617-9475-5ffaeaad404b",
       "loja": "Desconto Aqui"
+    },
+    {
+      "id": "b010c05b-3478-47c3-a6c9-69ef72cd2508",
+      "loja": "Nobelpack"
     },
     {
       "id": "9ad41f3f-431f-44e9-bf4c-ead611331557",
@@ -339,16 +339,16 @@
       "loja": "Mobly"
     },
     {
-      "id": "ae6c268a-3b83-4d4a-9e51-6dc4bf6408e5",
-      "loja": "Itatiaia"
-    },
-    {
       "id": "c364d4e3-56e2-4da9-a6ea-195716da559a",
       "loja": "Malwee"
     },
     {
       "id": "b08af64e-f7bd-434c-b0ac-6baec265f9fc",
       "loja": "BabyStock"
+    },
+    {
+      "id": "ce68e7de-f212-44e3-bec6-16f5bec419ef",
+      "loja": "MiniPreço"
     },
     {
       "id": "b89e4834-6f7c-4ac8-9972-5d579488432c",
@@ -371,16 +371,16 @@
       "loja": "Gazin"
     },
     {
+      "id": "cda2b486-0ba6-4be9-8944-5d5096735e03",
+      "loja": "Buddha SPA"
+    },
+    {
       "id": "c0520326-00a8-4064-b4fe-ba1b8cd3bfe7",
       "loja": "Homedock"
     },
     {
       "id": "c7fda3cb-c9e5-4a06-822d-5d687cc56802",
       "loja": "Zupper"
-    },
-    {
-      "id": "b010c05b-3478-47c3-a6c9-69ef72cd2508",
-      "loja": "Nobelpack"
     },
     {
       "id": "b3b09fbb-9f83-4151-91e1-bbb854615f12",
@@ -447,12 +447,12 @@
       "loja": "Amoedo"
     },
     {
-      "id": "d676d9b8-e52f-4ea1-bf2f-d98cd563418e",
-      "loja": "Editora Foco"
+      "id": "efd916a7-faa3-417b-8581-d3afe03e849c",
+      "loja": "Líquido"
     },
     {
-      "id": "ce68e7de-f212-44e3-bec6-16f5bec419ef",
-      "loja": "MiniPreço"
+      "id": "d676d9b8-e52f-4ea1-bf2f-d98cd563418e",
+      "loja": "Editora Foco"
     },
     {
       "id": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
@@ -461,10 +461,6 @@
     {
       "id": "e556ed73-0e02-421e-9393-860b040bfbb7",
       "loja": "Prime Video"
-    },
-    {
-      "id": "cda2b486-0ba6-4be9-8944-5d5096735e03",
-      "loja": "Buddha SPA"
     },
     {
       "id": "e2c06410-a5e3-47c1-bcb2-d5f65f355c4f",
@@ -479,16 +475,12 @@
       "loja": "Catran"
     },
     {
-      "id": "e5f81b99-b74b-488f-9fd8-ef44e2c7aa87",
-      "loja": "Webfones"
-    },
-    {
-      "id": "efd916a7-faa3-417b-8581-d3afe03e849c",
-      "loja": "Líquido"
-    },
-    {
       "id": "f31e32be-c116-4739-85a3-43f85681b237",
       "loja": "Móveis Carraro"
+    },
+    {
+      "id": "e5f81b99-b74b-488f-9fd8-ef44e2c7aa87",
+      "loja": "Webfones"
     },
     {
       "id": "f901efab-f85c-4546-bacc-375795b8c52d",
@@ -791,6 +783,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-1382cc5a5bfaee53da1d",
+      "loja": "Lojas REDE",
+      "tipo": "promocao",
+      "titulo": "Ofertas Lojas Rede 21-12",
+      "imagem": "",
+      "link": "https://lmdee.link/mBFBCFduKJj2",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-23T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-f8ae9197b4afc3c7ecae",
       "loja": "Lojão dos Esportes",
       "tipo": "cupom",
@@ -836,7 +842,7 @@
       "id": "lc-ff5edf6ecfb6adda02d8",
       "loja": "Malwee",
       "tipo": "promocao",
-      "titulo": "Ganhe uma garrafa térmica em compras acima de R$ 559 Validade: até durarem os estoques",
+      "titulo": "Ganhe uma garrafa térmica em compras acima de R$ 459 Validade: até durarem os estoques",
       "imagem": "https://cdn.lomadee.com.br/offer/e27524ff-5a51-4696-9406-905969f5a90d/banners/imagem%20-%202026-12-07T154602.040.png",
       "link": "https://lmdee.link/lgHR94EBQZ5z",
       "preco": null,
@@ -987,16 +993,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-51a99b87b53e1b703044",
-      "loja": "PromoFarma",
-      "tipo": "promocao",
-      "titulo": "Fim de ano é na Promo !! Seleção imperdível de produtos com até 40% off",
-      "imagem": "https://cdn.lomadee.com.br/offer/6144574f-f7b7-468f-84c0-2caa44aafc9d/banners/imagem%20-%202026-12-04T113557.141.png",
-      "link": "https://lmdee.link/LJN7SOixtNjj",
+      "id": "lc-1b328042eb31868491bc",
+      "loja": "Rovitex",
+      "tipo": "cupom",
+      "titulo": "Ganhe 15% OFF EXTRA  acima de R$199",
+      "imagem": "",
+      "link": "https://lmdee.link/KHdrDY28u46s",
       "preco": null,
       "preco_anterior": null,
-      "cupom": null,
-      "validade": "2027-01-01T02:30:00.000Z",
+      "cupom": "PRESENTE",
+      "validade": "2026-12-28T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1407,6 +1413,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-3cc360eb2cae3d8bccfb",
+      "loja": "Rovitex",
+      "tipo": "promocao",
+      "titulo": "Natal na Rovi todo site",
+      "imagem": "https://cdn.lomadee.com.br/offer/f72a87a6-aefd-4b44-9804-2d4cf0e33165/banners/Leve%203%20Camisetas%20Masculinas%20por%20R%2489%20%282%29.png",
+      "link": "https://lmdee.link/NJjFwTnIGCPB",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2026-12-28T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-ed6eaae422cc417165ff",
       "loja": "Sawary",
       "tipo": "promocao",
@@ -1631,20 +1651,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-480461bbca3dee865f84",
-      "loja": "Móveis Carraro",
-      "tipo": "promocao",
-      "titulo": "Lançamentos Carraro - 10% OFF com LANCAMENTOS10",
-      "imagem": "https://cdn.lomadee.com.br/offer/ec3cfdf8-0371-4ab8-a847-20acecd26843/banners/LANCAMENTOS10_1080x1920.png",
-      "link": "https://lmdee.link/5DYHfMpHSgxT",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-29268e69d6c956da8237",
       "loja": "Sawary",
       "tipo": "promocao",
@@ -1752,20 +1758,6 @@
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-bb5af2c0883a7399cb04",
-      "loja": "Móveis Carraro",
-      "tipo": "cupom",
-      "titulo": "LANCAMENTOS10 - 10% OFF em Lançamentos",
-      "imagem": "",
-      "link": "https://lmdee.link/Zgad1XW8M6fK",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "LANCAMENTOS10",
       "validade": null,
       "descricao": "",
       "origem": "Lomadee"
@@ -2707,40 +2699,12 @@
       "validade": null,
       "descricao": "Flush K11 1 Litro para Limpeza de Refrigeração e Ar Condicionado    O   Flush K11 1 Litro para Limpeza de Refrigeração e Ar Condicionado   é um fluido inflamável para limpeza interna dos  sistemas de ar condicionado e re",
       "origem": "Lomadee"
-    },
-    {
-      "id": "lp-f75a452a0e7ef67bc479",
-      "loja": "Friopeças",
-      "tipo": "produto",
-      "titulo": "Ar Condicionado Split Teto Inverter Carrier Connect Xpower 36000 BTU/h Frio 42ZQVD36C5 – 220 Volts",
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/230690/536555.jpg?v=638404274338670000",
-      "link": "https://lmdee.link/MAu8HR2ncRWW",
-      "preco": 103.18,
-      "preco_anterior": 147.11,
-      "cupom": null,
-      "validade": null,
-      "descricao": "Ar Condicionado Split Teto Inverter Carrier Connect Xpower 36000 BTU/h Frio 42ZQVD36C5 – 220 Volts    O  Ar Condicionado Split Teto Inverter Carrier Connect Xpower 36000 BTU/h Frio 42ZQVD36C5 – 220 Volts  conta com tecno",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lp-9042411720e8be624b9b",
-      "loja": "Friopeças",
-      "tipo": "produto",
-      "titulo": "Ar Condicionado Split Hi Wall Inverter Electrolux Color Adapt Wi-fi 9000 BTU/h Frio YI09F – 220 Volts",
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/228881/AirConditioner_UI09R_Combo_Electrolux_Portuguese-1000x1000.raw--2-.jpg?v=638362809137000000",
-      "link": "https://lmdee.link/l0vr6Xe5wFZN",
-      "preco": 22.98,
-      "preco_anterior": 32.98,
-      "cupom": null,
-      "validade": null,
-      "descricao": "Ar Condicionado Split Hi Wall Inverter Electrolux Color Adapt Wi-fi 9000 BTU/h Frio YI09F – 220 Volts     Na frente um ar condicionado e por trás uma tecnologia de ponta desenvolvida para o seu bem-estar. Apresentamos o ",
-      "origem": "Lomadee"
     }
   ],
   "status": {
     "integracao": "api_oficial",
-    "com_ofertas": 160,
-    "marcas": 123,
+    "com_ofertas": 158,
+    "marcas": 121,
     "campanhas": 120,
     "produtos": 60,
     "links_solicitados": 45,
