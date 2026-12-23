@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-23T17:25:37+00:00",
+  "atualizado_em": "2026-12-23T23:09:31+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -163,6 +163,10 @@
       "loja": "ECO FLAME GARDEN"
     },
     {
+      "id": "95bc78d7-7b96-4be7-a148-de59dd0209da",
+      "loja": "Serallê Calçados"
+    },
+    {
       "id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
       "loja": "Mundo Vem"
     },
@@ -171,12 +175,12 @@
       "loja": "Dona Coelha"
     },
     {
-      "id": "55595ca4-52f3-4dd4-9447-a0a081c034bd",
-      "loja": "Óticas Foto Paulo"
+      "id": "95ee234e-1176-4de0-8849-e01f66709f2e",
+      "loja": "Komo Wellness"
     },
     {
-      "id": "47bd349b-102f-408e-957c-dd0f5a5a82fe",
-      "loja": "Super Pro Atacado"
+      "id": "55595ca4-52f3-4dd4-9447-a0a081c034bd",
+      "loja": "Óticas Foto Paulo"
     },
     {
       "id": "5c9d64b4-a490-41d0-9106-26598526f600",
@@ -201,10 +205,6 @@
     {
       "id": "4df457ad-c0ca-469d-8608-7bb9620392fa",
       "loja": "Angeloni"
-    },
-    {
-      "id": "7f241a92-3f89-4346-86ab-babace37ef8a",
-      "loja": "Ferramentas Kennedy"
     },
     {
       "id": "7ca3d59d-fd91-4759-82f4-cc4f4ce65d42",
@@ -247,14 +247,6 @@
       "loja": "WebBar"
     },
     {
-      "id": "95bc78d7-7b96-4be7-a148-de59dd0209da",
-      "loja": "Serallê Calçados"
-    },
-    {
-      "id": "95ee234e-1176-4de0-8849-e01f66709f2e",
-      "loja": "Komo Wellness"
-    },
-    {
       "id": "9c5602b5-365f-4a43-b7d6-fb69643e55b0",
       "loja": "iRobot"
     },
@@ -275,6 +267,10 @@
       "loja": "WSS Brasil"
     },
     {
+      "id": "b08af64e-f7bd-434c-b0ac-6baec265f9fc",
+      "loja": "BabyStock"
+    },
+    {
       "id": "98afcf91-599a-47fc-9e6d-b1d77396c85a",
       "loja": "Aéropostale Brasil"
     },
@@ -293,6 +289,10 @@
     {
       "id": "b010c05b-3478-47c3-a6c9-69ef72cd2508",
       "loja": "Nobelpack"
+    },
+    {
+      "id": "b3b09fbb-9f83-4151-91e1-bbb854615f12",
+      "loja": "Sem Parar"
     },
     {
       "id": "9ad41f3f-431f-44e9-bf4c-ead611331557",
@@ -323,12 +323,20 @@
       "loja": "LITTLE DUCK"
     },
     {
+      "id": "cea83ab5-dadb-43d0-ae6a-23843a813fda",
+      "loja": "Mais Mu"
+    },
+    {
       "id": "ca85cb50-d5f9-4b8b-8c08-70e2dbc9ca75",
       "loja": "China in Box"
     },
     {
       "id": "bbe8757f-7781-436c-a63d-aa86495a6a81",
       "loja": "Rovitex"
+    },
+    {
+      "id": "d4f00f2f-a064-4a3e-87a0-83c7589ee65d",
+      "loja": "Moto BR"
     },
     {
       "id": "bc1e8bb8-4a4d-4b7e-b276-2e4834d0b87a",
@@ -341,10 +349,6 @@
     {
       "id": "c364d4e3-56e2-4da9-a6ea-195716da559a",
       "loja": "Malwee"
-    },
-    {
-      "id": "b08af64e-f7bd-434c-b0ac-6baec265f9fc",
-      "loja": "BabyStock"
     },
     {
       "id": "ce68e7de-f212-44e3-bec6-16f5bec419ef",
@@ -383,10 +387,6 @@
       "loja": "Zupper"
     },
     {
-      "id": "b3b09fbb-9f83-4151-91e1-bbb854615f12",
-      "loja": "Sem Parar"
-    },
-    {
       "id": "b3d8f33b-dfc0-4091-a8e3-5b1f335114e0",
       "loja": "Casa das Alianças"
     },
@@ -403,20 +403,12 @@
       "loja": "POMANDER"
     },
     {
-      "id": "cea83ab5-dadb-43d0-ae6a-23843a813fda",
-      "loja": "Mais Mu"
-    },
-    {
       "id": "d9e55e63-80f1-4918-b057-cb511a82ee0b",
       "loja": "Remessa Online"
     },
     {
       "id": "eb6d987f-29a4-41ef-a47f-ae133e736df0",
       "loja": "Tiktok"
-    },
-    {
-      "id": "d4f00f2f-a064-4a3e-87a0-83c7589ee65d",
-      "loja": "Moto BR"
     },
     {
       "id": "e03cdaaf-233d-4019-9171-0e12be587de0",
@@ -463,6 +455,10 @@
       "loja": "Prime Video"
     },
     {
+      "id": "f901efab-f85c-4546-bacc-375795b8c52d",
+      "loja": "Descomplica"
+    },
+    {
       "id": "e2c06410-a5e3-47c1-bcb2-d5f65f355c4f",
       "loja": "Relax Saboaria"
     },
@@ -481,10 +477,6 @@
     {
       "id": "e5f81b99-b74b-488f-9fd8-ef44e2c7aa87",
       "loja": "Webfones"
-    },
-    {
-      "id": "f901efab-f85c-4546-bacc-375795b8c52d",
-      "loja": "Descomplica"
     }
   ],
   "cards": [
@@ -2690,7 +2682,7 @@
   "status": {
     "integracao": "api_oficial",
     "com_ofertas": 157,
-    "marcas": 121,
+    "marcas": 119,
     "campanhas": 120,
     "produtos": 60,
     "links_solicitados": 45,
