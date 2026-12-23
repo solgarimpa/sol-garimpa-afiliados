@@ -1,7 +1,7 @@
 {
   "market": "mercado-livre",
   "name": "Mercado Livre",
-  "generatedAt": "2026-12-23T11:14:31+00:00",
+  "generatedAt": "2026-12-23T16:30:39+00:00",
   "refreshMinutes": 30,
   "count": 39,
   "sources": {
@@ -22,6 +22,18 @@
   "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
   "coupons": [
     {
+      "title": "Cupom Mercado Livre oferece R$ 40 OFF em R$ 399",
+      "couponCode": "OXMELI",
+      "discountText": "R$ 40 OFF",
+      "description": "diz ser todo o site!",
+      "sources": [],
+      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
+      "publishedAt": "2026-12-23T15:00:17.548Z",
+      "expiresAt": null,
+      "observedAt": "2026-12-23T16:30:39+00:00",
+      "status": "listed"
+    },
+    {
       "title": "Cupom Mercado Livre 22% OFF (limitado a R$ 500 OFF) em itens selecionados",
       "couponCode": "AQUITEMCUPOM22",
       "discountText": "22% OFF",
@@ -30,43 +42,19 @@
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
       "publishedAt": "2026-12-23T03:00:00.000Z",
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
       "title": "Cupom Mercado Livre 25% OFF (limitado a R$ 500 OFF) em itens selecionados",
       "couponCode": "ECONOMIZAMAIS25",
       "discountText": "25% OFF",
-      "description": "Produtos selecionados com 25% OFF em compras a partir de R$1, com desconto máximo de R$500",
+      "description": "25% OFF em produtos selecionados, com compra mínima de R$1 e desconto limitado a R$500",
       "sources": [],
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
       "publishedAt": "2026-12-23T03:00:00.000Z",
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Mercado Livre 25% OFF (limitado a R$ 500 OFF) em itens selecionados",
-      "couponCode": "ECONOMIACOMMELI25",
-      "discountText": "25% OFF",
-      "description": "Produtos selecionados com 25% OFF em compras a partir de R$1, com desconto máximo de R$500",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom Mercado Livre 30% OFF (limitado a R$ 500 OFF) em itens selecionados",
-      "couponCode": "PRECOSPECIALML30",
-      "discountText": "30% OFF",
-      "description": "Produtos selecionados com 30% OFF em compras a partir de R$1, com desconto máximo de R$500",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -78,7 +66,19 @@
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
       "publishedAt": "2026-12-23T03:00:00.000Z",
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Cupom Mercado Livre 30% OFF (limitado a R$ 500 OFF) em itens selecionados",
+      "couponCode": "PRECOSPECIALML30",
+      "discountText": "30% OFF",
+      "description": "30% OFF em itens com preço especial, para compras a partir de R$1 e desconto de até R$500",
+      "sources": [],
+      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
+      "publishedAt": "2026-12-23T03:00:00.000Z",
+      "expiresAt": null,
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -90,7 +90,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Itens da vitrine com 30% OFF",
+      "couponCode": "BENEFICIONOML",
+      "discountText": "30% OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -102,7 +114,7 @@
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=Mercado%20Livre",
       "publishedAt": "2026-12-23T04:48:10.767Z",
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -114,7 +126,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "15% de desconto em blocos de montar e brinquedos",
+      "couponCode": "",
+      "discountText": "15% OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -126,11 +150,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Aproveite 8% OFF no cupom Mercado Livre válido",
+      "title": "Aproveite 8% OFF em itens de tecnologia",
       "couponCode": "",
       "discountText": "8% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -138,11 +162,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Aqui tem cupom Mercado Livre de 22% em uma lista de produtos",
+      "title": "Aqui tem cupom Mercado Livre de 22%",
       "couponCode": "",
       "discountText": "22% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -150,11 +174,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Artigos esportivos com 8% de economia no cupom Mercado Livre",
+      "title": "Corre aqui: 8% OFF no cupom Mercado Livre",
       "couponCode": "",
       "discountText": "8% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -162,31 +186,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Blocos de montar e brinquedos com 15% de desconto direto no produto",
+      "title": "Cupom de desconto Mercado Livre de 25% na seleção",
       "couponCode": "",
-      "discountText": "15% OFF",
+      "discountText": "25% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Corre aqui: tecnologia com 8% OFF no cupom Mercado Livre",
-      "couponCode": "",
-      "discountText": "8% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -198,7 +210,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -210,19 +222,31 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Cupom Mercado Livre de R$300 em tecnologia e eletrônicos",
+      "title": "Cupom Mercado Livre de 10% para iluminação e casa",
       "couponCode": "",
-      "discountText": "R$ 300 OFF",
+      "discountText": "10% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
       "sources": [],
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Cupom Mercado Livre de 8% em artigos esportivos",
+      "couponCode": "",
+      "discountText": "8% OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -234,7 +258,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "Cupom Mercado Livre garante 10% em fragrâncias",
+      "couponCode": "",
+      "discountText": "10% OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -246,7 +282,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -258,11 +294,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Economize mais: 25% OFF usando o código promocional Mercado Livre",
+      "title": "Economize mais: 25% OFF no cupom Mercado Livre",
       "couponCode": "",
       "discountText": "25% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -270,35 +306,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Fragrâncias com 10% de economia no código Mercado Livre",
-      "couponCode": "",
-      "discountText": "10% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Iluminação e casa com 10% de desconto no cupom Mercado Livre",
-      "couponCode": "",
-      "discountText": "10% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Itens com preço especial e 30% OFF no cupom de desconto Mercado Livre",
+      "title": "Itens com preço especial e 30% OFF",
       "couponCode": "",
       "discountText": "30% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -306,11 +318,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Leve produtos da lista com 18% OFF no código Mercado Livre",
+      "title": "Leve 18% de desconto nos produtos da lista",
       "couponCode": "",
       "discountText": "18% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -318,11 +330,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Livros com 20% a menos aplicado na página do produto",
+      "title": "Livros com 20% a menos na página do produto",
       "couponCode": "",
       "discountText": "20% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -330,19 +342,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Mais benefício: 30% OFF na vitrine com cupom Mercado Livre",
-      "couponCode": "",
-      "discountText": "30% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -354,7 +354,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -366,11 +366,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Na hora: cupom Mercado Livre libera 30% em produtos da lista",
+      "title": "Na hora: cupom Mercado Livre libera 30% OFF",
       "couponCode": "",
       "discountText": "30% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -378,7 +378,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -390,7 +390,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -402,23 +402,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Produtos escolhidos com 25% OFF no cupom de desconto Mercado Livre",
-      "couponCode": "",
-      "discountText": "25% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Protetor solar com 15% OFF no código promocional Mercado Livre",
+      "title": "Protetor solar com 15% de desconto",
       "couponCode": "",
       "discountText": "15% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -426,7 +414,19 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
+      "status": "listed"
+    },
+    {
+      "title": "R$300 OFF em tecnologia no cupom Mercado Livre",
+      "couponCode": "",
+      "discountText": "R$ 300 OFF",
+      "description": "Confira os produtos participantes e as condições na loja.",
+      "sources": [],
+      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
+      "publishedAt": null,
+      "expiresAt": null,
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -438,11 +438,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Super promoção: garanta desconto Mercado Livre de 10%",
+      "title": "Super promoção: desconto Mercado Livre de 10%",
       "couponCode": "",
       "discountText": "10% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -450,7 +450,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
@@ -462,11 +462,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Vale agora: 35% no cupom de desconto Mercado Livre em itens participantes",
+      "title": "Vale agora: cupom de desconto Mercado Livre de 35%",
       "couponCode": "",
       "discountText": "35% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -474,11 +474,11 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     },
     {
-      "title": "Vitrine de vendedores com 15% a menos no voucher Mercado Livre",
+      "title": "Vitrine de vendedores: 15% no cupom Mercado Livre",
       "couponCode": "",
       "discountText": "15% OFF",
       "description": "Confira os produtos participantes e as condições na loja.",
@@ -486,7 +486,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-mercado-livre",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-23T11:14:31+00:00",
+      "observedAt": "2026-12-23T16:30:39+00:00",
       "status": "listed"
     }
   ]
