@@ -1,13 +1,13 @@
 {
   "titulo": "Os melhores cupons de Desconto atualizados",
-  "atualizado_em": "2026-12-23T02:33:53.088820Z",
-  "total": 289,
-  "total_cupons": 146,
-  "total_promocoes": 143,
+  "atualizado_em": "2026-12-23T09:11:51.340199Z",
+  "total": 272,
+  "total_cupons": 123,
+  "total_promocoes": 149,
   "fontes": {
-    "Awin": 138,
-    "Rakuten": 127,
-    "Lomadee": 24
+    "Awin": 139,
+    "Rakuten": 133,
+    "Lomadee": "desatualizada"
   },
   "ofertas": [
     {
@@ -33,30 +33,6 @@
       "validade": "2028-01-05T13:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=123238&awinaffid=3110826&ued=https%3A%2F%2Fgestao.galiciaeducacao.com.br",
       "rede": "Awin"
-    },
-    {
-      "id": "3087181d05808d7ae4",
-      "loja": "Autoamerica Store",
-      "tipo": "cupom",
-      "titulo": "Lançamento FOG FREE 10%OFF",
-      "descricao": "",
-      "termos": "",
-      "cupom": "FOG10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/k09qDyTHAOyy",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "99b76a5df4db8baf29",
-      "loja": "BALAROTI",
-      "tipo": "cupom",
-      "titulo": "10% OFF nas seguintes categorias: Jardinagem, Casa e decoração, Ferramentas, Iluminação, Louças, Pisos e porcelanatos, Elétrica, Metais, Portas e janelas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE",
-      "validade": "2027-02-11T02:30:00Z",
-      "link": "https://lmdee.link/vuU8UnjsKTuM",
-      "rede": "Lomadee"
     },
     {
       "id": "25c8608776b2a8194f",
@@ -119,30 +95,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "751caff71af6c94a4a",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "15% off em todo site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "VERAOBRINOX",
-      "validade": "2027-03-21T02:30:00Z",
-      "link": "https://lmdee.link/L7i5fyNRRhgj",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "326be716b1fd788d52",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% off em todo o site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "Lomadee10",
-      "validade": null,
-      "link": "https://lmdee.link/B3ZrjMqddZCX",
-      "rede": "Lomadee"
-    },
-    {
       "id": "f3f7e021cf809163ff",
       "loja": "C&A BR",
       "tipo": "cupom",
@@ -203,6 +155,18 @@
       "rede": "Awin"
     },
     {
+      "id": "9353f79de3bdee3ad5",
+      "loja": "C&A BR",
+      "tipo": "cupom",
+      "titulo": "Kids até 35% Off",
+      "descricao": "Kids até 35% Off",
+      "termos": "..",
+      "cupom": "PROGKIDS",
+      "validade": "2027-01-12T15:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17648&awinaffid=3110826&ued=https%3A%2F%2Fwww.cea.com.br%2Fvitrine%2Fcea%2F19561",
+      "rede": "Awin"
+    },
+    {
       "id": "576ec9affb7152317e",
       "loja": "C&A BR",
       "tipo": "cupom",
@@ -227,30 +191,6 @@
       "rede": "Awin"
     },
     {
-      "id": "7e24d56327ffdea3ba",
-      "loja": "China in Box",
-      "tipo": "cupom",
-      "titulo": "CHINAVALIDO",
-      "descricao": "",
-      "termos": "",
-      "cupom": "25%",
-      "validade": "2026-12-31T04:00:00Z",
-      "link": "https://lmdee.link/3127yTc4Iirh",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "588eaee50ddad11f81",
-      "loja": "Coza",
-      "tipo": "cupom",
-      "titulo": "Cupom de 20% off em todo o site!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "Lomadee20",
-      "validade": null,
-      "link": "https://lmdee.link/EXXfFSuBtslm",
-      "rede": "Lomadee"
-    },
-    {
       "id": "7d4a5dbb2653d78cc5",
       "loja": "Dafiti Fashion Creators BR",
       "tipo": "cupom",
@@ -273,18 +213,6 @@
       "validade": "2028-01-01T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=129043&awinaffid=3110826&ued=https%3A%2F%2Fwww.dafiti.com.br%2F",
       "rede": "Awin"
-    },
-    {
-      "id": "6e83bf98d0b2b4192e",
-      "loja": "Desconto Aqui",
-      "tipo": "cupom",
-      "titulo": "10% off nos livros selecionados (Valor mínimo: R$ 129,90)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "NATAL10",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/9h38Ubv5EC0n",
-      "rede": "Lomadee"
     },
     {
       "id": "1c2e91a8ab21a85834",
@@ -693,18 +621,6 @@
       "validade": "2027-01-01T01:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.212&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "6c129447d21d749121",
-      "loja": "Friopeças",
-      "tipo": "cupom",
-      "titulo": "R$200 off em itens selecionados VIX",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAISVIX200",
-      "validade": null,
-      "link": "https://lmdee.link/3Nt3EQeKpyAP",
-      "rede": "Lomadee"
     },
     {
       "id": "a4c9a41cc74e2f6e9b",
@@ -1187,18 +1103,6 @@
       "rede": "Awin"
     },
     {
-      "id": "fd71ccd13ba25c6fba",
-      "loja": "Kidy Calçados",
-      "tipo": "cupom",
-      "titulo": "15% de desconto e frete gratis compras acima de 99",
-      "descricao": "",
-      "termos": "",
-      "cupom": "FESTAKIDY",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/3bXXqxFtsNS9",
-      "rede": "Lomadee"
-    },
-    {
       "id": "90072377eff1fdf178",
       "loja": "Lauri Esporte",
       "tipo": "cupom",
@@ -1307,18 +1211,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "47a3944f629f35be31",
-      "loja": "Livrarias Curitiba",
-      "tipo": "cupom",
-      "titulo": "10% off nos livros selecionados (valor mínino R$ 129,90)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "NATAL10",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/zAPCVQB09KHI",
-      "rede": "Lomadee"
-    },
-    {
       "id": "b9600c0a6e6105384a",
       "loja": "Loja Madesa",
       "tipo": "cupom",
@@ -1329,54 +1221,6 @@
       "validade": "2031-02-12T02:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1314228.285&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "c041e22610d6ba9d19",
-      "loja": "Lojão dos Esportes",
-      "tipo": "cupom",
-      "titulo": "Cupom de 15% de desconto em todo o site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": null,
-      "link": "https://lmdee.link/SQ995ufDCLn9",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "3b10743ee4404d2ee9",
-      "loja": "Líquido",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto (Regra: não válido para peças promocionais/outlet)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/lJLkInykeDxg",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "29d901cb62552bddec",
-      "loja": "Mais Mu",
-      "tipo": "cupom",
-      "titulo": "15% EM TODO SITE CUMULATIVO COM OUTRAS OFERTAS",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE15",
-      "validade": null,
-      "link": "https://lmdee.link/haKYLZYmzPPR",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "ddc58a129b723b494f",
-      "loja": "Metaloart",
-      "tipo": "cupom",
-      "titulo": "20% OFF no pix ou 10% no cartão (Valido apenas para compras no cartão e não cumulativo com desconto do pix)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "NATAL10",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/enSHxEgIRly0",
-      "rede": "Lomadee"
     },
     {
       "id": "260aa271b25df2006d",
@@ -1451,18 +1295,6 @@
       "rede": "Awin"
     },
     {
-      "id": "ac681230be5861174b",
-      "loja": "PCYES",
-      "tipo": "cupom",
-      "titulo": "10% off na sua primeira compra",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BEMVINDO10",
-      "validade": null,
-      "link": "https://lmdee.link/jk2E9pzFLxY1",
-      "rede": "Lomadee"
-    },
-    {
       "id": "b4a6c92378cd04e56d",
       "loja": "Perfumaria Sumire",
       "tipo": "cupom",
@@ -1473,18 +1305,6 @@
       "validade": "2032-11-23T00:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2097180.18&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "38222493f60816530b",
-      "loja": "POMANDER",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto nos produtos selecionados",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMA10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/dguRKAuTzpSV",
-      "rede": "Lomadee"
     },
     {
       "id": "a3ac18320162620c8b",
@@ -1499,18 +1319,6 @@
       "rede": "Awin"
     },
     {
-      "id": "de758e9875390021f3",
-      "loja": "Rovitex",
-      "tipo": "cupom",
-      "titulo": "Ganhe 15% OFF EXTRA acima de R$199",
-      "descricao": "",
-      "termos": "",
-      "cupom": "PRESENTE",
-      "validade": "2026-12-28T02:30:00Z",
-      "link": "https://lmdee.link/KHdrDY28u46s",
-      "rede": "Lomadee"
-    },
-    {
       "id": "1eb3dde11cb5476a01",
       "loja": "Sem Parar",
       "tipo": "cupom",
@@ -1521,18 +1329,6 @@
       "validade": "2026-12-31T03:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.104&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "d75c4445f85a6e0482",
-      "loja": "Shopee",
-      "tipo": "cupom",
-      "titulo": "20% OFF a partir de R$25 desconto máx. R$5",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE05PB",
-      "validade": "2026-12-31T02:30:00Z",
-      "link": "https://lmdee.link/DQfcY8vyfmte",
-      "rede": "Lomadee"
     },
     {
       "id": "8f29578c019b20c2d7",
@@ -1619,18 +1415,6 @@
       "rede": "Awin"
     },
     {
-      "id": "353f7ed905d3156e7d",
-      "loja": "Soulier",
-      "tipo": "cupom",
-      "titulo": "12% de desconto não cumulativo com outras promoções",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE12",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/Sw3sUzNLNSN9",
-      "rede": "Lomadee"
-    },
-    {
       "id": "db59f7af84daf85888",
       "loja": "Spicy BR",
       "tipo": "cupom",
@@ -1679,42 +1463,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "6cb8c8cdfb7e42232e",
-      "loja": "UP Kids",
-      "tipo": "cupom",
-      "titulo": "Cupom de 20% de desconto",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAGIA20",
-      "validade": "2026-12-26T02:30:00Z",
-      "link": "https://lmdee.link/f7KNxXbDvxEZ",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "2d4a8fbb402d3fce28",
-      "loja": "Vinícola Jolimont",
-      "tipo": "cupom",
-      "titulo": "Em compras com o valor final acima de R$ 399 ganhe: 10% off na sua primeira compra + 2 vinhos da Linha Tradicional",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BEMVINDO10",
-      "validade": "2026-12-28T02:30:00Z",
-      "link": "https://lmdee.link/1wfXI4jWgddm",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "9595582374b870aabf",
-      "loja": "Vinícola Jolimont",
-      "tipo": "cupom",
-      "titulo": "LOMADEE5",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE5",
-      "validade": null,
-      "link": "https://lmdee.link/nMcyRpYywbkK",
-      "rede": "Lomadee"
-    },
-    {
       "id": "451715af7e7d96a240",
       "loja": "VX Case BR",
       "tipo": "cupom",
@@ -1737,30 +1485,6 @@
       "validade": "2026-12-27T02:59:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=117795&awinaffid=3110826&ued=https%3A%2F%2Fwww.vxcase.com.br%2Fpages%2Fnatal-vx-case",
       "rede": "Awin"
-    },
-    {
-      "id": "2352ff048a0a69653a",
-      "loja": "Walita",
-      "tipo": "cupom",
-      "titulo": "10% em todo site com limitação de R$ 200 para cafeteiras. Não cumulativo com outras ofertas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE",
-      "validade": null,
-      "link": "https://lmdee.link/1ZOrSK4goA4S",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "2eadc70b9c1b1cfed3",
-      "loja": "Óticas Foto Paulo",
-      "tipo": "cupom",
-      "titulo": "5% OFF em todo site cumulativo com outras ofertas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE5",
-      "validade": null,
-      "link": "https://lmdee.link/Im8Dkr3oDJbO",
-      "rede": "Lomadee"
     },
     {
       "id": "707052ca3d7e6b2a24",
@@ -1814,12 +1538,12 @@
       "id": "6d0d36bdf904a0f998",
       "loja": "ASUS BR",
       "tipo": "promocao",
-      "titulo": "Aproveite Até 60% De Desconto Nos Melhores Notebooks E Notebooks Gamers!",
-      "descricao": "",
+      "titulo": "Aproveite até 60% de desconto nos melhores notebooks e notebooks gamers!",
+      "descricao": "Material oficial divulgado pela loja parceira. Consulte as condicoes na loja.",
       "termos": "",
       "cupom": "",
-      "validade": "2031-12-03T02:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1940053.7&type=3&subid=0",
+      "validade": "2031-12-03T00:00:00Z",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1940053.3&type=4",
       "rede": "Rakuten"
     },
     {
@@ -2627,6 +2351,54 @@
       "rede": "Rakuten"
     },
     {
+      "id": "1de94a2b3b4e6f3fdb",
+      "loja": "Litet",
+      "tipo": "promocao",
+      "titulo": "Cadeira para Auto Smart 360 Isofix 0-36 Kgs Cinza Litet - BB761 por R$ 1.599,99!",
+      "descricao": "",
+      "termos": "",
+      "cupom": "",
+      "validade": "2032-12-22T03:00:00Z",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1958602.23&type=3&subid=0",
+      "rede": "Rakuten"
+    },
+    {
+      "id": "579a335f4e5086153a",
+      "loja": "Litet",
+      "tipo": "promocao",
+      "titulo": "Cadeirinha infantil para carro 0-36kg Isofix All Stages Fix 2.0 Preta Litet - BB450 por R$ 1.299,99!",
+      "descricao": "",
+      "termos": "",
+      "cupom": "",
+      "validade": "2032-12-22T03:00:00Z",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1958602.25&type=3&subid=0",
+      "rede": "Rakuten"
+    },
+    {
+      "id": "381ad2082ab2608aa3",
+      "loja": "Litet",
+      "tipo": "promocao",
+      "titulo": "Cadeirinha Infantil para carro Evolve Plus 360º i-size 40-150cm Litet - BB660 por R$ 1.799,99!",
+      "descricao": "",
+      "termos": "",
+      "cupom": "",
+      "validade": "2032-12-22T03:00:00Z",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1958602.22&type=3&subid=0",
+      "rede": "Rakuten"
+    },
+    {
+      "id": "d8a45235753fcb397e",
+      "loja": "Litet",
+      "tipo": "promocao",
+      "titulo": "Cadeirinha Infantil para carro Safemax Fix 2.0 Isofix 9-36 Kg Preta Litet - BB459 por R$ 999,99!",
+      "descricao": "",
+      "termos": "",
+      "cupom": "",
+      "validade": "2032-12-22T03:00:00Z",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1958602.24&type=3&subid=0",
+      "rede": "Rakuten"
+    },
+    {
       "id": "c03e1dc979ef410542",
       "loja": "Litet",
       "tipo": "promocao",
@@ -2636,6 +2408,18 @@
       "cupom": "",
       "validade": "2032-02-26T00:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1958602.13&type=3&subid=0",
+      "rede": "Rakuten"
+    },
+    {
+      "id": "696157c67b347117ec",
+      "loja": "Loja iPlace",
+      "tipo": "promocao",
+      "titulo": "Natal iPlace: Ofertas com até 30% de desconto!",
+      "descricao": "",
+      "termos": "",
+      "cupom": "",
+      "validade": "2026-12-26T03:00:00Z",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1758570.935&type=3&subid=0",
       "rede": "Rakuten"
     },
     {
@@ -2768,6 +2552,18 @@
       "cupom": "",
       "validade": "2027-01-01T00:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.27&type=3&subid=0",
+      "rede": "Rakuten"
+    },
+    {
+      "id": "d90d8bc46363494a6f",
+      "loja": "Mundo Danone",
+      "tipo": "promocao",
+      "titulo": "Neo 35% + Cubitan 30%!",
+      "descricao": "",
+      "termos": "",
+      "cupom": "",
+      "validade": "2026-12-24T00:00:00Z",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.23&type=3&subid=0",
       "rede": "Rakuten"
     },
     {
@@ -3031,7 +2827,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-04-08T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.365&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.370&type=4",
       "rede": "Rakuten"
     },
     {

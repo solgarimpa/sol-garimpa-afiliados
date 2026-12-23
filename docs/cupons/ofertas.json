@@ -1,8 +1,8 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-23T02:33:52.226399Z",
-  "total": 139,
+  "atualizado_em": "2026-12-23T09:11:50.601053Z",
+  "total": 140,
   "ofertas": [
     {
       "id": "4219601",
@@ -1004,6 +1004,17 @@
       "cupom": "RELOGIO20",
       "validade": "2027-01-12T13:00:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17648&awinaffid=3110826&ued=https%3A%2F%2Fwww.cea.com.br%2Fvitrine%2Fcea%2F20456"
+    },
+    {
+      "id": "4219588",
+      "loja": "C&A BR",
+      "tipo": "cupom",
+      "titulo": "Kids até 35% Off",
+      "descricao": "Kids até 35% Off",
+      "termos": "..",
+      "cupom": "PROGKIDS",
+      "validade": "2027-01-12T15:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17648&awinaffid=3110826&ued=https%3A%2F%2Fwww.cea.com.br%2Fvitrine%2Fcea%2F19561"
     },
     {
       "id": "4219586",
