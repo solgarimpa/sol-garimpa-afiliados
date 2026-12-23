@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-22T22:06:40+00:00",
+  "atualizado_em": "2026-12-23T02:31:29+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -1343,20 +1343,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-1382cc5a5bfaee53da1d",
-      "loja": "Lojas REDE",
-      "tipo": "promocao",
-      "titulo": "Ofertas Lojas Rede 21-12",
-      "imagem": "",
-      "link": "https://lmdee.link/mBFBCFduKJj2",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-23T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-ca5f2b45ef2a0c3e09dc",
       "loja": "Multimóveis",
       "tipo": "promocao",
@@ -1909,6 +1895,20 @@
       "titulo": "Temporada de Bermudas, Shorts e Saias",
       "imagem": "",
       "link": "https://lmdee.link/GkWJOtX32N7Q",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-2fbebfaa5d37fe66de12",
+      "loja": "Soulier",
+      "tipo": "promocao",
+      "titulo": "Saltos a partir de 99,90",
+      "imagem": "https://cdn.lomadee.com.br/offer/3ac58795-d412-4c9c-a630-e8c58954c5cd/banners/120x600.jpg",
+      "link": "https://lmdee.link/KCmG9fWZUn33",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2657,11 +2657,25 @@
       "validade": null,
       "descricao": "Ar Condicionado Split Inverter 18.000 Btus Midea Xtreme Save Connect Quente e Frio 220V 42MGVQI18M5     Conforto inteligente e eficiência o ano todo  O   Ar Condicionado Split Inverter   Springer Midea Xtreme Save Connec",
       "origem": "Lomadee"
+    },
+    {
+      "id": "lp-5f47bb965b5eef7e4e71",
+      "loja": "Friopeças",
+      "tipo": "produto",
+      "titulo": "Frigobar Vix 44 Litros Porta Reversível Branco RR58VX3A – 127 Volts",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/244119/frente-44l.jpg.jpg?v=638851864352000000",
+      "link": "https://lmdee.link/Xx12rPa5HZfu",
+      "preco": 7.02,
+      "preco_anterior": 10.02,
+      "cupom": null,
+      "validade": null,
+      "descricao": "Frigobar Vix 44 Litros Porta Reversível Branco RR58VX3A – 127 Volts    Design Compacto, Espaço Inteligente:   Perfeito para qualquer ambiente, o Frigobar VIX 44 Litros combina estilo e praticidade. Organize seus alimento",
+      "origem": "Lomadee"
     }
   ],
   "status": {
     "integracao": "api_oficial",
-    "com_ofertas": 155,
+    "com_ofertas": 156,
     "marcas": 121,
     "campanhas": 120,
     "produtos": 60,
