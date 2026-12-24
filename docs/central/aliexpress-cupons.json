@@ -1,9 +1,9 @@
 {
   "market": "aliexpress",
   "name": "AliExpress",
-  "generatedAt": "2026-12-24T18:22:35+00:00",
+  "generatedAt": "2026-12-24T19:17:30+00:00",
   "refreshMinutes": 30,
-  "count": 46,
+  "count": 41,
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -16,7 +16,7 @@
     },
     "WorkerExistente": {
       "ok": true,
-      "quantidade": 6
+      "quantidade": 1
     }
   },
   "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
@@ -30,67 +30,7 @@
       "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=AliExpress",
       "publishedAt": "2026-12-23T19:20:00.000Z",
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom AliExpress R$ 93 OFF em compras acima de R$ 860",
-      "couponCode": "BDBR5",
-      "discountText": "R$ 93 OFF",
-      "description": "R$ 93 OFF Em compras a partir de R$ 860",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=AliExpress",
-      "publishedAt": "2026-12-23T19:10:00.000Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom AliExpress R$ 62 OFF em compras acima de R$ 610",
-      "couponCode": "BDBR4",
-      "discountText": "R$ 62 OFF",
-      "description": "R$ 62 OFF Em compras a partir de R$ 610",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=AliExpress",
-      "publishedAt": "2026-12-23T19:00:00.000Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom AliExpress R$ 36 OFF em compras acima de R$ 360",
-      "couponCode": "BDBR3",
-      "discountText": "R$ 36 OFF",
-      "description": "R$ 36 OFF Em compras a partir de R$ 360",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=AliExpress",
-      "publishedAt": "2026-12-23T18:50:00.000Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom AliExpress R$ 25 OFF em compras acima de R$ 215",
-      "couponCode": "BDBR2",
-      "discountText": "R$ 25 OFF",
-      "description": "R$ 25 OFF Em compras a partir de R$ 215",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=AliExpress",
-      "publishedAt": "2026-12-23T18:25:01.236Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Cupom AliExpress R$ 13 OFF em compras acima de R$ 115",
-      "couponCode": "BDBR1",
-      "discountText": "R$ 13 OFF",
-      "description": "R$ 13 OFF Em compras a partir de R$ 115",
-      "sources": [],
-      "sourceUrl": "https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja=AliExpress",
-      "publishedAt": "2026-12-23T18:24:42.940Z",
-      "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -102,7 +42,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -114,7 +54,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -126,7 +66,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -138,7 +78,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -150,7 +90,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -162,7 +102,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -174,7 +114,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -186,7 +126,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -198,7 +138,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -210,7 +150,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -222,7 +162,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -234,7 +174,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -246,7 +186,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -258,7 +198,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -270,7 +210,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -282,7 +222,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -294,7 +234,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -306,7 +246,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -318,7 +258,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -330,7 +270,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -342,7 +282,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -354,7 +294,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -366,7 +306,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -378,7 +318,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -390,7 +330,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -402,7 +342,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -414,7 +354,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -426,7 +366,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -438,7 +378,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -450,7 +390,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -462,7 +402,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -474,7 +414,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -486,7 +426,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -498,7 +438,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -510,7 +450,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -522,7 +462,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -534,7 +474,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -546,7 +486,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -558,7 +498,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     },
     {
@@ -570,7 +510,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-24T18:22:35+00:00",
+      "observedAt": "2026-12-24T19:17:30+00:00",
       "status": "listed"
     }
   ]
