@@ -1,53 +1,9 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-24T08:57:49.687482Z",
-  "total": 153,
+  "atualizado_em": "2026-12-24T16:36:12.736004Z",
+  "total": 150,
   "ofertas": [
-    {
-      "id": "4221017",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "12% OFF em placas de vídeo (VGAs) selecionadas com o cupom KORUJAO12. Válido até 24/12 às 08h",
-      "descricao": "12% OFF em placas de vídeo (VGAs) selecionadas com o cupom KORUJAO12. Válido até 24/12 às 08h",
-      "termos": "..",
-      "cupom": "KORUJAO12",
-      "validade": "2026-12-24T11:00:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FKORUJAO"
-    },
-    {
-      "id": "4221015",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em itens selecionados com o cupom KORUJAO. Válido até 24/12 às 08h",
-      "descricao": "10% OFF em itens selecionados com o cupom KORUJAO. Válido até 24/12 às 08h",
-      "termos": "..",
-      "cupom": "KORUJAO",
-      "validade": "2026-12-24T11:00:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FKORUJAO"
-    },
-    {
-      "id": "4212933",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "5% OFF em produtos selecionados com o cupom AJAZZ5",
-      "descricao": "5% OFF em produtos selecionados com o cupom AJAZZ5",
-      "termos": "..",
-      "cupom": "AJAZZ5",
-      "validade": "2026-12-24T13:00:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FAJAZZ5"
-    },
-    {
-      "id": "4219580",
-      "loja": "C&A BR",
-      "tipo": "cupom",
-      "titulo": "Jeans e Básicos 30% Extra",
-      "descricao": "Jeans e Básicos 30% Extra",
-      "termos": "..",
-      "cupom": "MAIS30",
-      "validade": "2026-12-24T15:00:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17648&awinaffid=3110826&ued=https%3A%2F%2Fwww.cea.com.br%2Fvitrine%2Fcea%2F19851"
-    },
     {
       "id": "4219599",
       "loja": "Kabum BR",
@@ -124,6 +80,17 @@
       "cupom": "PLAY150",
       "validade": "2026-12-28T13:00:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FPLAY150"
+    },
+    {
+      "id": "4220702",
+      "loja": "Oceane BR",
+      "tipo": "promocao",
+      "titulo": "Flash Sale Natalina - Brindes Turbinados com Chaveiro e Paleta",
+      "descricao": "Flash Sale Natalina - Brindes Turbinados com Chaveiro e Paleta",
+      "termos": "..",
+      "cupom": "",
+      "validade": "2026-12-28T13:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=127159&awinaffid=3110826&ued=https%3A%2F%2Fwww.oceane.com.br%2Fhappy-weekend"
     },
     {
       "id": "4220696",
