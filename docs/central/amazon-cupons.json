@@ -1,9 +1,9 @@
 {
   "market": "amazon",
   "name": "Amazon",
-  "generatedAt": "2026-12-26T10:19:34+00:00",
+  "generatedAt": "2026-12-26T13:14:59+00:00",
   "refreshMinutes": 30,
-  "count": 36,
+  "count": 34,
   "sources": {
     "AmazonManual": {
       "ok": true,
@@ -16,7 +16,7 @@
     },
     "Meliuz": {
       "ok": true,
-      "quantidade": 36
+      "quantidade": 34
     },
     "WorkerExistente": {
       "ok": false,
@@ -27,18 +27,6 @@
   "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
   "coupons": [
     {
-      "title": "Cupom de desconto Amazon com até 20% OFF no Natal",
-      "couponCode": "NATAL26",
-      "discountText": "20% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
-      "status": "listed"
-    },
-    {
       "title": "GTA VI e jogos: 5% no cupom de desconto Amazon",
       "couponCode": "PRIMEGAME5",
       "discountText": "5% OFF",
@@ -47,7 +35,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -59,7 +47,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -71,7 +59,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -83,7 +71,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -95,7 +83,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -107,7 +95,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -119,7 +107,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -131,7 +119,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -143,7 +131,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -155,7 +143,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -167,7 +155,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -179,7 +167,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -191,7 +179,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -203,7 +191,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -215,7 +203,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -227,7 +215,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -239,7 +227,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -251,7 +239,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -263,7 +251,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -275,7 +263,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -287,7 +275,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -299,7 +287,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -311,7 +299,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -323,7 +311,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -335,7 +323,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -347,19 +335,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Natal Amazon com até 60% OFF em diversas categorias",
-      "couponCode": "",
-      "discountText": "60% OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -371,7 +347,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -383,7 +359,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -395,7 +371,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -407,7 +383,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -419,7 +395,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -431,7 +407,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -443,7 +419,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     },
     {
@@ -455,7 +431,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-desconto-amazon",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-26T10:19:34+00:00",
+      "observedAt": "2026-12-26T13:14:59+00:00",
       "status": "listed"
     }
   ]
