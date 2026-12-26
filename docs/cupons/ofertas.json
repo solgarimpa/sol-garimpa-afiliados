@@ -1,20 +1,9 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-26T01:50:34.918869Z",
-  "total": 146,
+  "atualizado_em": "2026-12-26T08:45:31.315673Z",
+  "total": 147,
   "ofertas": [
-    {
-      "id": "4214201",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em produtos Elgato selecionados usando o cupom ELGATO10 aproveite a oferta especial por tempo limitado",
-      "descricao": "10% OFF em produtos Elgato selecionados usando o cupom ELGATO10 aproveite a oferta especial por tempo limitado",
-      "termos": "..",
-      "cupom": "ELGATO10",
-      "validade": "2026-12-26T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FELGATO10"
-    },
     {
       "id": "4212961",
       "loja": "VX Case BR",
@@ -918,6 +907,17 @@
       "link": "https://www.awin1.com/cread.php?awinmid=17634&awinaffid=3110826&ued=https%3A%2F%2Fwww.posthaus.com.br%2Fcp%2Fnovos-clientes"
     },
     {
+      "id": "4220704",
+      "loja": "Spicy BR",
+      "tipo": "promocao",
+      "titulo": "Sale Spicy",
+      "descricao": "Sale Spicy",
+      "termos": "..",
+      "cupom": "",
+      "validade": "2027-01-01T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=30615&awinaffid=3110826&ued=https%3A%2F%2Fwww.spicy.com.br%2Fcampanha%2Fsale"
+    },
+    {
       "id": "4144314",
       "loja": "SIRUI",
       "tipo": "cupom",
@@ -1026,6 +1026,17 @@
       "cupom": "",
       "validade": "2027-01-11T13:00:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=127159&awinaffid=3110826&ued=https%3A%2F%2Fwww.oceane.com.br%2Fkit-verao-creme-antiatrito-protetor-solar--k1740%2Fp"
+    },
+    {
+      "id": "4222445",
+      "loja": "SIRUI",
+      "tipo": "promocao",
+      "titulo": "SIRUI New Year Celebration",
+      "descricao": "Start the New Year with SIRUI! Enjoy exclusive deals on selected lenses and photography gear. Shop now and save!",
+      "termos": "/",
+      "cupom": "",
+      "validade": "2027-01-12T08:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=76364&awinaffid=3110826&ued=https%3A%2F%2Fstore.sirui.com%2Fpages%2Fsales-1"
     },
     {
       "id": "4219592",
