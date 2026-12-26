@@ -207,9 +207,23 @@ def record(title, code, desc, source, url, published=None, expiry=None):
     declared = textual_expiry(raw_title, raw_desc, published)
     if declared and (not expires or declared < expires):
         expires = declared
-    if expires and expires <= NOW:
-        return None
     if not expires and past_single_day_campaign(raw_title, published):
+        return None
+    if not expires:
+        local = NOW.astimezone(BRAZIL_TZ)
+        # "Hoje" sem data de origem não pode ser renovado a cada consulta.
+        if re.search(r"\bhoje\b", normalized):
+            origin = as_time(published)
+            if not origin:
+                return None
+            expires = origin.astimezone(BRAZIL_TZ).replace(
+                hour=0, minute=0, second=0, microsecond=0
+            ).astimezone(UTC) + dt.timedelta(days=1)
+        elif re.search(r"\b(?:de natal|no natal|natal amazon)\b", normalized) and not re.search(r"\bpos[- ]natal\b", normalized):
+            if local.month < 10:
+                return None
+            expires = dt.datetime(local.year, 12, 26, tzinfo=BRAZIL_TZ).astimezone(UTC)
+    if expires and expires <= NOW:
         return None
     code = plain(code).replace(" ", "").upper()[:50]
     if code in INVALID_CODES or (code and not re.fullmatch(r"[A-Z0-9_-]{4,50}", code)):
@@ -481,6 +495,8 @@ def combine(items):
         if not old:
             merged[key] = c
             continue
+        if c.get("expiresAt") and (not old.get("expiresAt") or as_time(c["expiresAt"]) < as_time(old["expiresAt"])):
+            old["expiresAt"] = c["expiresAt"]
         for s in c["sources"]:
             if s not in old["sources"]:
                 old["sources"].append(s)

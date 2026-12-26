@@ -59,6 +59,19 @@ class CupomIntegridade(unittest.TestCase):
         self.assertEqual(item["couponCode"], "")
         self.assertEqual(actual_code("OFERTANOLINK Copiar"), "")
 
+    def test_campanhas_sem_validade_confirmada(self):
+        with patch("sync_cupons_marketplaces.NOW", datetime(2026, 12, 26, 3, tzinfo=timezone.utc)):
+            def oferta(titulo, **datas):
+                return record(titulo, "TESTE10", "", "Meliuz", "", **datas)
+            self.assertIsNone(oferta("Cupom de Natal 10% OFF"))
+            self.assertIsNone(oferta("Natal Amazon com 60% OFF"))
+            self.assertIsNotNone(oferta("Cupom de Natal 10% OFF", expiry="2026-12-28T03:00:00Z"))
+            self.assertIsNotNone(oferta("Cupom pós-Natal 10% OFF"))
+            self.assertIsNone(oferta("Cupom com 10% OFF hoje"))
+            self.assertIsNone(oferta("Cupom com 10% OFF hoje", published="2026-12-26T02:59:59Z"))
+            item = oferta("Cupom com 10% OFF hoje", published="2026-12-26T03:00:00Z")
+            self.assertEqual(item["expiresAt"], "2026-12-27T03:00:00+00:00")
+
     def test_validade_explicita_no_texto(self):
         from datetime import datetime, timezone
         with patch("sync_cupons_marketplaces.NOW", datetime(2026, 12, 13, 9, tzinfo=timezone.utc)):

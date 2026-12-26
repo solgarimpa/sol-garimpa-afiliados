@@ -63,7 +63,7 @@ jobs:
               try:
                   data = json.loads(Path(f"docs/central/{store}-cupons.json").read_text())
                   stamp = dt.datetime.fromisoformat(data["generatedAt"].replace("Z", "+00:00"))
-                  return data["market"] == store and bool(data["coupons"]) and dt.timedelta(minutes=-5) <= now - stamp <= dt.timedelta(minutes=45)
+                  return data["market"] == store and bool(data["coupons"]) and dt.timedelta(minutes=-5) <= now - stamp <= dt.timedelta(minutes=30)
               except (OSError, ValueError, TypeError, KeyError):
                   return False
           needed = os.environ["TRIGGER_EVENT"] != "workflow_run" or not all(fresh(s) for s in stores)
