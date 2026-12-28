@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-28T08:16:43+00:00",
+  "atualizado_em": "2026-12-28T19:11:12+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -35,10 +35,6 @@
       "loja": "Metaloart"
     },
     {
-      "id": "1ba96890-8d3b-45d6-8e55-247bf62f6b4e",
-      "loja": "Pneunet"
-    },
-    {
       "id": "038925ab-7cd8-462d-9c27-1266f14ee3b2",
       "loja": "Casa do Fitness"
     },
@@ -65,6 +61,10 @@
     {
       "id": "0f15db57-cb67-47d7-9a8b-666bdc62e7b6",
       "loja": "PCYES"
+    },
+    {
+      "id": "1ba96890-8d3b-45d6-8e55-247bf62f6b4e",
+      "loja": "Pneunet"
     },
     {
       "id": "169cbcdb-6f8c-412a-b903-5e5f7d4e1ca1",
@@ -259,10 +259,6 @@
       "loja": "Shopinfo"
     },
     {
-      "id": "ac21d19c-3590-4a86-a9df-16bf6151e570",
-      "loja": "Noble Nature"
-    },
-    {
       "id": "9efd44a3-ec80-488e-afe3-86b2394d5f93",
       "loja": "WSS Brasil"
     },
@@ -277,6 +273,10 @@
     {
       "id": "a0124a6a-c622-4b7d-a560-bc75a515b542",
       "loja": "Kidy Calçados"
+    },
+    {
+      "id": "ac21d19c-3590-4a86-a9df-16bf6151e570",
+      "loja": "Noble Nature"
     },
     {
       "id": "a463682f-09a7-420a-9858-1e9681591513",
@@ -481,12 +481,12 @@
   ],
   "cards": [
     {
-      "id": "lc-5f52e082c7cb01e8b529",
+      "id": "lc-e1886ddbb77ff89b619c",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "feed ano novo",
+      "titulo": "story proximo desejo",
       "imagem": "",
-      "link": "https://lmdee.link/gG3YqOX68wn1",
+      "link": "https://lmdee.link/SQvHBibnmePc",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -770,20 +770,6 @@
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-3609a2bfbc6e2b92f78b",
-      "loja": "Moto BR",
-      "tipo": "cupom",
-      "titulo": "Cupom 10% de desconto Moto BR",
-      "imagem": "",
-      "link": "https://lmdee.link/HjEX3UiwkvL8",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "LOMADEE10",
       "validade": null,
       "descricao": "",
       "origem": "Lomadee"
@@ -1083,30 +1069,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-38e5fb98a3be6eac21b9",
+      "id": "lc-ffc21bd351db09d23da3",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "story ano novo",
+      "titulo": "feed proximo desejo",
       "imagem": "",
-      "link": "https://lmdee.link/TirjWcbAfURE",
+      "link": "https://lmdee.link/IvEBVhmV8lkT",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
       "validade": "2027-01-02T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-2221f13966ac2d9c0291",
-      "loja": "Anhanguera Ferramentas",
-      "tipo": "cupom",
-      "titulo": "5%OFF em todo o site!",
-      "imagem": "",
-      "link": "https://lmdee.link/EKfguDpM4DAg",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "FERRAMENTA5",
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1391,12 +1363,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-701b42ca1eae9352c98c",
+      "id": "lc-e7bcfed50a182259bc8a",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner ano novo",
+      "titulo": "banner proximo desejo",
       "imagem": "",
-      "link": "https://lmdee.link/837mNwELOuZS",
+      "link": "https://lmdee.link/YnoxLMgF8y3H",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1587,12 +1559,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-0e57565ac6534b79c44d",
+      "id": "lc-7e2e32973112a6983308",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner ano novo",
+      "titulo": "banner proximo desejo",
       "imagem": "",
-      "link": "https://lmdee.link/pvX0GonXemeh",
+      "link": "https://lmdee.link/dyxSVR1AiUe5",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -1741,16 +1713,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-38e172c69d84bd217577",
+      "id": "lc-831efbd524a7287ca366",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner ano novo",
+      "titulo": "banner proximo desejo",
       "imagem": "",
-      "link": "https://lmdee.link/8cHIS1DnzfGK",
+      "link": "https://lmdee.link/5msA4iBnRO3K",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-02T02:59:59.000Z",
+      "validade": "2027-01-02T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1825,16 +1797,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-d73a2ac88e34b8a42e43",
+      "id": "lc-5f52e082c7cb01e8b529",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "FEED VERÃO V3",
+      "titulo": "feed ano novo",
       "imagem": "",
-      "link": "https://lmdee.link/c7OLg0cWMec6",
+      "link": "https://lmdee.link/gG3YqOX68wn1",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-22T02:30:00.000Z",
+      "validade": "2027-01-02T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1895,16 +1867,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-078e50359806b3acd362",
+      "id": "lc-38e5fb98a3be6eac21b9",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "FEED VERAO",
+      "titulo": "story ano novo",
       "imagem": "",
-      "link": "https://lmdee.link/nHyz20mVMaWk",
+      "link": "https://lmdee.link/TirjWcbAfURE",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-22T02:30:00.000Z",
+      "validade": "2027-01-02T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1965,16 +1937,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-22024c24d3e175ada28f",
+      "id": "lc-701b42ca1eae9352c98c",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "FEED VERAO",
+      "titulo": "banner ano novo",
       "imagem": "",
-      "link": "https://lmdee.link/UxWSDaGNk9oA",
+      "link": "https://lmdee.link/837mNwELOuZS",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-22T02:30:00.000Z",
+      "validade": "2027-01-02T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2035,16 +2007,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-e323862443b16e0854dd",
+      "id": "lc-0e57565ac6534b79c44d",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "STORY VERÃO V3",
+      "titulo": "banner ano novo",
       "imagem": "",
-      "link": "https://lmdee.link/aX0ZYmYSiZ95",
+      "link": "https://lmdee.link/pvX0GonXemeh",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-22T02:30:00.000Z",
+      "validade": "2027-01-02T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2091,16 +2063,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-b6492bd1776ea3494e28",
+      "id": "lc-38e172c69d84bd217577",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "STORY V2",
+      "titulo": "banner ano novo",
       "imagem": "",
-      "link": "https://lmdee.link/Aw4AgmlDGU4m",
+      "link": "https://lmdee.link/8cHIS1DnzfGK",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-22T02:30:00.000Z",
+      "validade": "2027-01-02T02:59:59.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2119,20 +2091,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-f6374014cc5a111d00d3",
-      "loja": "Mundo Vem",
-      "tipo": "promocao",
-      "titulo": "[CATEGORIA] Bandejas",
-      "imagem": "https://cdn.lomadee.com.br/offer/465d725f-4ac2-4ecb-a9a1-6321db28b6f0/banners/750x1351%20%283%29.jpg",
-      "link": "https://lmdee.link/hEoNXaQXGYd9",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-5ea1d375de1de967ed7a",
       "loja": "Sawary",
       "tipo": "promocao",
@@ -2147,12 +2105,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-10afc239000d9ca5b046",
+      "id": "lc-d73a2ac88e34b8a42e43",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "STORY VERAO V1",
+      "titulo": "FEED VERÃO V3",
       "imagem": "",
-      "link": "https://lmdee.link/VcANR5NPZgyY",
+      "link": "https://lmdee.link/c7OLg0cWMec6",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2175,20 +2133,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-c4e8fcaf7c14aa557402",
-      "loja": "Mundo Vem",
-      "tipo": "promocao",
-      "titulo": "[CATEGORIA] Sale com 30% OFF",
-      "imagem": "https://cdn.lomadee.com.br/offer/31c1a6d3-74ca-4ceb-94b3-c0431485887e/banners/750x1351_.jpg",
-      "link": "https://lmdee.link/wHL1aLfKUF9v",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-7b606ea2d611fe734ddf",
       "loja": "Sawary",
       "tipo": "promocao",
@@ -2203,12 +2147,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-352d3c7674ac49c29830",
+      "id": "lc-078e50359806b3acd362",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "BANNER VERAO",
+      "titulo": "FEED VERAO",
       "imagem": "",
-      "link": "https://lmdee.link/broWSeUzzTEx",
+      "link": "https://lmdee.link/nHyz20mVMaWk",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2245,12 +2189,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-9fd35f0eb1dcc4b76f7d",
+      "id": "lc-22024c24d3e175ada28f",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "BANNER VERÃO",
+      "titulo": "FEED VERAO",
       "imagem": "",
-      "link": "https://lmdee.link/pl0S1s4HlDQP",
+      "link": "https://lmdee.link/UxWSDaGNk9oA",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2287,12 +2231,12 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-82e1c93af7b1d7f95ac4",
+      "id": "lc-e323862443b16e0854dd",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner verão",
+      "titulo": "STORY VERÃO V3",
       "imagem": "",
-      "link": "https://lmdee.link/F6ByNEib5zd4",
+      "link": "https://lmdee.link/aX0ZYmYSiZ95",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
@@ -2315,30 +2259,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-71ed64bcf6e1ffe11ea9",
-      "loja": "Sawary",
-      "tipo": "promocao",
-      "titulo": "Básicos Sawary",
-      "imagem": "",
-      "link": "https://lmdee.link/uNZ4I1Ri0Z47",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-d4cb9f97875862d72b3c",
+      "id": "lc-b6492bd1776ea3494e28",
       "loja": "Amakha Paris",
       "tipo": "promocao",
-      "titulo": "banner elegance",
+      "titulo": "STORY V2",
       "imagem": "",
-      "link": "https://lmdee.link/qBvcbqUpBWd7",
+      "link": "https://lmdee.link/Aw4AgmlDGU4m",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": null,
+      "validade": "2027-01-22T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2357,6 +2287,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-10afc239000d9ca5b046",
+      "loja": "Amakha Paris",
+      "tipo": "promocao",
+      "titulo": "STORY VERAO V1",
+      "imagem": "",
+      "link": "https://lmdee.link/VcANR5NPZgyY",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-22T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lp-8736294e3805515d7769",
       "loja": "Friopeças",
       "tipo": "produto",
@@ -2368,6 +2312,20 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Philco 12000 BTUs Frio PAC12FI – 220 Volts    Climatização eficiente para o seu dia a dia   O   Ar Condicionado   Philco 12.000 BTUs Frio é a  escolha ideal para quem busca conforto térmico com prat",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-352d3c7674ac49c29830",
+      "loja": "Amakha Paris",
+      "tipo": "promocao",
+      "titulo": "BANNER VERAO",
+      "imagem": "",
+      "link": "https://lmdee.link/broWSeUzzTEx",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-22T02:30:00.000Z",
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2385,6 +2343,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-9fd35f0eb1dcc4b76f7d",
+      "loja": "Amakha Paris",
+      "tipo": "promocao",
+      "titulo": "BANNER VERÃO",
+      "imagem": "",
+      "link": "https://lmdee.link/pl0S1s4HlDQP",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-22T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lp-8b23464963bc819d05e7",
       "loja": "Friopeças",
       "tipo": "produto",
@@ -2399,6 +2371,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-82e1c93af7b1d7f95ac4",
+      "loja": "Amakha Paris",
+      "tipo": "promocao",
+      "titulo": "banner verão",
+      "imagem": "",
+      "link": "https://lmdee.link/F6ByNEib5zd4",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-22T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lp-9e7bc60d84b2d94c5f39",
       "loja": "Friopeças",
       "tipo": "produto",
@@ -2410,6 +2396,20 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Inverter 24.000 Btus Gree G-Top Auto Frio 220V CB574N10500     Conforto, economia e praticidade  O    ar-condicionado Split Inverter    Gree G-Top Auto 24000 BTU/h Frio CB574N10500 – 220 Volts garan",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-d4cb9f97875862d72b3c",
+      "loja": "Amakha Paris",
+      "tipo": "promocao",
+      "titulo": "banner elegance",
+      "imagem": "",
+      "link": "https://lmdee.link/qBvcbqUpBWd7",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
