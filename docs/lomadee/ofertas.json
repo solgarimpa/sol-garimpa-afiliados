@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-28T01:17:06+00:00",
+  "atualizado_em": "2026-12-28T08:16:43+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -495,20 +495,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-5f204470c89146bc505f",
-      "loja": "AmoKarité",
-      "tipo": "promocao",
-      "titulo": "Tudo por até R$ 69",
-      "imagem": "https://cdn.lomadee.com.br/offer/4ecb79fc-1a17-459f-bbe0-3c506b4f77f6/banners/imagem%20-%202026-12-22T103802.633.png",
-      "link": "https://lmdee.link/IKddvKkVpY4O",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-28T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-ce1893aef847da9098fa",
       "loja": "Anhanguera Ferramentas",
       "tipo": "promocao",
@@ -677,30 +663,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-c936c7e5f0c7de47828d",
-      "loja": "Homedock",
-      "tipo": "promocao",
-      "titulo": "Os melhores momentos acontecem ao redor da mesa. Prepare sua casa para receber, compartilhar e criar novas memórias com móveis que combinam design, conforto e funcionalidade.",
-      "imagem": "https://cdn.lomadee.com.br/offer/78a62e49-1f6a-481c-b962-50c494282edb/banners/imagem%20-%202026-12-22T104236.711.png",
-      "link": "https://lmdee.link/zElOgnL1jC3G",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-28T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-92949322e757c9909340",
+      "id": "lc-e063bd05804d2a66bf7a",
       "loja": "Itatiaia",
       "tipo": "promocao",
-      "titulo": "Neste Natal, surpreenda com Itatiaia! Ofertas em até 12x sem juros + frete grátis*",
-      "imagem": "https://cdn.lomadee.com.br/offer/0ab8817b-d4bc-4a55-aa46-543d32c7d983/banners/Confira%20a%20campanha%20em%20destaque%20da%20Itatiaia%20%286%29.png",
-      "link": "https://lmdee.link/RJpy0gFjexUG",
+      "titulo": "Lista de Móveis com comissão especial até o dia 31/12",
+      "imagem": "",
+      "link": "https://lmdee.link/JLB9W97NpmRz",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2026-12-28T02:30:00.000Z",
+      "validade": "2027-01-01T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -798,6 +770,20 @@
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-3609a2bfbc6e2b92f78b",
+      "loja": "Moto BR",
+      "tipo": "cupom",
+      "titulo": "Cupom 10% de desconto Moto BR",
+      "imagem": "",
+      "link": "https://lmdee.link/HjEX3UiwkvL8",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "LOMADEE10",
       "validade": null,
       "descricao": "",
       "origem": "Lomadee"
@@ -901,20 +887,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-1b328042eb31868491bc",
-      "loja": "Rovitex",
-      "tipo": "cupom",
-      "titulo": "Ganhe 15% OFF EXTRA  acima de R$199",
-      "imagem": "",
-      "link": "https://lmdee.link/KHdrDY28u46s",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "PRESENTE",
-      "validade": "2026-12-28T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-8c2173a54e2533b4369d",
       "loja": "Sawary",
       "tipo": "promocao",
@@ -953,20 +925,6 @@
       "preco_anterior": null,
       "cupom": "LOMADEE05PB",
       "validade": "2026-12-31T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-499c9455cf0d9b021378",
-      "loja": "Simple Organic",
-      "tipo": "promocao",
-      "titulo": "Na compra de 2 produtos da linha PDRN, você ganha um Hydra Milk de presente. É a oportunidade perfeita para cuidar da pele e ainda garantir esse produtinho queridinho!",
-      "imagem": "https://cdn.lomadee.com.br/offer/24990c13-516d-4214-9858-a20dddfb3f74/banners/Image%20%2853%29.jpg",
-      "link": "https://lmdee.link/QKmxuNSp3bYE",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-28T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1069,16 +1027,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-a18cf0b161bd997407be",
+      "id": "lc-4ab18ffa6ce06609d40f",
       "loja": "Vinícola Jolimont",
       "tipo": "cupom",
-      "titulo": "Em compras com o valor final acima de R$ 399 ganhe: 10% off na sua primeira compra + 2 vinhos da Linha Tradicional",
+      "titulo": "LOMADEE5",
       "imagem": "",
-      "link": "https://lmdee.link/1wfXI4jWgddm",
+      "link": "https://lmdee.link/nMcyRpYywbkK",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "BEMVINDO10",
-      "validade": "2026-12-28T02:30:00.000Z",
+      "cupom": "LOMADEE5",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1111,16 +1069,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-739583bc67f7bec5704a",
+      "id": "lc-0a07dd45c6b24055143a",
       "loja": "Óticas Foto Paulo",
-      "tipo": "promocao",
-      "titulo": "Os Best Sellers com descontos!",
+      "tipo": "cupom",
+      "titulo": "5% OFF em todo site cumulativo com outras ofertas",
       "imagem": "",
-      "link": "https://lmdee.link/jBBdyAtKAku3",
+      "link": "https://lmdee.link/Im8Dkr3oDJbO",
       "preco": null,
       "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-28T02:30:00.000Z",
+      "cupom": "LOMADEE5",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1135,6 +1093,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": "2027-01-02T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-2221f13966ac2d9c0291",
+      "loja": "Anhanguera Ferramentas",
+      "tipo": "cupom",
+      "titulo": "5%OFF em todo o site!",
+      "imagem": "",
+      "link": "https://lmdee.link/EKfguDpM4DAg",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": "FERRAMENTA5",
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1181,6 +1153,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-1bbf502b00cdf0f1dfee",
+      "loja": "Camisaria Colombo",
+      "tipo": "promocao",
+      "titulo": "A Camisa Social certa faz a diferença! 1 por R$ 159,99 ou 2 por R$ 259,99",
+      "imagem": "https://cdn.lomadee.com.br/offer/71e31e7b-4db5-4a7c-893e-0e0a46353152/banners/820x1000px.webp",
+      "link": "https://lmdee.link/F8GKUbartDKT",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-0e51373e771b0f5848ee",
       "loja": "Coza",
       "tipo": "promocao",
@@ -1220,20 +1206,6 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split Inverter Philco 12000 BTUs Frio 220V PAC12FC – Eficiência, conforto e sustentabilidade   O   Ar Condicionado Split Inverter   Philco 12000 BTUs Frio 220V PAC12FC combina tecnologia Eco Inverter, alt",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-e063bd05804d2a66bf7a",
-      "loja": "Itatiaia",
-      "tipo": "promocao",
-      "titulo": "Lista de Móveis com comissão especial até o dia 31/12",
-      "imagem": "",
-      "link": "https://lmdee.link/JLB9W97NpmRz",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2027-01-01T02:30:00.000Z",
-      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -1289,20 +1261,6 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-3cc360eb2cae3d8bccfb",
-      "loja": "Rovitex",
-      "tipo": "promocao",
-      "titulo": "Natal na Rovi todo site",
-      "imagem": "https://cdn.lomadee.com.br/offer/f72a87a6-aefd-4b44-9804-2d4cf0e33165/banners/Leve%203%20Camisetas%20Masculinas%20por%20R%2489%20%282%29.png",
-      "link": "https://lmdee.link/NJjFwTnIGCPB",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
-      "validade": "2026-12-28T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1419,20 +1377,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-4ab18ffa6ce06609d40f",
-      "loja": "Vinícola Jolimont",
-      "tipo": "cupom",
-      "titulo": "LOMADEE5",
-      "imagem": "",
-      "link": "https://lmdee.link/nMcyRpYywbkK",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "LOMADEE5",
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-5f147fca1f2f59c516a2",
       "loja": "Zupper",
       "tipo": "cupom",
@@ -1443,20 +1387,6 @@
       "preco_anterior": null,
       "cupom": "ZUPPLOM40",
       "validade": "2027-01-01T02:30:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-0a07dd45c6b24055143a",
-      "loja": "Óticas Foto Paulo",
-      "tipo": "cupom",
-      "titulo": "5% OFF em todo site cumulativo com outras ofertas",
-      "imagem": "",
-      "link": "https://lmdee.link/Im8Dkr3oDJbO",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "LOMADEE5",
-      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1499,6 +1429,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": "2027-01-01T02:30:00.000Z",
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-ae1887d88f97af3b3cc6",
+      "loja": "Camisaria Colombo",
+      "tipo": "promocao",
+      "titulo": "Todas as Jaquetas Puffer De R$ 259,99 por R$ 159,99. E Mais 2 por R$ 259,99",
+      "imagem": "https://cdn.lomadee.com.br/offer/0c5ed31b-51e4-4c74-b56b-3942a7a02733/banners/960x1200.png",
+      "link": "https://lmdee.link/5fmPe5AfVBE2",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -2175,6 +2119,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-f6374014cc5a111d00d3",
+      "loja": "Mundo Vem",
+      "tipo": "promocao",
+      "titulo": "[CATEGORIA] Bandejas",
+      "imagem": "https://cdn.lomadee.com.br/offer/465d725f-4ac2-4ecb-a9a1-6321db28b6f0/banners/750x1351%20%283%29.jpg",
+      "link": "https://lmdee.link/hEoNXaQXGYd9",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-5ea1d375de1de967ed7a",
       "loja": "Sawary",
       "tipo": "promocao",
@@ -2214,6 +2172,20 @@
       "cupom": null,
       "validade": null,
       "descricao": "Cervejeira Imbera 453 Litros Porta Sólida Padrão Preta CCV315 - 127 Volts   A Cervejeira Imbera foi projetada para manter a cerveja gelada na temperatura ideal para consumo. Com controle multitemperatura, design intelige",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-c4e8fcaf7c14aa557402",
+      "loja": "Mundo Vem",
+      "tipo": "promocao",
+      "titulo": "[CATEGORIA] Sale com 30% OFF",
+      "imagem": "https://cdn.lomadee.com.br/offer/31c1a6d3-74ca-4ceb-94b3-c0431485887e/banners/750x1351_.jpg",
+      "link": "https://lmdee.link/wHL1aLfKUF9v",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2301,6 +2273,20 @@
       "origem": "Lomadee"
     },
     {
+      "id": "lc-75107efa3a814c028e5c",
+      "loja": "Sawary",
+      "tipo": "promocao",
+      "titulo": "Sawary Outlet- 15% Off",
+      "imagem": "",
+      "link": "https://lmdee.link/ZUuc8pVIi3Sl",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
       "id": "lc-82e1c93af7b1d7f95ac4",
       "loja": "Amakha Paris",
       "tipo": "promocao",
@@ -2326,6 +2312,20 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split 9.000 Btus Fontaine Frio FCST9F - 127 Volts     Compacto no tamanho, mas gigante no desempenho  O    Ar Condicionado Split    Fontaine 9000 BTUs Frio FCST9F oferece a combinação ideal entre design m",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-71ed64bcf6e1ffe11ea9",
+      "loja": "Sawary",
+      "tipo": "promocao",
+      "titulo": "Básicos Sawary",
+      "imagem": "",
+      "link": "https://lmdee.link/uNZ4I1Ri0Z47",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
@@ -2705,11 +2705,25 @@
       "validade": null,
       "descricao": "Ar Condicionado Split Teto Inverter Carrier Connect Xpower 36000 BTU/h Frio 42ZQVD36C5 – 220 Volts    O  Ar Condicionado Split Teto Inverter Carrier Connect Xpower 36000 BTU/h Frio 42ZQVD36C5 – 220 Volts  conta com tecno",
       "origem": "Lomadee"
+    },
+    {
+      "id": "lp-9042411720e8be624b9b",
+      "loja": "Friopeças",
+      "tipo": "produto",
+      "titulo": "Ar Condicionado Split Hi Wall Inverter Electrolux Color Adapt Wi-fi 9000 BTU/h Frio YI09F – 220 Volts",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/228881/AirConditioner_UI09R_Combo_Electrolux_Portuguese-1000x1000.raw--2-.jpg?v=638362809137000000",
+      "link": "https://lmdee.link/l0vr6Xe5wFZN",
+      "preco": 22.98,
+      "preco_anterior": 32.98,
+      "cupom": null,
+      "validade": null,
+      "descricao": "Ar Condicionado Split Hi Wall Inverter Electrolux Color Adapt Wi-fi 9000 BTU/h Frio YI09F – 220 Volts     Na frente um ar condicionado e por trás uma tecnologia de ponta desenvolvida para o seu bem-estar. Apresentamos o ",
+      "origem": "Lomadee"
     }
   ],
   "status": {
     "integracao": "api_oficial",
-    "com_ofertas": 159,
+    "com_ofertas": 160,
     "marcas": 119,
     "campanhas": 120,
     "produtos": 60,
