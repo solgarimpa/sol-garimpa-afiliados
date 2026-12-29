@@ -35,7 +35,7 @@ footer{color:#777;font-size:11px;line-height:1.6;text-align:center;padding-top:2
 <body>
 <main>
 <input type="search" id="busca" placeholder="🔎 Pesquisar cupom ou desconto..." aria-label="Pesquisar cupons Shopee">
-<nav class="filtros"><button data-filtro="todos" class="ativo">Todos os cupons</button><button data-filtro="codigo">Com código</button><button data-filtro="resgate">Resgatar no app</button></nav>
+<nav class="filtros"><button data-filtro="todos" class="ativo">Todos</button><button data-filtro="codigo">Com código</button><button data-filtro="resgate">Sem código</button></nav>
 <div class="status"><div class="verde" id="data">Consultando fontes...</div><div id="fontes">Cupons públicos, sujeitos à confirmação na Shopee</div><div id="quantidade">Carregando...</div></div>
 <section id="grade" class="grid"></section>
 <footer>Cupons e ofertas publicados por terceiros. A presença em uma fonte não garante validade: confira sempre as condições e o desconto no aplicativo Shopee. A Sol Garimpa não oferece cashback anunciado por outros sites.</footer>
@@ -68,25 +68,52 @@ function cartao(c){
 function desenhar(){
   const busca=norm(el("busca").value),grade=el("grade");grade.replaceChildren();
   const itens=todos.filter(c=>(filtro==="todos"||(filtro==="codigo"?Boolean(c.couponCode):!c.couponCode))&&norm([c.title,c.description,c.couponCode,c.discountText].join(" ")).includes(busca));
-  el("quantidade").textContent=itens.length+" cupom(ns) e oferta(s) nesta seleção";
+  const codigos=itens.filter(c=>c.couponCode).length;
+  el("quantidade").textContent=codigos+" com código · "+(itens.length-codigos)+" sem código nesta seleção";
   if(!itens.length)grade.appendChild(node("div","vazio","Nenhum cupom encontrado nesta seleção. Altere o filtro ou tente novamente depois."));
   else for(const c of itens)grade.appendChild(cartao(c));
 }
-const escolhido="shopee",atual={nome:"Shopee"},PRIORITARIA=true,IDADE_MAXIMA_MS=90*60*1000;
+const escolhido="shopee",atual={nome:"Shopee"},CONTINGENCIA_MS=24*60*60*1000,IDADE_MAXIMA_MS=30*60*1000;
 const RAW_JSON_URL="https://raw.githubusercontent.com/solgarimpa/sol-garimpa-afiliados/main/docs/central/shopee-cupons.json";
+const rotulos=new Set(["CUPOM","CUPOMAQUI","CUPOMNOLINK","GANHECUPOM","GARANTADESCONTO","GANHEDESCONTO","RESGATECUPONS","DESCONTONOLINK","DESCONTOAQUI","OFERTANOLINK","COPIAR","SHOPEE","VERCUPOM","PEGARCUPOM","CUPOMAUTOMATICO","PROMONOLINK","PEGUEAQUI","CONFIRANOLINK","GANHEAQUI","ATIVEAPROMO","APROVEITEAQUI","DESCONTOJAATIVO","CLIQUEEGANHE","RESGATEAQUI","ALIEXPRESS","ACESSEEGANHE","ATIVENOLINK","MAGAZINE","MAGALU","AMAZON","SHEIN","IFOOD","MERCADOLIVRE","MERCADO"]);
+function codigoValido(valor){
+  const codigo=txt(valor).toUpperCase();
+  return /^[A-Z0-9_-]{4,50}$/.test(codigo)&&!rotulos.has(codigo)?codigo:"";
+}
+function selecionarCupons(dados){
+  return dados.coupons.filter(c=>c&&c.title&&["listed","unverified"].includes(c.status)&&!indisponivel(c)&&aindaValido(c))
+    .map(c=>({...c,couponCode:codigoValido(c.couponCode)}));
+}
 function indisponivel(c){
   const title=norm(c.title);
+  if(/cupom .{1,35} que funciona/.test(title))return true;
   return /^(?:\[\s*(?:resgatad[oa]|esgotad[oa]|expirad[oa]|vencid[oa]|encerrad[oa]|finalizad[oa])\s*\]|(?:cupom\s+)?(?:esgotad[oa]|expirad[oa]|vencid[oa]|encerrad[oa]|finalizad[oa])\b)/.test(title);
 }
 function aindaValido(c){
-  if(!c.expiresAt)return true;
+  if(c.publishedAt){
+    const idade=Date.now()-Date.parse(c.publishedAt);
+    if(idade < -300000 || (!c.expiresAt&&idade>86400000&&/workers\.dev/.test(c.sourceUrl||"")))return false;
+  }
+  if(!c.expiresAt){
+    const titulo=norm(c.title);
+    const dia=ms=>new Date(ms-3*3600000).toISOString().slice(0,10);
+    const hoje=dia(Date.now());
+    if(/\bhoje\b/.test(titulo)){
+      const origem=Date.parse(c.publishedAt||"");
+      if(!Number.isFinite(origem)||dia(origem)!==hoje)return false;
+    }
+    if(/\b(?:de natal|no natal|natal amazon)\b/.test(titulo)&&!/\bpos[- ]natal\b/.test(titulo)){
+      return hoje.slice(5)>="10-01"&&hoje.slice(5)<="12-25";
+    }
+    return true;
+  }
   const fim=Date.parse(c.expiresAt);
   return Number.isFinite(fim)&&fim>Date.now();
 }
-async function marketplaceAoVivo(){
-  if(!PRIORITARIA)return false;
+async function marketplaceAoVivo(anteriores=[],data=null){
+  
   try{
-    const url="https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja="+encodeURIComponent(atual.nome);
+    const url=escolhido==="shein"?"https://sol-garimpa-shein-cupons.contato-solgarimpa.workers.dev/?loja=Shein":"https://sol-garimpa-cupons.contato-solgarimpa.workers.dev/?loja="+encodeURIComponent(atual.nome);
     const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),12000);
     let bruto;
     try{
@@ -105,20 +132,26 @@ async function marketplaceAoVivo(){
     for(const c of linhas(bruto)){
       const publicada=Date.parse(c.createdAt||c.publishedAt||"");
       if(!["active","ativo","listed"].includes(norm(c.status||"active"))||!norm(c.solGarimpaSource).includes("pelando")||!Number.isFinite(publicada)||publicada>agora+300000||agora-publicada>86400000)continue;
-      let codigo=txt(c.couponCode||c.code).toUpperCase();
-      if(!/^[A-Z0-9_-]{4,50}$/.test(codigo)||["CUPOM","CUPOMAQUI","CUPOMNOLINK","OFERTANOLINK","COPIAR","VERCUPOM","GANHECUPOM","PEGARCUPOM","CUPOMAUTOMATICO","PROMONOLINK","PEGUEAQUI","CONFIRANOLINK","GANHEAQUI","ATIVEAPROMO","APROVEITEAQUI","DESCONTOJAATIVO","CLIQUEEGANHE"].includes(codigo))codigo="";
-      if(!codigo&&escolhido==="mercado-livre")continue;
+      const codigo=codigoValido(c.couponCode||c.code);
+      if(!codigo&&["mercado-livre","shopee"].includes(escolhido))continue;
       const title=txt(c.title),expiresAt=c.expiresAt||c.expirationDate||c.validUntil||c.endDate||null;
       const chave=codigo||norm(title);
-      if(!title||indisponivel({title})||!aindaValido({expiresAt})||vistos.has(chave))continue;
+      if(!title||/pelando/i.test(title)||indisponivel({title})||!aindaValido({title,expiresAt,publishedAt:c.createdAt||c.publishedAt})||vistos.has(chave))continue;
       vistos.add(chave);
       const percentual=title.match(/\d+(?:[.,]\d+)?\s*%/),reais=title.match(/R\$\s*[\d.,]+/i);
-      lista.push({title,couponCode:codigo,discountText:/cashback/i.test(title)?"CASHBACK":percentual?percentual[0]+" OFF":reais?reais[0]+" OFF":"OFERTA",description:txt(c.rulesDescription||c.description)||"Consulte as condições na loja.",expiresAt,status:"listed",publishedAt:publicada});
+      lista.push({title,couponCode:codigo,discountText:/cashback/i.test(title)?"CASHBACK":percentual?percentual[0]+" OFF":reais?reais[0]+" OFF":"OFERTA",description:txt(c.rulesDescription||c.description)||"Consulte as condições na loja.",expiresAt,status:"listed",publishedAt:new Date(publicada).toISOString()});
     }
     if(!lista.length)return false;
-    todos=lista.sort((a,b)=>b.publishedAt-a.publishedAt);
+    const recentes=lista.filter(c=>!anteriores.some(a=>a.couponCode&&a.couponCode===c.couponCode));
+    if(anteriores.length&&!recentes.length)return false;
+    const extras=anteriores.filter(c=>aindaValido(c)&&(c.couponCode||!vistos.has(norm(c.title))));
+    todos=recentes.sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt)).concat(extras);
     el("data").textContent="Consulta direta realizada: "+fmt.format(new Date());
     el("fontes").textContent="Cupons recentes divulgados publicamente, não validados no carrinho. Confira as condições e a disponibilidade na "+atual.nome+".";
+    if(extras.length){
+      el("data").textContent+=" · Catálogo de "+fmt.format(data);
+      el("fontes").textContent="Consulta direta complementada por ofertas da coleta anterior. Confira a validade na loja.";
+    }
     desenhar();
     return true;
   }catch(e){return false}
@@ -140,22 +173,32 @@ async function atualizar(){
   if(carregando)return;
   carregando=true;
   try{
-    let catalogo=null;
+    const resultados=await Promise.allSettled([lerCatalogo(JSON_URL),lerCatalogo(RAW_JSON_URL)]);
+    const catalogo=resultados.filter(r=>r.status==="fulfilled").map(r=>r.value).sort((a,b)=>b.data-a.data)[0]||null;
     const recente=x=>x&&Date.now()-x.data.getTime()<=IDADE_MAXIMA_MS;
-    try{catalogo=await lerCatalogo(JSON_URL)}catch(e){}
-    if(PRIORITARIA&&!recente(catalogo)){
-      try{
-        const direto=await lerCatalogo(RAW_JSON_URL);
-        if(!catalogo||direto.data>catalogo.data)catalogo=direto;
-      }catch(e){}
-    }
     if(recente(catalogo)){
       const {dados,data}=catalogo;
-      todos=dados.coupons.filter(c=>c&&c.title&&(c.status==="listed"||c.status==="unverified")&&!indisponivel(c)&&aindaValido(c));
-      if(!todos.length&&await marketplaceAoVivo())return;
+      todos=selecionarCupons(dados);
+
       el("data").textContent="Última coleta automática: "+fmt.format(data);
       el("fontes").textContent="Cupons divulgados publicamente. Podem se esgotar antes da próxima atualização. Confira as condições na "+atual.nome+".";
+      if(!todos.length||["mercado-livre","shopee"].includes(escolhido)){
+        desenhar();
+        await marketplaceAoVivo(todos,data);
+        return;
+      }
     }else{
+      const utilizavel=catalogo&&Date.now()-catalogo.data.getTime()<=CONTINGENCIA_MS;
+      const anteriores=utilizavel?selecionarCupons(catalogo.dados):[];
+
+      if(utilizavel){
+        todos=anteriores.filter(aindaValido);
+        el("data").textContent="Coleta atrasada · último catálogo: "+fmt.format(catalogo.data);
+        el("fontes").textContent="Seleção anterior, sem confirmação recente. Os cupons podem ter expirado ou esgotado. Confira diretamente na loja.";
+        desenhar();
+        await marketplaceAoVivo(anteriores,catalogo.data);
+        return;
+      }
       if(await marketplaceAoVivo())return;
       todos=[];
       el("data").textContent=catalogo?"Catálogo desatualizado · última coleta: "+fmt.format(catalogo.data):"A atualização automática está indisponível";

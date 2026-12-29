@@ -223,6 +223,8 @@ def record(title, code, desc, source, url, published=None, expiry=None):
             if local.month < 10:
                 return None
             expires = dt.datetime(local.year, 12, 26, tzinfo=BRAZIL_TZ).astimezone(UTC)
+    if published and as_time(published) and as_time(published) > NOW + dt.timedelta(minutes=5):
+        return None
     if expires and expires <= NOW:
         return None
     code = plain(code).replace(" ", "").upper()[:50]
@@ -268,16 +270,18 @@ def source_url(conf, source):
 
 
 def block_of_heading(h):
-    cur = h
-    for _ in range(6):
-        if cur.parent is None:
+    # Nunca ligar o codigo do cartao vizinho a este titulo.
+    best = h
+    for cur in list(h.parents)[:6]:
+        if len(cur.find_all(["h2", "h3"], limit=2)) > 1:
             break
-        cur = cur.parent
         txt = cur.get_text(" ", strip=True)
-        count = len(cur.find_all(["h2", "h3"], recursive=True))
-        if 50 <= len(txt) <= 1600 and count <= 2:
-            return cur
-    return h.parent or h
+        if len(txt) > 1600:
+            break
+        best = cur
+        if actual_code(txt):
+            break
+    return best
 
 
 def parse_site(conf, source):
@@ -319,8 +323,8 @@ def parse_site(conf, source):
             r = record(title, actual_code(full_text), desc, source, url)
             if r:
                 out.append(r)
-    if len(out) < 2:
-        raise ValueError("extraidos menos de 2 cupons: pagina bloqueada ou seletor alterado")
+    if not out or (len(out) == 1 and not out[0]["couponCode"]):
+        raise ValueError("amostra insuficiente ou pagina bloqueada")
     return out
 
 

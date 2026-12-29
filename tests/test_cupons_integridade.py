@@ -17,6 +17,19 @@ from sync_cupons_marketplaces import actual_code, record, process, MARKETS, NOW,
 
 
 class CupomIntegridade(unittest.TestCase):
+    def test_codigo_unico_isolado_no_cartao_correto(self):
+        from bs4 import BeautifulSoup
+        from sync_cupons_marketplaces import parse_site
+        doc = BeautifulSoup("""
+          <section><article><h3>Desconto de 10% na loja</h3></article>
+          <article><div><h3>Desconto de 20% para compras de produtos selecionados na loja</h3></div>
+          <span>Ver cupom TESTE20</span></article></section>""", "html.parser")
+        with patch("sync_cupons_marketplaces.get", return_value=doc):
+            rows = parse_site(MARKETS["shopee"], "Meliuz")
+            self.assertEqual([r["couponCode"] for r in rows], ["", "TESTE20"])
+            doc.article.decompose()
+            self.assertEqual(parse_site(MARKETS["mercado-livre"], "Meliuz")[0]["couponCode"], "TESTE20")
+
     def test_rakuten_codigo_real_mantido(self):
         xml = ET.fromstring("""
         <link><advertiserid>88</advertiserid>

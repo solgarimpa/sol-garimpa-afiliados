@@ -93,7 +93,7 @@ footer{color:#805964}
 <main>
 
 <input type="search" id="busca" placeholder="🔎 Pesquisar cupom ou desconto iFood..." aria-label="Pesquisar cupons iFood">
-<nav class="filtros"><button data-filtro="todos" class="ativo">Todos os cupons</button><button data-filtro="codigo">Com código</button><button data-filtro="resgate">Resgatar no app</button></nav>
+<nav class="filtros"><button data-filtro="todos" class="ativo">Todos</button><button data-filtro="codigo">Com código</button><button data-filtro="resgate">Sem código</button></nav>
 <div class="status"><div class="verde" id="data">Consultando fontes...</div><div id="fontes">Consulte as condições na loja</div><div id="quantidade">Carregando...</div></div>
 <section id="grade" class="grid"></section><div id="paginacao" class="paginacao" aria-label="Navegação entre cupons"></div>
 <footer>Os códigos são divulgados em fontes públicas, mas não testados individualmente pela Sol Garimpa. A validade e a disponibilidade variam conforme conta, localidade, restaurante, produto e valor mínimo. Confira sempre as regras e o desconto aplicado no aplicativo iFood. O link para o iFood é direto, sem rastreamento de afiliado confirmado.</footer>
@@ -159,7 +159,8 @@ function desenhar(){
   if(busca!==buscaAnterior||filtro!==filtroAnterior)pagina=0;
   buscaAnterior=busca;filtroAnterior=filtro;
   const itens=todos.filter(c=>(filtro==="todos"||(filtro==="codigo"?Boolean(c.couponCode):!c.couponCode))&&norm([c.title,c.description,c.couponCode,c.discountText].join(" ")).includes(busca));
-  el("quantidade").textContent=itens.length+" cupom(ns) e oferta(s) nesta seleção";
+  const codigos=itens.filter(c=>c.couponCode).length;
+  el("quantidade").textContent=codigos+" com código · "+(itens.length-codigos)+" sem código nesta seleção";
   const paginar=false,porPagina=250;
   const paginas=Math.max(1,Math.ceil(itens.length/porPagina));
   pagina=Math.min(pagina,paginas-1);
