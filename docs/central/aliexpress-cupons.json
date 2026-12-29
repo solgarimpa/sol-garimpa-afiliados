@@ -1,9 +1,147 @@
 {
   "market": "aliexpress",
   "name": "AliExpress",
-  "generatedAt": "2026-12-29T23:29:05+00:00",
+  "generatedAt": "2026-12-29T23:43:19+00:00",
   "refreshMinutes": 30,
-  "count": 39,
+  "count": 26,
+  "couponHistory": {
+    "BLACK340": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MELIUZE": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TDP8": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TDP1": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SNBR03": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BDBR4": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BLACKAFF22": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BLACK800": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TDP2": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MELIUZG": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TDP9": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TDP4": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BDBR3": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MELIUZH": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BLACKAE8": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TDP6": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TDP3": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "AFFBF01": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SNBR25": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BLACKAE7": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BLACK155": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SNBR43": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BLACKAE2": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BLACKAE6": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TDP7": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SNBR07": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MELIUZF": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BLACKAE9": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "AFFBF02": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BLACKAE5": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BDBR6": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "AFFBF03": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SNBR14": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TDP5": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    }
+  },
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -23,18 +161,6 @@
   "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
   "coupons": [
     {
-      "title": "Aproveite R$340 OFF no cupom AliExpress",
-      "couponCode": "BLACK340",
-      "discountText": "R$ 340 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
       "title": "Compras com R$330 OFF no cupom AliExpress",
       "couponCode": "MELIUZE",
       "discountText": "R$ 330 OFF",
@@ -43,8 +169,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Consiga R$470 OFF no AliExpress",
@@ -55,8 +182,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Cupom AliExpress com R$12 de desconto",
@@ -67,8 +195,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Cupom AliExpress com R$17 OFF no carrinho",
@@ -79,8 +208,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Cupom de desconto AliExpress com R$62 OFF",
@@ -91,32 +221,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Desbloqueie R$850 OFF com cupom de desconto AliExpress",
-      "couponCode": "BLACKAFF22",
-      "discountText": "R$ 850 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Desconto AliExpress de R$800 no pedido",
-      "couponCode": "BLACK800",
-      "discountText": "R$ 800 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Economize R$25 com cupom AliExpress",
@@ -127,8 +234,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Ganhe R$550 OFF aplicando voucher AliExpress",
@@ -139,8 +247,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Garanta R$560 OFF com cupom AliExpress",
@@ -151,8 +260,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Garanta R$95 OFF no AliExpress",
@@ -163,8 +273,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Leve R$35 OFF usando o cupom AliExpress",
@@ -175,8 +286,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Leve R$680 OFF usando cupom AliExpress",
@@ -187,20 +299,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Libere R$590 OFF com o código promocional AliExpress",
-      "couponCode": "BLACKAE8",
-      "discountText": "R$ 590 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Mais R$260 OFF com cupom de desconto AliExpress",
@@ -211,8 +312,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Obtenha R$45 OFF no código AliExpress",
@@ -223,20 +325,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Pague R$17 a menos com o cupom AliExpress",
-      "couponCode": "AFFBF01",
-      "discountText": "R$ 17 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Pegue R$143 OFF com código AliExpress",
@@ -247,32 +338,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Pegue R$460 OFF no cupom AliExpress",
-      "couponCode": "BLACKAE7",
-      "discountText": "R$ 460 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "R$155 de desconto no código AliExpress",
-      "couponCode": "BLACK155",
-      "discountText": "R$ 155 OFF",
-      "description": "Válido em itens selecionados. Confira as condições no carrinho",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "R$245 de economia no AliExpress",
@@ -283,32 +351,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "R$29 OFF com o cupom AliExpress",
-      "couponCode": "BLACKAE2",
-      "discountText": "R$ 29 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "R$305 OFF com cupom de desconto AliExpress",
-      "couponCode": "BLACKAE6",
-      "discountText": "R$ 305 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "R$340 de desconto ao usar cupom AliExpress",
@@ -319,8 +364,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "R$40 OFF no seu pedido com cupom de desconto AliExpress",
@@ -331,8 +377,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "R$445 de economia no seu pedido com cupom AliExpress",
@@ -343,44 +390,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Receba R$750 OFF via cupom AliExpress",
-      "couponCode": "BLACKAE9",
-      "discountText": "R$ 750 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Salve R$29 no carrinho com cupom de desconto AliExpress",
-      "couponCode": "AFFBF02",
-      "discountText": "R$ 29 OFF",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Suas compras com R$205 de economia no AliExpress",
-      "couponCode": "BLACKAE5",
-      "discountText": "OFERTA",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Tire R$185 do seu pedido no AliExpress",
@@ -391,20 +403,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
-    },
-    {
-      "title": "Tire R$43 do total no AliExpress",
-      "couponCode": "AFFBF03",
-      "discountText": "OFERTA",
-      "description": "Confira os produtos participantes e as condições na loja.",
-      "sources": [],
-      "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
-      "publishedAt": null,
-      "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Use o cupom AliExpress e economize R$80",
@@ -415,8 +416,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Use o cupom AliExpress e ganhe R$180 OFF",
@@ -427,8 +429,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Eletrônicos no AliExpress com até 60% de desconto",
@@ -439,7 +442,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -451,7 +454,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -463,7 +466,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -475,7 +478,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -487,7 +490,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-aliexpress",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     }
   ]

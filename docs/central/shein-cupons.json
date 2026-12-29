@@ -1,9 +1,147 @@
 {
   "market": "shein",
   "name": "SHEIN",
-  "generatedAt": "2026-12-29T23:29:05+00:00",
+  "generatedAt": "2026-12-29T23:43:19+00:00",
   "refreshMinutes": 30,
   "count": 38,
+  "couponHistory": {
+    "SHEIN25BH": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MAIJA20OFF": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MUSERA20OFF": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINBELEM": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINEG": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINGOIANIA": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINGI": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MELIUZONLY26": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINLUD": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINCCXP": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "26SHEIN77": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINGIO": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINRAFA": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "26JUNSD20": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SONZANASHEIN": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "DEZBR20": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINIZA": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINFLORIPA": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINMEL": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "NOVBR20": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "COZYPIXIES15OFF": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MISSGUIDED20OFF": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SWIMCHICCIA20OFF": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "LARIEANDRE": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINLORE": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "CMFG26": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "FIRST1": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINGOL": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "WARNERKIDS": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MOTFBR15OFF": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "ANEWSTA20OFF": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINTATA": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SHEINLUISA": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "ALORUH20OFF": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    }
+  },
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -31,8 +169,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Aplique o cupom Shein e ganhe 20% OFF",
@@ -43,8 +182,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Aproveite 20% OFF com cupom de desconto Shein",
@@ -55,8 +195,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Até 20% OFF com desconto Shein",
@@ -67,8 +208,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Ative 20% OFF na sua compra Shein",
@@ -79,8 +221,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Carrinho com até 20% OFF no desconto Shein",
@@ -91,8 +234,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Código Shein com até 20% OFF",
@@ -103,8 +247,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Compre com o código Shein e ganhe R$30 OFF",
@@ -115,8 +260,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Conquiste 20% OFF com cupom de desconto Shein",
@@ -127,8 +273,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Cupom de desconto Shein com até 20% OFF",
@@ -139,8 +286,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Cupom frete grátis Shein para o seu pedido",
@@ -151,8 +299,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Desbloqueie até 20% OFF com cupom Shein",
@@ -163,8 +312,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Economize até 20% com o cupom de desconto Shein",
@@ -175,8 +325,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Envio sem custo com o código Shein",
@@ -187,8 +338,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Faça seu pedido com até 20% OFF no voucher Shein",
@@ -199,8 +351,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Frete grátis nacional com cupom Shein",
@@ -211,8 +364,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Ganhe 15% OFF com cupom Shein",
@@ -223,8 +377,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Garanta até 20% OFF com cupom Shein",
@@ -235,8 +390,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Hora de economizar até 20% com cupom Shein",
@@ -247,8 +403,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Leve frete grátis com cupom Shein",
@@ -259,8 +416,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Looks infantis com até 15% OFF no desconto Shein",
@@ -271,8 +429,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Missguided com 20% OFF no cupom de desconto Shein",
@@ -283,8 +442,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Moda praia com 20% OFF no cupom de desconto Shein",
@@ -295,8 +455,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Obtenha até 20% OFF com o cupom Shein",
@@ -307,8 +468,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Pague até 20% a menos com cupom de desconto Shein",
@@ -319,8 +481,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Pedido com frete grátis no cupom de desconto Shein",
@@ -331,8 +494,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Primeira compra com R$12 OFF no cupom de desconto Shein",
@@ -343,8 +507,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Receba até 20% OFF com o cupom Shein",
@@ -355,8 +520,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Resgate 15% extra com o cupom Shein",
@@ -367,8 +533,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Roupas femininas com 15% OFF no cupom de desconto Shein",
@@ -379,8 +546,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Seus looks com 20% OFF no cupom Shein",
@@ -391,8 +559,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Sua compra com até 20% OFF no site Shein",
@@ -403,8 +572,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Tenha 20% OFF com cupom Shein",
@@ -415,8 +585,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Use o cupom Shein e leve 20% OFF",
@@ -427,8 +598,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Compre na Shein com frete grátis",
@@ -439,7 +611,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -451,7 +623,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -463,7 +635,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -475,7 +647,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-shein",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     }
   ]

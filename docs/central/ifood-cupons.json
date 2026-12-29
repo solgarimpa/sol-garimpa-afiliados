@@ -1,9 +1,147 @@
 {
   "market": "ifood",
   "name": "iFood",
-  "generatedAt": "2026-12-29T23:29:05+00:00",
+  "generatedAt": "2026-12-29T23:43:19+00:00",
   "refreshMinutes": 30,
   "count": 38,
+  "couponHistory": {
+    "BR4S1LCOMS10": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "SEMPRECOMIFOOD50": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "CUPOM15": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "TIGAS": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "VIGOROSO10": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "PODPAH20": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "CUPOM15FG": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "GANHE25": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "OFERTA15": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "S0S0LT31R0S20": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "BR4S1L": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "FARMACOMISA": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "VEMMERCADO": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "M3LHOR15": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "H4PPY15": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MERCADO25": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "CUIDADOON": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "CUC415": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "PEDIUBEU": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "10PAESFR3SC0S": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "M4RCO10": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "FARMAON": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MIAUPEDIU": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "P1ZZ4S3MPRE10": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "PM15OFF": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "NOVOS15": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "CL4SS1F1CAD0": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "DESCONTO15": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "FARMA15": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "27BFFOOD": {
+      "firstSeenAt": "2026-12-29T00:05:11+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "MERCADOTHEO": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "FARMAOFF": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "IFOOD20MERCADO": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    },
+    "CONF3TE20": {
+      "firstSeenAt": "2026-12-27T23:54:33+00:00",
+      "lastSeenAt": "2026-12-29T23:43:19+00:00"
+    }
+  },
   "sources": {
     "Cuponomia": {
       "ok": false,
@@ -36,8 +174,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Até R$50 OFF com código promocional iFood",
@@ -48,8 +187,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Ative o cupom iFood e ganhe R$15 de desconto",
@@ -60,8 +200,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Consiga até R$15 OFF com voucher iFood",
@@ -72,8 +213,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Corte R$10 do pedido com cupom de desconto iFood",
@@ -84,8 +226,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Cupom de desconto iFood garante R$20 OFF",
@@ -96,8 +239,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Cupom iFood com 15% OFF e frete grátis",
@@ -108,8 +252,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Cupom iFood com R$25 de economia",
@@ -120,8 +265,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Desconto de 15% para pedir no iFood",
@@ -132,8 +278,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Economize R$20 no pedido com cupom iFood",
@@ -144,8 +291,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Faça pedidos com R$10 OFF no cupom iFood",
@@ -156,8 +304,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Farmácia com R$20 OFF no cupom de desconto iFood",
@@ -168,8 +317,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Ganhe até R$30 de desconto no cupom iFood mercado",
@@ -180,8 +330,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Garanta até R$15 de economia no iFood",
@@ -192,8 +343,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Lanches com até R$15 de desconto iFood",
@@ -204,8 +356,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Leve R$40 OFF no cupom de desconto iFood",
@@ -216,8 +369,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Libere até R$15 OFF no app do iFood",
@@ -228,8 +382,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Mais R$10 OFF com cupom iFood",
@@ -240,8 +395,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Obtenha até R$15 OFF com cupom de desconto iFood",
@@ -252,8 +408,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Padaria com R$10 OFF no cupom de desconto iFood",
@@ -264,8 +421,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Peça pelo app com R$10 OFF no código iFood",
@@ -276,8 +434,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Pegue até R$20 OFF com cupom de desconto iFood",
@@ -288,8 +447,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Pet shop com R$15 de desconto no cupom iFood",
@@ -300,8 +460,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Pizza com R$20 OFF usando cupom iFood",
@@ -312,8 +473,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Poupe R$15 usando cupom de desconto iFood",
@@ -324,8 +486,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Primeiro pedido com R$15 OFF no código iFood",
@@ -336,8 +499,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "R$10 OFF no cupom de desconto iFood",
@@ -348,8 +512,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Receba 15% OFF no pedido com cupom iFood",
@@ -360,8 +525,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Resgate até R$15 OFF no cupom iFood",
@@ -372,8 +538,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Restaurantes com R$12 OFF no cupom de desconto iFood",
@@ -384,8 +551,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-29T00:05:11+00:00"
     },
     {
       "title": "Seu delivery com R$20 OFF no iFood",
@@ -396,8 +564,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Tenha até R$15 OFF com cupom de desconto iFood",
@@ -408,8 +577,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Use o cupom iFood e receba R$20 OFF",
@@ -420,8 +590,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Voucher iFood com até R$20 OFF no seu pedido",
@@ -432,8 +603,9 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
-      "status": "listed"
+      "observedAt": "2026-12-29T23:43:19+00:00",
+      "status": "listed",
+      "firstSeenAt": "2026-12-27T23:54:33+00:00"
     },
     {
       "title": "Almoço a partir de R$10 com entrega grátis",
@@ -444,7 +616,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -456,7 +628,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -468,7 +640,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     },
     {
@@ -480,7 +652,7 @@
       "sourceUrl": "https://www.meliuz.com.br/desconto/cupom-ifood",
       "publishedAt": null,
       "expiresAt": null,
-      "observedAt": "2026-12-29T23:29:05+00:00",
+      "observedAt": "2026-12-29T23:43:19+00:00",
       "status": "listed"
     }
   ]
