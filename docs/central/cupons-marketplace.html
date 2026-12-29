@@ -98,7 +98,7 @@ const RAW_JSON_URL="https://raw.githubusercontent.com/solgarimpa/sol-garimpa-afi
 const el=id=>document.getElementById(id);
 const fmt=new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",timeZone:"America/Sao_Paulo"});
 let todos=[], filtro="todos",pagina=0,buscaAnterior="",filtroAnterior="todos";
-const rotulos=new Set(["CUPOM","CUPOMAQUI","CUPOMNOLINK","GANHECUPOM","GARANTADESCONTO","GANHEDESCONTO","RESGATECUPONS","DESCONTONOLINK","DESCONTOAQUI","OFERTANOLINK","COPIAR","SHOPEE","VERCUPOM","PEGARCUPOM","CUPOMAUTOMATICO","PROMONOLINK","PEGUEAQUI","CONFIRANOLINK","GANHEAQUI","ATIVEAPROMO","APROVEITEAQUI","DESCONTOJAATIVO","CLIQUEEGANHE","RESGATEAQUI","ALIEXPRESS","ACESSEEGANHE","ATIVENOLINK","MAGAZINE","MAGALU","AMAZON","SHEIN","IFOOD","MERCADOLIVRE","MERCADO"]);
+const rotulos=new Set(["CUPOM","CUPOMAQUI","CUPOMNOLINK","GANHECUPOM","GARANTADESCONTO","GANHEDESCONTO","RESGATECUPONS","DESCONTONOLINK","DESCONTOAQUI","OFERTANOLINK","COPIAR","SHOPEE","VERCUPOM","PEGARCUPOM","PEGUECUPOM","CUPOMAUTOMATICO","PROMONOLINK","PEGUEAQUI","CONFIRANOLINK","GANHEAQUI","ATIVEAPROMO","APROVEITEAQUI","DESCONTOJAATIVO","CLIQUEEGANHE","RESGATEAQUI","ALIEXPRESS","ACESSEEGANHE","ATIVENOLINK","MAGAZINE","MAGALU","AMAZON","SHEIN","IFOOD","MERCADOLIVRE","MERCADO"]);
 function codigoValido(valor){
   const codigo=txt(valor).toUpperCase();
   return /^[A-Z0-9_-]{4,50}$/.test(codigo)&&!rotulos.has(codigo)?codigo:"";
@@ -113,9 +113,15 @@ function indisponivel(c){
   return /^(?:\[\s*(?:resgatad[oa]|esgotad[oa]|expirad[oa]|vencid[oa]|encerrad[oa]|finalizad[oa])\s*\]|(?:cupom\s+)?(?:esgotad[oa]|expirad[oa]|vencid[oa]|encerrad[oa]|finalizad[oa])\b)/.test(title);
 }
 function aindaValido(c){
+  if(!c.expiresAt){
+    const diaLocal=new Date(Date.now()-10800000).toISOString().slice(5,10);
+    const code=txt(c.couponCode).toUpperCase();
+    if(/NATAL|N4T4L/.test(code)&&!code.includes("POSNATAL")&&(diaLocal<"12-01"||diaLocal>"12-25"))return false;
+    if(/^(BLACK(AE|AFF)?[0-9]+|AFFBF[0-9]+)$/.test(code)&&!diaLocal.startsWith("11-"))return false;
+  }
   if(c.publishedAt){
     const idade=Date.now()-Date.parse(c.publishedAt);
-    if(idade < -300000 || (!c.expiresAt&&idade>86400000&&/workers\.dev/.test(c.sourceUrl||"")))return false;
+    if(idade < -300000 || (!c.expiresAt&&idade>86400000))return false;
   }
   if(!c.expiresAt){
     const titulo=norm(c.title);
@@ -146,6 +152,11 @@ function cartao(c){
   art.appendChild(node("p","descricao",/pelando/i.test(descricao)?"Consulte as regras e a validade do cupom diretamente na loja.":(descricao||"Consulte as regras na loja.")));
   if(escolhido==="amazon")art.appendChild(node("div","metadados","Cupom divulgado · Não validado no carrinho · Aplicação depende do produto e do cliente"));
   else if(c.status==="unverified")art.appendChild(node("div","metadados","Código NÃO VERIFICADO · Confira as condições na loja"));
+  if(c.couponCode&&!c.expiresAt){
+    const data=Date.parse(c.publishedAt||c.firstSeenAt||"");
+    const origem=c.publishedAt?"Publicado em ":"Visto pela primeira vez em ";
+    art.appendChild(node("div","metadados",(Number.isFinite(data)?origem+fmt.format(new Date(data))+" · ":"")+"Validade não informada"));
+  }
   if(c.couponCode){
     const a=node("div","codigoarea"),cod=node("strong","",c.couponCode),btn=node("button","","COPIAR");
     btn.type="button";btn.onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(c.couponCode);ok=true}catch(e){const t=document.createElement("textarea");t.value=c.couponCode;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();try{ok=document.execCommand("copy")}catch(e){}t.remove()}btn.textContent=ok?"COPIADO ✓":"SELECIONE O CÓDIGO";if(ok)setTimeout(()=>btn.textContent="COPIAR",2500)};
@@ -186,7 +197,9 @@ function desenhar(){
   grade.replaceChildren();paginacao.replaceChildren();
   if(busca!==buscaAnterior||filtro!==filtroAnterior)pagina=0;
   buscaAnterior=busca;filtroAnterior=filtro;
-  const itens=todos.filter(c=>(filtro==="todos"||(filtro==="codigo"?Boolean(c.couponCode):!c.couponCode))&&norm([c.title,c.description,c.couponCode,c.discountText].join(" ")).includes(busca));
+  const anteriores=c=>c.couponCode&&!c.expiresAt&&!c.publishedAt&&Date.now()-Date.parse(c.firstSeenAt)>86400000;
+  const ordenados=todos.slice().sort((a,b)=>Number(!!anteriores(a))-Number(!!anteriores(b)));
+  const itens=ordenados.filter(c=>(filtro==="todos"||(filtro==="codigo"?Boolean(c.couponCode):!c.couponCode))&&norm([c.title,c.description,c.couponCode,c.discountText].join(" ")).includes(busca));
   const codigos=itens.filter(c=>c.couponCode).length;
   el("quantidade").textContent=codigos+" com código · "+(itens.length-codigos)+" sem código nesta seleção";
   const paginar=escolhido==="ifood",porPagina=paginar?(window.innerWidth<=560?3:6):250;
@@ -232,7 +245,7 @@ async function marketplaceAoVivo(anteriores=[],data=null){
       if(!codigo&&["mercado-livre","shopee"].includes(escolhido))continue;
       const title=txt(c.title),expiresAt=c.expiresAt||c.expirationDate||c.validUntil||c.endDate||null;
       const chave=codigo||norm(title);
-      if(!title||/pelando/i.test(title)||indisponivel({title})||!aindaValido({title,expiresAt,publishedAt:c.createdAt||c.publishedAt})||vistos.has(chave))continue;
+      if(!title||/pelando/i.test(title)||indisponivel({title})||!aindaValido({title,couponCode:codigo,expiresAt,publishedAt:c.createdAt||c.publishedAt})||vistos.has(chave))continue;
       vistos.add(chave);
       const percentual=title.match(/\d+(?:[.,]\d+)?\s*%/),reais=title.match(/R\$\s*[\d.,]+/i);
       lista.push({title,couponCode:codigo,discountText:/cashback/i.test(title)?"CASHBACK":percentual?percentual[0]+" OFF":reais?reais[0]+" OFF":"OFERTA",description:txt(c.rulesDescription||c.description)||"Consulte as condições na loja.",expiresAt,status:"listed",publishedAt:new Date(publicada).toISOString()});

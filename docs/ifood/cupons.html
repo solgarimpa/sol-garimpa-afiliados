@@ -134,6 +134,11 @@ function cartao(c){
   const descricao=txt(c.description);
   art.appendChild(node("p","descricao",/pelando/i.test(descricao)?"Consulte as regras e a validade do cupom diretamente na loja.":(descricao||"Consulte as regras na loja.")));
   if(c.status==="unverified")art.appendChild(node("div","metadados","Código NÃO VERIFICADO · Confira as condições na loja"));
+  if(c.couponCode&&!c.expiresAt){
+    const data=Date.parse(c.publishedAt||c.firstSeenAt||"");
+    const origem=c.publishedAt?"Publicado em ":"Visto pela primeira vez em ";
+    art.appendChild(node("div","metadados",(Number.isFinite(data)?origem+fmt.format(new Date(data))+" · ":"")+"Validade não informada"));
+  }
   if(c.couponCode){
     const a=node("div","codigoarea"),cod=node("strong","",c.couponCode),btn=node("button","","COPIAR");
     btn.type="button";btn.onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(c.couponCode);ok=true}catch(e){const t=document.createElement("textarea");t.value=c.couponCode;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();try{ok=document.execCommand("copy")}catch(e){}t.remove()}btn.textContent=ok?"COPIADO ✓":"SELECIONE O CÓDIGO";if(ok)setTimeout(()=>btn.textContent="COPIAR",2500)};

@@ -17,6 +17,30 @@ from sync_cupons_marketplaces import actual_code, record, process, MARKETS, NOW,
 
 
 class CupomIntegridade(unittest.TestCase):
+    def test_historico_preserva_idade_e_rejeita_reaparecimento_sem_data(self):
+        from sync_cupons_marketplaces import apply_history
+        from datetime import timedelta
+        self.assertEqual(actual_code("Ver cupom PEGUECUPOM"), "")
+        old = (NOW - timedelta(hours=26)).isoformat()
+        row = record("Desconto de 25% na loja", "TESTE25", "", "Meliuz", "")
+        past = dict(row, publishedAt=old, observedAt=old)
+        kept, hist = apply_history([row.copy()], [{"coupons":[past]}])
+        self.assertEqual(kept, [])
+        self.assertEqual(apply_history([row.copy()], [{"couponHistory":hist}])[0], [])
+        new = dict(row, publishedAt=NOW.isoformat())
+        self.assertEqual(len(apply_history([new], [{"couponHistory":hist}])[0]), 1)
+        kept, _ = apply_history([row.copy()], [{"coupons":[dict(row, observedAt=old)]}])
+        self.assertEqual(kept[0]["firstSeenAt"], old)
+
+    def test_campanhas_fora_de_epoca(self):
+        from sync_cupons_marketplaces import apply_history
+        with patch("sync_cupons_marketplaces.NOW", datetime(2026,12,29,15,tzinfo=timezone.utc)):
+            for code in ("N4T4L3SP3C14L", "BLACKAE2", "AFFBF01"):
+                row = record("Desconto de 25% na loja", code, "", "Meliuz", "")
+                self.assertEqual(apply_history([row], [])[0], [])
+                row["expiresAt"] = "2026-12-31T22:00:00Z"
+                self.assertTrue(apply_history([row], [])[0])
+
     def test_codigo_unico_isolado_no_cartao_correto(self):
         from bs4 import BeautifulSoup
         from sync_cupons_marketplaces import parse_site

@@ -10,6 +10,7 @@ import datetime as dt
 import json
 import re
 import sys
+import subprocess
 import unicodedata
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qs
@@ -70,7 +71,7 @@ INVALID_CODES = frozenset({
     "CUPOM", "CUPOMAQUI", "CUPOMNOLINK", "GANHECUPOM",
     "GARANTADESCONTO", "GANHEDESCONTO", "RESGATECUPONS",
     "DESCONTONOLINK", "DESCONTOAQUI", "OFERTANOLINK", "COPIAR",
-    "SHOPEE", "VERCUPOM", "PEGARCUPOM",
+    "SHOPEE", "VERCUPOM", "PEGARCUPOM", "PEGUECUPOM",
     # Rotulos de acionamento extraidos de agregadores nao sao vouchers.
     "CUPOMAUTOMATICO", "PROMONOLINK", "PEGUEAQUI", "CONFIRANOLINK",
     "GANHEAQUI", "ATIVEAPROMO", "APROVEITEAQUI", "DESCONTOJAATIVO",
@@ -522,6 +523,76 @@ def combine(items):
     return values[:250]
 
 
+def prior_catalogs(path):
+    if not path.is_file():
+        return
+    try:
+        latest = json.loads(path.read_text(encoding="utf-8"))
+        yield latest
+        if "couponHistory" in latest or path.parent != ROOT / "docs" / "central":
+            return
+        # Inicializa o histórico uma só vez, a partir dos catálogos reais.
+        rel = path.relative_to(ROOT).as_posix()
+        def git(*args):
+            return subprocess.check_output(["git", *args], cwd=ROOT, text=True,
+                                           stderr=subprocess.DEVNULL, timeout=10)
+        for sha in git("log", "--since=48 hours ago", "-80", "--format=%H", "--", rel).splitlines():
+            yield json.loads(git("show", sha + ":" + rel))
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return
+
+
+def apply_history(rows, catalogs):
+    history = {}
+    for catalog in catalogs:
+        history.update(catalog.get("couponHistory", {}))
+        for old in catalog.get("coupons", []):
+            key = old.get("couponCode")
+            if not key:
+                continue
+            entry = history.setdefault(key, {})
+            for field, value in (("firstSeenAt", old.get("firstSeenAt") or old.get("observedAt")),
+                                 ("publishedAt", old.get("publishedAt")), ("expiresAt", old.get("expiresAt"))):
+                value = as_time(value)
+                prev = as_time(entry.get(field))
+                if value and (not prev or (value < prev if field == "firstSeenAt" else value > prev)):
+                    entry[field] = value.isoformat()
+    keep = []
+    local = NOW.astimezone(BRAZIL_TZ)
+    for row in rows:
+        code = row["couponCode"]
+        if not code:
+            keep.append(row)
+            continue
+        entry = history.setdefault(code, {})
+        published = as_time(row.get("publishedAt"))
+        if published and published > (as_time(entry.get("publishedAt")) or dt.datetime.min.replace(tzinfo=UTC)):
+            if as_time(entry.get("expiresAt")) and published >= as_time(entry["expiresAt"]):
+                entry.pop("expiresAt", None)
+            entry["publishedAt"] = published.isoformat()
+        if row.get("expiresAt"):
+            entry["expiresAt"] = row["expiresAt"]
+        entry.setdefault("firstSeenAt", STAMP)
+        entry["lastSeenAt"] = STAMP
+        row.update({k: entry[k] for k in ("firstSeenAt", "publishedAt", "expiresAt") if k in entry})
+        end = as_time(row.get("expiresAt"))
+        if end and end <= NOW:
+            continue
+        if not end:
+            origin = as_time(row.get("publishedAt"))
+            if origin and NOW - origin >= dt.timedelta(hours=24):
+                continue
+            if ("NATAL" in code or "N4T4L" in code) and "POSNATAL" not in code and not (local.month == 12 and local.day <= 25):
+                continue
+            if re.match(r"^(?:BLACK(?:AE|AFF)?[0-9]+|AFFBF[0-9]+)$", code) and local.month != 11:
+                continue
+            if "HOJE" in code and (origin or as_time(entry["firstSeenAt"])).astimezone(BRAZIL_TZ).date() != local.date():
+                continue
+        keep.append(row)
+    return keep, {k:v for k,v in history.items()
+                  if (as_time(v.get("lastSeenAt")) or dt.datetime.min.replace(tzinfo=UTC)) >= NOW - dt.timedelta(days=7)}
+
+
 def process(market, conf):
     all_items, statuses = [], {}
     tasks = [(name, source_url(conf, name)) for name in ("Pelando", "Cuponomia", "Meliuz")]
@@ -563,6 +634,7 @@ def process(market, conf):
         print("ERRO", market, "sem dados; arquivo anterior preservado", statuses, flush=True)
         return False
     output = OUTPUT / (market + "-cupons.json")
+    records, history = apply_history(records, prior_catalogs(output))
     current_source_health = {name: statuses[name] for name in sorted(statuses)}
     payload = {
         "market": market,
@@ -570,6 +642,7 @@ def process(market, conf):
         "generatedAt": STAMP,
         "refreshMinutes": 30,
         "count": len(records),
+        "couponHistory": history,
         "sources": current_source_health,
         "note": "Cupons divulgados, nao validados no carrinho. Ofertas da Amazon com link especifico sao cadastradas manualmente ate autorizacao da API oficial.",
         "coupons": records,
