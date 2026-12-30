@@ -1,8 +1,8 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-29T18:57:11.766229Z",
-  "total": 319,
+  "atualizado_em": "2026-12-30T00:49:19.933547Z",
+  "total": 321,
   "ofertas": [
     {
       "id": "4221013",
@@ -14,6 +14,17 @@
       "cupom": "",
       "validade": "2026-12-30T02:59:59Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17648&awinaffid=3110826&ued=https%3A%2F%2Fwww.cea.com.br%2Fblack-friday%2Fmoda-feminina%2Fvestidos-ate-99"
+    },
+    {
+      "id": "4225277",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "12% OFF em itens selecionados",
+      "descricao": "12% OFF em itens selecionados",
+      "termos": "..",
+      "cupom": "ZAFANOVO12",
+      "validade": "2026-12-30T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FZAFANOVO12"
     },
     {
       "id": "4225259",
@@ -2511,6 +2522,17 @@
       "cupom": "MAIS15",
       "validade": "2027-01-01T02:59:59Z",
       "link": "https://www.awin1.com/cread.php?awinmid=79926&awinaffid=3110826&ued=https%3A%2F%2Fwww.adidas.com.br%2Foutlet"
+    },
+    {
+      "id": "4225274",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em itens selecionados",
+      "descricao": "10% OFF em itens selecionados",
+      "termos": "..",
+      "cupom": "UPGRADE27",
+      "validade": "2027-01-01T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FUPGRADE27"
     },
     {
       "id": "4209911",
