@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-31T02:49:14+00:00",
+  "atualizado_em": "2026-12-31T11:11:27+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -579,20 +579,6 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-4489b659968ffb22f1f4",
-      "loja": "China in Box",
-      "tipo": "cupom",
-      "titulo": "CHINAVALIDO",
-      "imagem": "",
-      "link": "https://lmdee.link/3127yTc4Iirh",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": "25%",
-      "validade": "2026-12-31T04:00:00.000Z",
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
       "id": "lc-7e9a301aaa633917f291",
       "loja": "Colorstone",
       "tipo": "cupom",
@@ -775,16 +761,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-ca5f2b45ef2a0c3e09dc",
+      "id": "lc-2f195cdddd863f14ab41",
       "loja": "Multimóveis",
       "tipo": "promocao",
-      "titulo": "Cozinha Milano Vanilla",
-      "imagem": "https://cdn.lomadee.com.br/offer/910f5637-56cc-41e1-8790-ed2ffa399d1f/banners/Image%20%2848%29.jpg",
-      "link": "https://lmdee.link/vAVv0W3Cq1DP",
+      "titulo": "Novos planos, novos espaços",
+      "imagem": "https://cdn.lomadee.com.br/offer/384db88e-c32c-4af6-8574-da096270ec49/banners/Image%20%2852%29.jpg",
+      "link": "https://lmdee.link/HhVshcVNGKOT",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-31T02:30:00.000Z",
+      "validade": "2027-01-21T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1195,16 +1181,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-d41bd7579057cd0b76fc",
+      "id": "lc-ca5f2b45ef2a0c3e09dc",
       "loja": "Multimóveis",
       "tipo": "promocao",
-      "titulo": "Casa Renovada",
-      "imagem": "https://cdn.lomadee.com.br/offer/0b14c081-d321-4965-9c46-4bcd68c8690c/banners/Image%20%2847%29.jpg",
-      "link": "https://lmdee.link/bNUdvX8x27uM",
+      "titulo": "Cozinha Milano Vanilla",
+      "imagem": "https://cdn.lomadee.com.br/offer/910f5637-56cc-41e1-8790-ed2ffa399d1f/banners/Image%20%2848%29.jpg",
+      "link": "https://lmdee.link/vAVv0W3Cq1DP",
       "preco": null,
       "preco_anterior": null,
       "cupom": null,
-      "validade": "2027-01-07T02:30:00.000Z",
+      "validade": "2027-01-31T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1457,6 +1443,20 @@
       "preco_anterior": null,
       "cupom": null,
       "validade": null,
+      "descricao": "",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-d41bd7579057cd0b76fc",
+      "loja": "Multimóveis",
+      "tipo": "promocao",
+      "titulo": "Casa Renovada",
+      "imagem": "https://cdn.lomadee.com.br/offer/0b14c081-d321-4965-9c46-4bcd68c8690c/banners/Image%20%2847%29.jpg",
+      "link": "https://lmdee.link/bNUdvX8x27uM",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": "2027-01-07T02:30:00.000Z",
       "descricao": "",
       "origem": "Lomadee"
     },
