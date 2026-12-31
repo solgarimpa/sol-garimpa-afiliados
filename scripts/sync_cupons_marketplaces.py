@@ -507,7 +507,8 @@ def combine(items):
                 old["sources"].append(s)
         if len(c.get("description", "")) > len(old.get("description", "")) and len(c["description"]) < 180:
             old["description"] = c["description"]
-        if c.get("publishedAt") and not old.get("publishedAt"):
+        if as_time(c.get("publishedAt")) and (not as_time(old.get("publishedAt")) or
+                                               as_time(c["publishedAt"]) > as_time(old["publishedAt"])):
             old["publishedAt"] = c["publishedAt"]
         # Complemento manual so fornece URL da propria Amazon, nao redirecionamento de agregador.
         if c.get("affiliateUrl") and not old.get("affiliateUrl"):
@@ -585,6 +586,12 @@ def apply_history(rows, catalogs):
             if ("NATAL" in code or "N4T4L" in code) and "POSNATAL" not in code and not (local.month == 12 and local.day <= 25):
                 continue
             if re.match(r"^(?:BLACK(?:AE|AFF)?[0-9]+|AFFBF[0-9]+)$", code) and local.month != 11:
+                continue
+            first = as_time(entry["firstSeenAt"])
+            if not origin and first and first.astimezone(BRAZIL_TZ).year < local.year and (
+                code.startswith(("DEZESPORTE", "F1N4LD04N0", "BOASFESTAS")) or
+                re.search(r"\b(?:fim de ano|final de ano|dezembro)\b", norm(row["title"]))
+            ):
                 continue
             if "HOJE" in code and (origin or as_time(entry["firstSeenAt"])).astimezone(BRAZIL_TZ).date() != local.date():
                 continue

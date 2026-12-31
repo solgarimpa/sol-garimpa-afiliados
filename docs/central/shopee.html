@@ -35,7 +35,7 @@ footer{color:#777;font-size:11px;line-height:1.6;text-align:center;padding-top:2
 <body>
 <main>
 <input type="search" id="busca" placeholder="🔎 Pesquisar cupom ou desconto..." aria-label="Pesquisar cupons Shopee">
-<nav class="filtros"><button data-filtro="todos" class="ativo">Todos</button><button data-filtro="codigo">Com código</button><button data-filtro="resgate">Sem código</button></nav>
+<nav class="filtros"><button data-filtro="todos" class="ativo">Todos</button><button data-filtro="codigo">Com código</button><button data-filtro="recentes">Códigos das últimas 24h</button><button data-filtro="resgate">Sem código</button></nav>
 <div class="status"><div class="verde" id="data">Consultando fontes...</div><div id="fontes">Cupons públicos, sujeitos à confirmação na Shopee</div><div id="quantidade">Carregando...</div></div>
 <section id="grade" class="grid"></section>
 <footer>Cupons e ofertas publicados por terceiros. A presença em uma fonte não garante validade: confira sempre as condições e o desconto no aplicativo Shopee. A Sol Garimpa não oferece cashback anunciado por outros sites.</footer>
@@ -72,11 +72,14 @@ function cartao(c){
 }
 function desenhar(){
   const busca=norm(el("busca").value),grade=el("grade");grade.replaceChildren();
-  const anteriores=c=>c.couponCode&&!c.expiresAt&&!c.publishedAt&&Date.now()-Date.parse(c.firstSeenAt)>86400000;
-  const ordenados=todos.slice().sort((a,b)=>Number(!!anteriores(a))-Number(!!anteriores(b)));
-  const itens=ordenados.filter(c=>(filtro==="todos"||(filtro==="codigo"?Boolean(c.couponCode):!c.couponCode))&&norm([c.title,c.description,c.couponCode,c.discountText].join(" ")).includes(busca));
+  const agora=Date.now();
+  const origem=c=>Date.parse(c.publishedAt||c.firstSeenAt||"")||0;
+  const novo=c=>!!c.couponCode&&origem(c)>agora-86400000&&origem(c)<=agora+300000;
+  const prioridade=c=>novo(c)?0:c.couponCode&&c.expiresAt?1:c.couponCode?2:3;
+  const ordenados=todos.filter(aindaValido).sort((a,b)=>prioridade(a)-prioridade(b)||origem(b)-origem(a));
+  const itens=ordenados.filter(c=>(filtro==="todos"||(filtro==="recentes"?novo(c):filtro==="codigo"?Boolean(c.couponCode):!c.couponCode))&&norm([c.title,c.description,c.couponCode,c.discountText].join(" ")).includes(busca));
   const codigos=itens.filter(c=>c.couponCode).length;
-  el("quantidade").textContent=codigos+" com código · "+(itens.length-codigos)+" sem código nesta seleção";
+  el("quantidade").textContent=codigos+" com código · "+(itens.length-codigos)+" sem código nesta seleção · "+itens.filter(novo).length+" códigos publicados ou vistos pela primeira vez nas últimas 24h";
   if(!itens.length)grade.appendChild(node("div","vazio","Nenhum cupom encontrado nesta seleção. Altere o filtro ou tente novamente depois."));
   else for(const c of itens)grade.appendChild(cartao(c));
 }
@@ -155,9 +158,17 @@ async function marketplaceAoVivo(anteriores=[],data=null){
       lista.push({title,couponCode:codigo,discountText:/cashback/i.test(title)?"CASHBACK":percentual?percentual[0]+" OFF":reais?reais[0]+" OFF":"OFERTA",description:txt(c.rulesDescription||c.description)||"Consulte as condições na loja.",expiresAt,status:"listed",publishedAt:new Date(publicada).toISOString()});
     }
     if(!lista.length)return false;
-    const recentes=lista.filter(c=>!anteriores.some(a=>a.couponCode&&a.couponCode===c.couponCode));
+    const existentes=new Map(anteriores.filter(c=>c.couponCode).map(c=>[c.couponCode,c]));
+    const recentes=lista.filter(c=>{
+      const anterior=existentes.get(c.couponCode);
+      if(!anterior)return true;
+      if(Date.parse(c.publishedAt)<=(Date.parse(anterior.publishedAt)||0))return false;
+      if(anterior.expiresAt&&(!c.expiresAt||Date.parse(anterior.expiresAt)<Date.parse(c.expiresAt)))c.expiresAt=anterior.expiresAt;
+      return true;
+    });
+    const substituidos=new Set(recentes.filter(c=>c.couponCode).map(c=>c.couponCode));
     if(anteriores.length&&!recentes.length)return false;
-    const extras=anteriores.filter(c=>aindaValido(c)&&(c.couponCode||!vistos.has(norm(c.title))));
+    const extras=anteriores.filter(c=>aindaValido(c)&&(c.couponCode?!substituidos.has(c.couponCode):!vistos.has(norm(c.title))));
     todos=recentes.sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt)).concat(extras);
     el("data").textContent="Consulta direta realizada: "+fmt.format(new Date());
     el("fontes").textContent="Cupons recentes divulgados publicamente, não validados no carrinho. Confira as condições e a disponibilidade na "+atual.nome+".";

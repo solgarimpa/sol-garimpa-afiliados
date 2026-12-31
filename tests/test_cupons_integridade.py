@@ -17,6 +17,19 @@ from sync_cupons_marketplaces import actual_code, record, process, MARKETS, NOW,
 
 
 class CupomIntegridade(unittest.TestCase):
+    def test_publicacao_mais_recente_e_virada_do_ano(self):
+        from sync_cupons_marketplaces import apply_history, combine
+        with patch("sync_cupons_marketplaces.NOW", datetime(2027,1,1,4,tzinfo=timezone.utc)):
+            row = record("Desconto de 25% na loja", "DEZESPORTE15OFF", "", "Meliuz", "")
+            dec = "2026-12-31T15:00:00+00:00"
+            jan = "2027-01-01T03:15:00+00:00"
+            old = [{"coupons":[dict(row, observedAt=dec)]}]
+            self.assertEqual(apply_history([row.copy()], old)[0], [])
+            for a,b in [(dec,jan),(jan,dec)]:
+                rows = combine([dict(row,publishedAt=a),dict(row,publishedAt=b)])
+                self.assertEqual(rows[0]["publishedAt"], jan)
+                self.assertTrue(apply_history(rows, old)[0])
+
     def test_historico_preserva_idade_e_rejeita_reaparecimento_sem_data(self):
         from sync_cupons_marketplaces import apply_history
         from datetime import timedelta
