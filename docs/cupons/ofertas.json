@@ -1,8 +1,8 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-30T22:14:32.781182Z",
-  "total": 128,
+  "atualizado_em": "2026-12-31T02:51:47.435762Z",
+  "total": 130,
   "ofertas": [
     {
       "id": "3825067",
@@ -25,6 +25,17 @@
       "cupom": "summerexclusive",
       "validade": "2026-12-31T10:55:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=90211&awinaffid=3110826&ued=https%3A%2F%2Ffastestvpn.com%2Fvpn-deals"
+    },
+    {
+      "id": "4226497",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em itens selecionados",
+      "descricao": "10% OFF em itens selecionados",
+      "termos": "..",
+      "cupom": "KORUJAO",
+      "validade": "2026-12-31T11:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FKORUJAO"
     },
     {
       "id": "4216902",
@@ -245,6 +256,17 @@
       "cupom": "MAIS15",
       "validade": "2027-01-01T02:59:59Z",
       "link": "https://www.awin1.com/cread.php?awinmid=79926&awinaffid=3110826&ued=https%3A%2F%2Fwww.adidas.com.br%2Foutlet"
+    },
+    {
+      "id": "4226494",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em itens selecionados",
+      "descricao": "10% OFF em itens selecionados",
+      "termos": "..",
+      "cupom": "ENERGIA10",
+      "validade": "2027-01-01T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1ENERGIA10"
     },
     {
       "id": "4225274",

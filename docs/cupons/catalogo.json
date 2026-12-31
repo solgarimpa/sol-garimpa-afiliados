@@ -1,13 +1,13 @@
 {
   "titulo": "Os melhores cupons de Desconto atualizados",
-  "atualizado_em": "2026-12-30T22:14:34.220346Z",
+  "atualizado_em": "2026-12-31T02:51:49.441115Z",
   "total": 281,
   "total_cupons": 128,
   "total_promocoes": 153,
   "fontes": {
-    "Awin": 127,
-    "Rakuten": 129,
-    "Lomadee": 25
+    "Awin": 129,
+    "Rakuten": 128,
+    "Lomadee": 24
   },
   "ofertas": [
     {
@@ -695,6 +695,30 @@
       "rede": "Awin"
     },
     {
+      "id": "c6f8174be80e75519f",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em itens selecionados",
+      "descricao": "10% OFF em itens selecionados",
+      "termos": "..",
+      "cupom": "KORUJAO",
+      "validade": "2026-12-31T11:00:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FKORUJAO",
+      "rede": "Awin"
+    },
+    {
+      "id": "b7a19bd636bbcdb973",
+      "loja": "Kabum BR",
+      "tipo": "cupom",
+      "titulo": "10% OFF em itens selecionados",
+      "descricao": "10% OFF em itens selecionados",
+      "termos": "..",
+      "cupom": "ENERGIA10",
+      "validade": "2027-01-01T02:59:59Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1ENERGIA10",
+      "rede": "Awin"
+    },
+    {
       "id": "4726ea6d13fe24aafd",
       "loja": "Kabum BR",
       "tipo": "cupom",
@@ -1199,18 +1223,6 @@
       "rede": "Lomadee"
     },
     {
-      "id": "b837233ea36a025caf",
-      "loja": "Natura",
-      "tipo": "cupom",
-      "titulo": "O benefício consiste em 10% de desconto para compras no valor total de até R$ 1.000,00, ou um desconto fixo de R$ 150,00 para compras com valor superior a R$ 1.000,01 Cupom: AFILIADO10",
-      "descricao": "",
-      "termos": "",
-      "cupom": "AFILIADO10",
-      "validade": "2026-12-31T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1550142.331&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
       "id": "f38fc7bc17be743598",
       "loja": "Netshoes WL",
       "tipo": "cupom",
@@ -1305,18 +1317,6 @@
       "validade": "2026-12-31T03:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.104&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "d75c4445f85a6e0482",
-      "loja": "Shopee",
-      "tipo": "cupom",
-      "titulo": "20% OFF a partir de R$25 desconto máx. R$5",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE05PB",
-      "validade": "2026-12-31T02:30:00Z",
-      "link": "https://lmdee.link/DQfcY8vyfmte",
-      "rede": "Lomadee"
     },
     {
       "id": "8f29578c019b20c2d7",
@@ -1603,7 +1603,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2031-12-03T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1940053.3&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1940053.7&type=3",
       "rede": "Rakuten"
     },
     {
@@ -2527,7 +2527,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-10-09T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.4&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.3&type=4",
       "rede": "Rakuten"
     },
     {
@@ -2923,7 +2923,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-04-08T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.369&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.365&type=4",
       "rede": "Rakuten"
     },
     {
