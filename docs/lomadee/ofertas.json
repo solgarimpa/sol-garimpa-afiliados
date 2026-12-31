@@ -1,6 +1,6 @@
 {
   "fonte": "Lomadee",
-  "atualizado_em": "2026-12-30T22:12:05+00:00",
+  "atualizado_em": "2026-12-31T02:49:14+00:00",
   "parceiros": [
     {
       "id": "0527fd20-994b-4839-b255-341c59d25127",
@@ -901,16 +901,16 @@
       "origem": "Lomadee"
     },
     {
-      "id": "lc-b7438af4191e2d9011eb",
+      "id": "lc-3967910dc04897e8cd53",
       "loja": "Shopee",
-      "tipo": "cupom",
-      "titulo": "20% OFF a partir de R$25 desconto máx. R$5",
-      "imagem": "",
-      "link": "https://lmdee.link/DQfcY8vyfmte",
+      "tipo": "promocao",
+      "titulo": "📺Smart TV AOC 43” (De: R$2.350,00 Por: R$1.280,64 no PIX)",
+      "imagem": "https://cdn.lomadee.com.br/offer/475c15e2-b713-4581-8ca3-f4629cb5cf4b/banners/imagem%20-%202026-09-10T115004.069.png",
+      "link": "https://lmdee.link/3SWR49pjGGgk",
       "preco": null,
       "preco_anterior": null,
-      "cupom": "LOMADEE05PB",
-      "validade": "2026-12-31T02:30:00.000Z",
+      "cupom": null,
+      "validade": null,
       "descricao": "",
       "origem": "Lomadee"
     },
@@ -1260,20 +1260,6 @@
       "preco": null,
       "preco_anterior": null,
       "cupom": "SEMPARAR98OFF",
-      "validade": null,
-      "descricao": "",
-      "origem": "Lomadee"
-    },
-    {
-      "id": "lc-3967910dc04897e8cd53",
-      "loja": "Shopee",
-      "tipo": "promocao",
-      "titulo": "📺Smart TV AOC 43” (De: R$2.350,00 Por: R$1.280,64 no PIX)",
-      "imagem": "https://cdn.lomadee.com.br/offer/475c15e2-b713-4581-8ca3-f4629cb5cf4b/banners/imagem%20-%202026-09-10T115004.069.png",
-      "link": "https://lmdee.link/3SWR49pjGGgk",
-      "preco": null,
-      "preco_anterior": null,
-      "cupom": null,
       "validade": null,
       "descricao": "",
       "origem": "Lomadee"
@@ -2228,6 +2214,20 @@
       "cupom": null,
       "validade": null,
       "descricao": "Ar Condicionado Split 12000 BTUs Fontaine Frio 127V FCST12F     O ar condicionado que você precisa ter em casa:  O ar-condicionado Split Fontaine 12000 BTUh Frio FCST12F – 127 Volts oferece conforto e eficiência energéti",
+      "origem": "Lomadee"
+    },
+    {
+      "id": "lc-75107efa3a814c028e5c",
+      "loja": "Sawary",
+      "tipo": "promocao",
+      "titulo": "Sawary Outlet- 15% Off",
+      "imagem": "",
+      "link": "https://lmdee.link/ZUuc8pVIi3Sl",
+      "preco": null,
+      "preco_anterior": null,
+      "cupom": null,
+      "validade": null,
+      "descricao": "",
       "origem": "Lomadee"
     },
     {
