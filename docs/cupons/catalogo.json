@@ -1,27 +1,15 @@
 {
   "titulo": "Os melhores cupons de Desconto atualizados",
-  "atualizado_em": "2027-01-01T00:48:45.082574Z",
-  "total": 258,
-  "total_cupons": 112,
-  "total_promocoes": 146,
+  "atualizado_em": "2027-01-01T07:43:27.863155Z",
+  "total": 197,
+  "total_cupons": 70,
+  "total_promocoes": 127,
   "fontes": {
-    "Awin": 117,
-    "Rakuten": 117,
-    "Lomadee": 24
+    "Awin": 101,
+    "Rakuten": 96,
+    "Lomadee": "desatualizada"
   },
   "ofertas": [
-    {
-      "id": "c7471c1164d71a09f8",
-      "loja": "adidas BR",
-      "tipo": "cupom",
-      "titulo": "+15% de desconto no catálogo do Outlet",
-      "descricao": "+15% de desconto no catálogo do Outlet",
-      "termos": "..",
-      "cupom": "MAIS15",
-      "validade": "2027-01-01T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=79926&awinaffid=3110826&ued=https%3A%2F%2Fwww.adidas.com.br%2Foutlet",
-      "rede": "Awin"
-    },
     {
       "id": "67dfc594dd64d75094",
       "loja": "Afiliados Galícia Educação",
@@ -35,30 +23,6 @@
       "rede": "Awin"
     },
     {
-      "id": "3087181d05808d7ae4",
-      "loja": "Autoamerica Store",
-      "tipo": "cupom",
-      "titulo": "Lançamento FOG FREE 10%OFF",
-      "descricao": "",
-      "termos": "",
-      "cupom": "FOG10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/k09qDyTHAOyy",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "99b76a5df4db8baf29",
-      "loja": "BALAROTI",
-      "tipo": "cupom",
-      "titulo": "10% OFF nas seguintes categorias: Jardinagem, Casa e decoração, Ferramentas, Iluminação, Louças, Pisos e porcelanatos, Elétrica, Metais, Portas e janelas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE",
-      "validade": "2027-02-11T02:30:00Z",
-      "link": "https://lmdee.link/vuU8UnjsKTuM",
-      "rede": "Lomadee"
-    },
-    {
       "id": "25c8608776b2a8194f",
       "loja": "Beleza Na Web",
       "tipo": "cupom",
@@ -69,30 +33,6 @@
       "validade": "2030-01-18T01:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1345283.2786&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "751caff71af6c94a4a",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "15% off em todo site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "VERAOBRINOX",
-      "validade": "2027-03-21T02:30:00Z",
-      "link": "https://lmdee.link/L7i5fyNRRhgj",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "326be716b1fd788d52",
-      "loja": "Brinox",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% off em todo o site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "Lomadee10",
-      "validade": null,
-      "link": "https://lmdee.link/B3ZrjMqddZCX",
-      "rede": "Lomadee"
     },
     {
       "id": "f3f7e021cf809163ff",
@@ -188,42 +128,6 @@
       "cupom": "RELOGIO20",
       "validade": "2027-01-12T13:00:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17648&awinaffid=3110826&ued=https%3A%2F%2Fwww.cea.com.br%2Fvitrine%2Fcea%2F20456",
-      "rede": "Awin"
-    },
-    {
-      "id": "a478c787b4a5fe84a6",
-      "loja": "Colorstone",
-      "tipo": "cupom",
-      "titulo": "20% OFF em todo site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/OjpcW1hfWIo6",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "588eaee50ddad11f81",
-      "loja": "Coza",
-      "tipo": "cupom",
-      "titulo": "Cupom de 20% off em todo o site!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "Lomadee20",
-      "validade": null,
-      "link": "https://lmdee.link/EXXfFSuBtslm",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "7d4a5dbb2653d78cc5",
-      "loja": "Dafiti Fashion Creators BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em marcas como Levis, Dudalina, Vans, Puma, Lança Perfume, Melissa, adidas e muito mais! SEM VALOR MÍNIMO DE COMPRA!",
-      "descricao": "10% OFF em marcas como Levis, Dudalina, Vans, Puma, Lança Perfume, Melissa, adidas e muito mais! SEM VALOR MÍNIMO DE COMPRA!",
-      "termos": "Válido em produtos selecionados",
-      "cupom": "SUPER10",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=129043&awinaffid=3110826&ued=https%3A%2F%2Fwww.dafiti.com.br%2Fpromocao%2Fgeral%2Fcupom-super10%2F",
       "rede": "Awin"
     },
     {
@@ -395,30 +299,6 @@
       "rede": "Awin"
     },
     {
-      "id": "dcbdc6ebff60c6e1f7",
-      "loja": "eles.®",
-      "tipo": "cupom",
-      "titulo": "Oferta Outubro Rosa elas. para emagrecimento 15% off",
-      "descricao": "",
-      "termos": "",
-      "cupom": "outubrorosa",
-      "validade": null,
-      "link": "https://lmdee.link/4w25yU4r7V5b",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "2064a07eb6fac20ab4",
-      "loja": "eles.®",
-      "tipo": "cupom",
-      "titulo": "Preblack",
-      "descricao": "",
-      "termos": "",
-      "cupom": "Preblack",
-      "validade": null,
-      "link": "https://lmdee.link/iIBsvCOgPe2m",
-      "rede": "Lomadee"
-    },
-    {
       "id": "7e64197ac1569fc840",
       "loja": "Evas BR",
       "tipo": "cupom",
@@ -477,42 +357,6 @@
       "validade": "2029-03-28T03:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.56&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "6d011dc87bba896e18",
-      "loja": "Fila BR",
-      "tipo": "cupom",
-      "titulo": "EXCLUSIVO RAKUTEN: Compre R$400,00 e ganhe R$150 OFF * mínimo de 2 itens Cupom: GIFT26",
-      "descricao": "mínimo de 2 itens",
-      "termos": "",
-      "cupom": "GIFT26",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.212&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "6c129447d21d749121",
-      "loja": "Friopeças",
-      "tipo": "cupom",
-      "titulo": "R$200 off em itens selecionados VIX",
-      "descricao": "",
-      "termos": "",
-      "cupom": "MAISVIX200",
-      "validade": null,
-      "link": "https://lmdee.link/3Nt3EQeKpyAP",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "a4c9a41cc74e2f6e9b",
-      "loja": "Hipervarejo BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em todo o site PARA PRIMEIRA COMPRA",
-      "descricao": "10% OFF em todo o site PARA PRIMEIRA COMPRA",
-      "termos": ".",
-      "cupom": "PRIMEIRACOMPRA",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=46269&awinaffid=3110826&ued=https%3A%2F%2Fhipervarejo.com.br%2F",
-      "rede": "Awin"
     },
     {
       "id": "b63e666f0a4a9598a6",
@@ -575,66 +419,6 @@
       "rede": "Awin"
     },
     {
-      "id": "4007276dae0f78dbc6",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF com o cupom ZAFADINHO10",
-      "descricao": "10% OFF com o cupom ZAFADINHO10",
-      "termos": "..",
-      "cupom": "ZAFADINHO10",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1ZAFADINHO10",
-      "rede": "Awin"
-    },
-    {
-      "id": "b7a19bd636bbcdb973",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em itens selecionados",
-      "descricao": "10% OFF em itens selecionados",
-      "termos": "..",
-      "cupom": "ENERGIA10",
-      "validade": "2027-01-01T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1ENERGIA10",
-      "rede": "Awin"
-    },
-    {
-      "id": "4726ea6d13fe24aafd",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em itens selecionados",
-      "descricao": "10% OFF em itens selecionados",
-      "termos": "..",
-      "cupom": "UPGRADE27",
-      "validade": "2027-01-01T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FUPGRADE27",
-      "rede": "Awin"
-    },
-    {
-      "id": "e7b32bf0e0729f25dd",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em itens selecionados usando o cupom CONFORTO10 aproveite a oferta especial por tempo limitado",
-      "descricao": "10% OFF em itens selecionados usando o cupom CONFORTO10 aproveite a oferta especial por tempo limitado",
-      "termos": "..",
-      "cupom": "CONFORTO10",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCONFORTO10",
-      "rede": "Awin"
-    },
-    {
-      "id": "68a6bd30802d99cdda",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF em periféricos selecionados com o cupom PERI10",
-      "descricao": "10% OFF em periféricos selecionados com o cupom PERI10",
-      "termos": "..",
-      "cupom": "PERI10",
-      "validade": "2027-01-01T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FPERI10",
-      "rede": "Awin"
-    },
-    {
       "id": "5c207613155c67fbd3",
       "loja": "Kabum BR",
       "tipo": "cupom",
@@ -656,18 +440,6 @@
       "cupom": "SACY15",
       "validade": "2027-09-26T02:59:59Z",
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1SACY15",
-      "rede": "Awin"
-    },
-    {
-      "id": "d1a1cf3b80b39b6a33",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "25% OFF em produtos JBL com o cupom JBL25OFF",
-      "descricao": "25% OFF em produtos JBL com o cupom JBL25OFF",
-      "termos": "..",
-      "cupom": "JBL25OFF",
-      "validade": "2027-01-01T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FJBL25OFF",
       "rede": "Awin"
     },
     {
@@ -839,18 +611,6 @@
       "rede": "Awin"
     },
     {
-      "id": "2ae26d1762bc0141cc",
-      "loja": "Kidy Calçados",
-      "tipo": "cupom",
-      "titulo": "CRIANCAKIDY",
-      "descricao": "",
-      "termos": "",
-      "cupom": "CRIANCAKIDY",
-      "validade": null,
-      "link": "https://lmdee.link/ffYOlSCTz6DW",
-      "rede": "Lomadee"
-    },
-    {
       "id": "90072377eff1fdf178",
       "loja": "Lauri Esporte",
       "tipo": "cupom",
@@ -923,18 +683,6 @@
       "rede": "Awin"
     },
     {
-      "id": "e17bb70aba03b0730b",
-      "loja": "Lego BR",
-      "tipo": "cupom",
-      "titulo": "15% OFF + Frete Grátis em compras a partir de R$ 399.99. Válido para os primeiros 50 clientes. Não é válido para produtos exclusivos",
-      "descricao": "15% OFF + Frete Grátis em compras a partir de R$ 399.99. Válido para os primeiros 50 clientes. Não é válido para produtos exclusivos",
-      "termos": "..",
-      "cupom": "QUEROLEGO",
-      "validade": "2027-01-01T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=30511&awinaffid=3110826&ued=https%3A%2F%2Fwww.lego.com%2Fpt-br",
-      "rede": "Awin"
-    },
-    {
       "id": "16ce7784569857cc01",
       "loja": "Lego BR",
       "tipo": "cupom",
@@ -971,42 +719,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "c041e22610d6ba9d19",
-      "loja": "Lojão dos Esportes",
-      "tipo": "cupom",
-      "titulo": "Cupom de 15% de desconto em todo o site",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": null,
-      "link": "https://lmdee.link/SQ995ufDCLn9",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "3b10743ee4404d2ee9",
-      "loja": "Líquido",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto (Regra: não válido para peças promocionais/outlet)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/lJLkInykeDxg",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "29d901cb62552bddec",
-      "loja": "Mais Mu",
-      "tipo": "cupom",
-      "titulo": "15% EM TODO SITE CUMULATIVO COM OUTRAS OFERTAS",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE15",
-      "validade": null,
-      "link": "https://lmdee.link/haKYLZYmzPPR",
-      "rede": "Lomadee"
-    },
-    {
       "id": "260aa271b25df2006d",
       "loja": "Multi",
       "tipo": "cupom",
@@ -1017,30 +729,6 @@
       "validade": "2032-11-05T03:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1729255.496&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
       "rede": "Rakuten"
-    },
-    {
-      "id": "60b05d322b366a890b",
-      "loja": "Multi",
-      "tipo": "cupom",
-      "titulo": "Ofertas especiais! Use o cupom FIMDEANOMULTI",
-      "descricao": "",
-      "termos": "",
-      "cupom": "FIMDEANOMULTI",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1729255.510&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "1d28b29f5f8f78153f",
-      "loja": "Móveis Carraro",
-      "tipo": "cupom",
-      "titulo": "LANCAMENTOS10 - 10% OFF em Lançamentos",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LANCAMENTOS10",
-      "validade": null,
-      "link": "https://lmdee.link/Zgad1XW8M6fK",
-      "rede": "Lomadee"
     },
     {
       "id": "f38fc7bc17be743598",
@@ -1079,18 +767,6 @@
       "rede": "Awin"
     },
     {
-      "id": "ac681230be5861174b",
-      "loja": "PCYES",
-      "tipo": "cupom",
-      "titulo": "10% off na sua primeira compra",
-      "descricao": "",
-      "termos": "",
-      "cupom": "BEMVINDO10",
-      "validade": null,
-      "link": "https://lmdee.link/jk2E9pzFLxY1",
-      "rede": "Lomadee"
-    },
-    {
       "id": "b4a6c92378cd04e56d",
       "loja": "Perfumaria Sumire",
       "tipo": "cupom",
@@ -1101,42 +777,6 @@
       "validade": "2032-11-23T00:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2097180.18&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "38222493f60816530b",
-      "loja": "POMANDER",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto nos produtos selecionados",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMA10",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/dguRKAuTzpSV",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "a3ac18320162620c8b",
-      "loja": "Posthaus BR",
-      "tipo": "cupom",
-      "titulo": "12% OFF + frete grátis na primeira compra acima de R$ 99 usando o cupom BEMVINDA válido para produtos vendidos e entregues pela Posthaus aproveite o presente exclusivo de boas vindas",
-      "descricao": "12% OFF + frete grátis na primeira compra acima de R$ 99 usando o cupom BEMVINDA válido para produtos vendidos e entregues pela Posthaus aproveite o presente exclusivo de boas vindas",
-      "termos": "..",
-      "cupom": "BEMVINDA",
-      "validade": "2027-01-01T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17634&awinaffid=3110826&ued=https%3A%2F%2Fwww.posthaus.com.br%2Fcp%2Fnovos-clientes",
-      "rede": "Awin"
-    },
-    {
-      "id": "1eb3dde11cb5476a01",
-      "loja": "Sem Parar",
-      "tipo": "cupom",
-      "titulo": "Férias - Plano Ultra: 98% OFF por 3 meses",
-      "descricao": "",
-      "termos": "",
-      "cupom": "SEMPARAR98OFF",
-      "validade": null,
-      "link": "https://lmdee.link/BnQjDq4OwLGD",
-      "rede": "Lomadee"
     },
     {
       "id": "8f29578c019b20c2d7",
@@ -1160,18 +800,6 @@
       "cupom": "AFF-FREESHIPPING",
       "validade": "2027-06-01T03:41:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=76364&awinaffid=3110826&ued=https%3A%2F%2Fstore.sirui.com%2F",
-      "rede": "Awin"
-    },
-    {
-      "id": "580a03d8d9e2a13822",
-      "loja": "SIRUI",
-      "tipo": "cupom",
-      "titulo": "AFFSRBFBO",
-      "descricao": "Enjoy an exclusive 8% off SIRUI products from November 1 to December 31, 2026. Give your audience extra savings on their favorite SIRUI lenses and accessories during the holiday season!",
-      "termos": "/",
-      "cupom": "AFFSRBFBO",
-      "validade": "2027-01-01T05:56:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=76364&awinaffid=3110826&ued=https%3A%2F%2Fstore.sirui.com%2Fpages%2Fexclusive-deals",
       "rede": "Awin"
     },
     {
@@ -1199,42 +827,6 @@
       "rede": "Awin"
     },
     {
-      "id": "46fef85527eba23944",
-      "loja": "SIRUI",
-      "tipo": "cupom",
-      "titulo": "SRGET5",
-      "descricao": "Get an Extra 5% Off on Top of Sale Prices！",
-      "termos": "/",
-      "cupom": "SRGET5",
-      "validade": "2027-01-01T04:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=76364&awinaffid=3110826&campaign=sirui+exclusive+deals+event&ued=https%3A%2F%2Fstore.sirui.com%2Fpages%2Fexclusive-deals",
-      "rede": "Awin"
-    },
-    {
-      "id": "46a319277f68fe5d8c",
-      "loja": "Soldiers Nutrition BR",
-      "tipo": "cupom",
-      "titulo": "05% OFF em todo o site",
-      "descricao": "Desconto de 5% para todo o site",
-      "termos": ".",
-      "cupom": "SOLDIERS05",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=65354&awinaffid=3110826&ued=https%3A%2F%2Fsoldiersnutrition.com.br%2F",
-      "rede": "Awin"
-    },
-    {
-      "id": "353f7ed905d3156e7d",
-      "loja": "Soulier",
-      "tipo": "cupom",
-      "titulo": "12% de desconto não cumulativo com outras promoções",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE12",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/Sw3sUzNLNSN9",
-      "rede": "Lomadee"
-    },
-    {
       "id": "d4b567cfb19a413618",
       "loja": "Trocafone",
       "tipo": "cupom",
@@ -1257,102 +849,6 @@
       "validade": "2029-03-28T03:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.4&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
       "rede": "Rakuten"
-    },
-    {
-      "id": "99318513b585531bd9",
-      "loja": "Umbro BR",
-      "tipo": "cupom",
-      "titulo": "EXCLUSIVO RAKUTEN: Compre R$400,00 e ganhe R$150 OFF * mínimo de 2 itens *cupom GIFT26",
-      "descricao": "mínimo de 2 itens",
-      "termos": "",
-      "cupom": "GIFT26",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.215&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "b97f67d01a215f81d2",
-      "loja": "Vapza Alimentos",
-      "tipo": "cupom",
-      "titulo": "Cupom de 10% de desconto no site todo!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE10",
-      "validade": "2027-08-01T02:59:59Z",
-      "link": "https://lmdee.link/0L3uJFpl7WR8",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "9595582374b870aabf",
-      "loja": "Vinícola Jolimont",
-      "tipo": "cupom",
-      "titulo": "LOMADEE5",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE5",
-      "validade": null,
-      "link": "https://lmdee.link/nMcyRpYywbkK",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "451715af7e7d96a240",
-      "loja": "VX Case BR",
-      "tipo": "cupom",
-      "titulo": "10% OFF com Cupom PRIMEIRACOMPRA",
-      "descricao": "É a sua primeira compra na VX Case? Então não deixe de aproveitar: 10% OFF no seu 1º produto VX Case e sinta a sensação de qualidade, benefícios e vantagens logo na sua primeira compra.",
-      "termos": "Termos e Condições — Cupom PRIMEIRACOMPRA | 10% OFF O cupom PRIMEIRACOMPRA concede 10% OFF exclusivo para novos clientes, válido apenas na primeira compra realizada no site oficial da VX Case. Válido exclusivamente no site oficial da VX Case. O desconto é aplicado mediante a inserção do cupom PRIMEIRACOMPRA no carrinho, antes da finalização do pedido. Oferta válida por tempo indeterminado, podendo ser alterada ou encerrada a qualquer momento pela VX Case. Promoção não cumulativa com outros cupons, campanhas, descontos progressivos ou benefícios promocionais vigentes. Válido para produtos elegíveis, conforme disponibilidade no site. O desconto não é aplicado sobre o valor do frete, taxas ou serviços adicionais. Limitado a 1 (um) uso por CPF, caracterizando-se como benefício exclusivo de primeira compra. A VX Case se reserva o direito de cancelar pedidos que não atendam às regras do cupom.",
-      "cupom": "PRIMEIRACOMPRA",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=117795&awinaffid=3110826&campaign=Primeira+Compra+com+10+OFF&ued=https%3A%2F%2Fwww.vxcase.com.br%2Fdiscount%2FPRIMEIRACOMPRA",
-      "rede": "Awin"
-    },
-    {
-      "id": "2352ff048a0a69653a",
-      "loja": "Walita",
-      "tipo": "cupom",
-      "titulo": "10% em todo site com limitação de R$ 200 para cafeteiras. Não cumulativo com outras ofertas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE",
-      "validade": null,
-      "link": "https://lmdee.link/1ZOrSK4goA4S",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "43e498746ad3f5fe71",
-      "loja": "Zupper",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 25,00 de desconto (apenas para primeira compra 1 por CPF)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "ZUPPLOM40",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/goTvpMKdOivt",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "0f301a486e8c36849c",
-      "loja": "Zupper",
-      "tipo": "cupom",
-      "titulo": "Cupom de R$ 25,00 de desconto (uso ilimitado)",
-      "descricao": "",
-      "termos": "",
-      "cupom": "ZUPPLOM25",
-      "validade": "2027-01-01T02:30:00Z",
-      "link": "https://lmdee.link/geL8GLQ5Mgns",
-      "rede": "Lomadee"
-    },
-    {
-      "id": "2eadc70b9c1b1cfed3",
-      "loja": "Óticas Foto Paulo",
-      "tipo": "cupom",
-      "titulo": "5% OFF em todo site cumulativo com outras ofertas",
-      "descricao": "",
-      "termos": "",
-      "cupom": "LOMADEE5",
-      "validade": null,
-      "link": "https://lmdee.link/Im8Dkr3oDJbO",
-      "rede": "Lomadee"
     },
     {
       "id": "707052ca3d7e6b2a24",
@@ -1607,6 +1103,54 @@
       "rede": "Awin"
     },
     {
+      "id": "fd08f6dbbff65b5c7b",
+      "loja": "Farmácias Indiana BR",
+      "tipo": "promocao",
+      "titulo": "SEMANA DO PAGAMENTO",
+      "descricao": "SEMANA DO PAGAMENTO",
+      "termos": ".",
+      "cupom": "",
+      "validade": "2027-01-11T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fhigiene-pessoal%3Forder%3DOrderByTopSaleDESC",
+      "rede": "Awin"
+    },
+    {
+      "id": "f9e4f088ea99849358",
+      "loja": "Farmácias Indiana BR",
+      "tipo": "promocao",
+      "titulo": "SEMANA DO PAGAMENTO - Beleza",
+      "descricao": ".",
+      "termos": ".",
+      "cupom": "",
+      "validade": "2027-01-11T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fmamae-e-bebe%2Fbanho-e-higiene%3Forder%3DOrderByTopSaleDESC",
+      "rede": "Awin"
+    },
+    {
+      "id": "43104def23fba8c95d",
+      "loja": "Farmácias Indiana BR",
+      "tipo": "promocao",
+      "titulo": "SEMANA DO PAGAMENTO - Categoria Dermo",
+      "descricao": "SEMANA DO PAGAMENTO - Categoria Dermo",
+      "termos": ".",
+      "cupom": "",
+      "validade": "2027-01-11T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fdermocosmeticos%3Forder%3DOrderByTopSaleDESC",
+      "rede": "Awin"
+    },
+    {
+      "id": "ec9a7f0d061d0eb956",
+      "loja": "Farmácias Indiana BR",
+      "tipo": "promocao",
+      "titulo": "SEMANA DO PAGAMENTO - Troca de Fraldas",
+      "descricao": "SEMANA DO PAGAMENTO - Troca de Fraldas",
+      "termos": ".",
+      "cupom": "",
+      "validade": "2027-01-11T02:59:00Z",
+      "link": "https://www.awin1.com/cread.php?awinmid=122836&awinaffid=3110826&ued=https%3A%2F%2Fwww.farmaciaindiana.com.br%2Fmamae-e-bebe%2Ftroca-de-fraldas%3Forder%3DOrderByTopSaleDESC",
+      "rede": "Awin"
+    },
+    {
       "id": "e498609e2398b419f0",
       "loja": "Fast Technology Limited",
       "tipo": "promocao",
@@ -1643,18 +1187,6 @@
       "rede": "Awin"
     },
     {
-      "id": "c32f6a96b8325501ce",
-      "loja": "Fila BR",
-      "tipo": "promocao",
-      "titulo": "20% OFF em Fila Float Maxxi 2 com o cupom MAXXI20 *válido a partir de R$ 359,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.223&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
       "id": "256b0a419003580674",
       "loja": "Fila BR",
       "tipo": "promocao",
@@ -1667,42 +1199,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "ae9efe2348e41ffb94",
-      "loja": "Fila BR",
-      "tipo": "promocao",
-      "titulo": "Bermuda Flat Life II por R$ 119,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.214&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "cfd2d9e1cebaf1e7af",
-      "loja": "Fila BR",
-      "tipo": "promocao",
-      "titulo": "Bolsa Lateral Sport F-Box por R$ 119,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.218&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "9c86840da5ff7c5c97",
-      "loja": "Fila BR",
-      "tipo": "promocao",
-      "titulo": "Chinelo Drifter Panto Por R$ 139,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.217&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
       "id": "62ca7313229a3addb9",
       "loja": "Fila BR",
       "tipo": "promocao",
@@ -1712,42 +1208,6 @@
       "cupom": "",
       "validade": "2029-03-28T03:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.58&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "fdee9d0f4cfe681437",
-      "loja": "Fila BR",
-      "tipo": "promocao",
-      "titulo": "Sandália Drifter Bubble por R$ 189,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.216&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "bed909e6034914deab",
-      "loja": "Fila BR",
-      "tipo": "promocao",
-      "titulo": "Shorts Sky Run 6\" Por R$ 249,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.215&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "eb2a5c5e433544a768",
-      "loja": "Fila BR",
-      "tipo": "promocao",
-      "titulo": "Top Essential II por R$ 129,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2109896.213&type=3&subid=0",
       "rede": "Rakuten"
     },
     {
@@ -2299,7 +1759,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-10-09T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.4&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.3&type=4",
       "rede": "Rakuten"
     },
     {
@@ -2336,42 +1796,6 @@
       "cupom": "",
       "validade": "2027-01-04T00:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2142287.28&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "2b1d287f0552e4b063",
-      "loja": "Netshoes WL",
-      "tipo": "promocao",
-      "titulo": "20% OFF em Chuteiras Joma (até 31/12)!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T03:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1822618.2771&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "e6d559d3cb4bf38acd",
-      "loja": "Netshoes WL",
-      "tipo": "promocao",
-      "titulo": "25% OFF em Chuteiras (até 31/12)!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T03:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1822618.2770&type=3&subid=0",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "f26de1943284ca74ee",
-      "loja": "Netshoes WL",
-      "tipo": "promocao",
-      "titulo": "25% OFF em produtos JBL (até 31/12)!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T03:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1822618.2773&type=3&subid=0",
       "rede": "Rakuten"
     },
     {
@@ -2647,7 +2071,7 @@
       "termos": "",
       "cupom": "",
       "validade": "2032-04-08T00:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.369&type=4",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2043350.370&type=4",
       "rede": "Rakuten"
     },
     {
@@ -2660,18 +2084,6 @@
       "cupom": "",
       "validade": "2027-01-12T08:00:00Z",
       "link": "https://www.awin1.com/cread.php?awinmid=76364&awinaffid=3110826&ued=https%3A%2F%2Fstore.sirui.com%2Fpages%2Fsales-1",
-      "rede": "Awin"
-    },
-    {
-      "id": "ff777eba1937079dc2",
-      "loja": "Spicy BR",
-      "tipo": "promocao",
-      "titulo": "Sale Spicy",
-      "descricao": "Sale Spicy",
-      "termos": "..",
-      "cupom": "",
-      "validade": "2027-01-01T02:59:59Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=30615&awinaffid=3110826&ued=https%3A%2F%2Fwww.spicy.com.br%2Fcampanha%2Fsale",
       "rede": "Awin"
     },
     {
@@ -2795,102 +2207,6 @@
       "rede": "Rakuten"
     },
     {
-      "id": "912c43236c1ed1a776",
-      "loja": "Umbro BR",
-      "tipo": "promocao",
-      "titulo": "Camisa Masculina Umbro Cap Treino 2026 por R$ 179,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.217&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "f285bd7469ff89e6bc",
-      "loja": "Umbro BR",
-      "tipo": "promocao",
-      "titulo": "Camisa Masculina Umbro Kintsugi Pro 5 por R$ 89,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.219&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "0b365118fd9d6e13bf",
-      "loja": "Umbro BR",
-      "tipo": "promocao",
-      "titulo": "Camisa Masculina Umbro Legacy Field Sx por R$ 139,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.221&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "0a791308086f32b3b2",
-      "loja": "Umbro BR",
-      "tipo": "promocao",
-      "titulo": "Camisa Masculina Umbro Santos Treino 2026 por R$ 149,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.216&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "30a6e60f60158755e8",
-      "loja": "Umbro BR",
-      "tipo": "promocao",
-      "titulo": "Camisa Unisex Umbro Jersey Classic Por R$ 119,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.220&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "687578a37a18f94b37",
-      "loja": "Umbro BR",
-      "tipo": "promocao",
-      "titulo": "Camiseta Masculina Umbro Iconic Boxy Tee por R$ 179,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.218&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "542a3d6396e518d626",
-      "loja": "Umbro BR",
-      "tipo": "promocao",
-      "titulo": "Chuteira Futsal Umbro Attak Iii por R$ 189,99!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.222&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
-      "id": "26a5d1d4283ec37215",
-      "loja": "Umbro BR",
-      "tipo": "promocao",
-      "titulo": "EXCLUSIVO RAKUTEN: Chuteira Futsal Umbro Pro 5 Stable por R$ 495,99 (ou R$ 471,19 no pix)!",
-      "descricao": "",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T01:00:00Z",
-      "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=2017345.214&type=3&subid=0&LSNSUBSITE=LSNSUBSITE",
-      "rede": "Rakuten"
-    },
-    {
       "id": "8fb4e7b2e360633844",
       "loja": "Umbro BR",
       "tipo": "promocao",
@@ -2997,54 +2313,6 @@
       "validade": "2032-07-16T03:00:00Z",
       "link": "https://click.linksynergy.com/fs-bin/click?id=ANi/csO07bU&offerid=1752475.1017&type=3&subid=0",
       "rede": "Rakuten"
-    },
-    {
-      "id": "c3129b02ae81c58f8d",
-      "loja": "VX Case BR",
-      "tipo": "promocao",
-      "titulo": "Até 70% OFF na compra da 2ª Unidade",
-      "descricao": "Compre 1, o 2º com até 70% OFF. Nesta promoção da VX Case, na compra de 1 acessório VX Case, leve o 2º da mesma categoria com até 70% de desconto.",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=117795&awinaffid=3110826&campaign=Eu+Quero+Bis&ued=https%3A%2F%2Fwww.vxcase.com.br%2F",
-      "rede": "Awin"
-    },
-    {
-      "id": "037c1f714502951eaa",
-      "loja": "VX Case BR",
-      "tipo": "promocao",
-      "titulo": "Até 90% OFF: Outlet VX Case",
-      "descricao": "É agora ou nunca: o Outlet VX Case está liquidando tudo com até 90% OFF! Produtos exclusivos, preços surreais e estoque que pode sumir a qualquer momento",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=117795&awinaffid=3110826&campaign=Outlet+VX+Case+com+ate+90+OFF&ued=https%3A%2F%2Fwww.vxcase.com.br%2F",
-      "rede": "Awin"
-    },
-    {
-      "id": "a59efad6f86179f365",
-      "loja": "VX Case BR",
-      "tipo": "promocao",
-      "titulo": "Compre 1 e Leve 2 Capas VX Case",
-      "descricao": "Dobro de estilo, metade do preço! Na VX Case, comprou 1 capa, leva 2. Adicione as duas capas da seleção no carrinho e ganhe de brinde a de menor valor — mas só enquanto durar o estoque!",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=117795&awinaffid=3110826&campaign=Leve+Duas+Capas+e+pague+uma&ued=https%3A%2F%2Fwww.vxcase.com.br%2F",
-      "rede": "Awin"
-    },
-    {
-      "id": "1b4ffb0bf0de1b88fe",
-      "loja": "VX Case BR",
-      "tipo": "promocao",
-      "titulo": "FRETE GRÁTIS para compras a partir de R$ 249",
-      "descricao": "Quanto mais você leva, menos você gasta: acima de R$ 249, o frete é totalmente gratuito! Transforme seu carrinho em frete grátis.",
-      "termos": "",
-      "cupom": "",
-      "validade": "2027-01-01T02:59:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=117795&awinaffid=3110826&campaign=Frete+Gratis+a+partir+de+249&ued=https%3A%2F%2Fwww.vxcase.com.br%2F",
-      "rede": "Awin"
     },
     {
       "id": "67ac6f4cec96d7e040",
