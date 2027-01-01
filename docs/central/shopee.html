@@ -77,10 +77,25 @@ function desenhar(){
   const novo=c=>!!c.couponCode&&origem(c)>agora-86400000&&origem(c)<=agora+300000;
   const prioridade=c=>novo(c)?0:c.couponCode&&c.expiresAt?1:c.couponCode?2:3;
   const ordenados=todos.filter(aindaValido).sort((a,b)=>prioridade(a)-prioridade(b)||origem(b)-origem(a));
-  const itens=ordenados.filter(c=>(filtro==="todos"||(filtro==="recentes"?novo(c):filtro==="codigo"?Boolean(c.couponCode):!c.couponCode))&&norm([c.title,c.description,c.couponCode,c.discountText].join(" ")).includes(busca));
+  const selecao=ordenados.filter(c=>(filtro==="todos"||(filtro==="recentes"?novo(c):filtro==="codigo"?Boolean(c.couponCode):!c.couponCode))&&norm([c.title,c.description,c.couponCode,c.discountText].join(" ")).includes(busca));
+  const separar=!busca&&filtro==="todos"&&["mercado-livre","shopee"].includes(escolhido);
+  const antigos=separar?selecao.filter(c=>c.couponCode&&!c.expiresAt&&!c.publishedAt&&origem(c)&&agora-origem(c)>=172800000):[];
+  const itens=selecao.filter(c=>!antigos.includes(c));
   const codigos=itens.filter(c=>c.couponCode).length;
   el("quantidade").textContent=codigos+" com código · "+(itens.length-codigos)+" sem código nesta seleção · "+itens.filter(novo).length+" códigos publicados ou vistos pela primeira vez nas últimas 24h";
-  if(!itens.length)grade.appendChild(node("div","vazio","Nenhum cupom encontrado nesta seleção. Altere o filtro ou tente novamente depois."));
+  const anterior=el("anteriores");
+  const aberto=anterior?.open; if(anterior)anterior.remove();
+  if(antigos.length){
+    const bloco=node("details","");bloco.id="anteriores";
+    const titulo=node("summary","", "Ver códigos antigos sem validade confirmada ("+antigos.length+")");
+    titulo.style.cssText="padding:14px 4px;font-weight:700;cursor:pointer";
+    const lista=node("div","grid");
+    for(const c of antigos)lista.appendChild(cartao(c));
+    bloco.append(titulo,node("p","metadados","Vistos pela primeira vez há pelo menos 48 horas. Confira o desconto no carrinho."),lista);
+    bloco.open=!!aberto; grade.before(bloco);
+    el("quantidade").textContent=(codigos+antigos.length)+" com código · "+antigos.length+" antigos em seção separada · "+itens.filter(novo).length+" recentes (24h) · "+(itens.length-codigos)+" sem código";
+  }
+  if(!itens.length&&!antigos.length)grade.appendChild(node("div","vazio","Nenhum cupom encontrado nesta seleção. Altere o filtro ou tente novamente depois."));
   else for(const c of itens)grade.appendChild(cartao(c));
 }
 const escolhido="shopee",atual={nome:"Shopee"},CONTINGENCIA_MS=24*60*60*1000,IDADE_MAXIMA_MS=30*60*1000;

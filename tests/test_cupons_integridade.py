@@ -17,6 +17,17 @@ from sync_cupons_marketplaces import actual_code, record, process, MARKETS, NOW,
 
 
 class CupomIntegridade(unittest.TestCase):
+    def test_datas_curtas_na_virada(self):
+        from sync_cupons_marketplaces import textual_expiry, apply_history
+        with patch("sync_cupons_marketplaces.NOW", datetime(2027,1,1,10,tzinfo=timezone.utc)):
+            for end in ("31/12", "31/12/26", "31/12/2026"):
+                self.assertEqual(textual_expiry("", "Válido até "+end), datetime(2027,1,1,3,tzinfo=timezone.utc))
+            self.assertEqual(textual_expiry("", "Válido até 02/01", "2026-12-31T12:00:00Z"), datetime(2027,1,3,3,tzinfo=timezone.utc))
+            self.assertIsNone(textual_expiry("Desconto de 12% no pedido", ""))
+            row = record("Cupom 12.12 com 10% OFF", "TESTE10", "", "Meliuz", "")
+            old = dict(row, observedAt="2026-12-12T15:00:00Z")
+            self.assertFalse(apply_history([row], [{"coupons":[old]}])[0])
+
     def test_publicacao_mais_recente_e_virada_do_ano(self):
         from sync_cupons_marketplaces import apply_history, combine
         with patch("sync_cupons_marketplaces.NOW", datetime(2027,1,1,4,tzinfo=timezone.utc)):

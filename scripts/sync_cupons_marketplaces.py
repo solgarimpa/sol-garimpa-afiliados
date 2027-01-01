@@ -165,10 +165,19 @@ def textual_expiry(title, desc, published=None):
     match = re.search(
         r"(?:valid[oa]\s+(?:somente\s+|apenas\s+)?(?:ate|em|no dia)|"
         r"expira\s+(?:em|dia)|validade\s*[:\-]?)\s*"
-        r"(\d{1,2})[/.](\d{1,2})[/.](\d{4})\b", text
+        r"(\d{1,2})[/.](\d{1,2})(?:[/.](\d{4}|\d{2}))?\b(?![/.]\d)", text
     )
     if match:
-        day, month, year = map(int, match.groups())
+        day, month = int(match[1]), int(match[2])
+        stamp = (as_time(published) or NOW).astimezone(BRAZIL_TZ)
+        if match[3]:
+            year = int(match[3]) + (2000 if len(match[3]) == 2 else 0)
+        else:
+            year = stamp.year
+            if stamp.month == 1 and month == 12:
+                year -= 1
+            elif stamp.month == 12 and month == 1:
+                year += 1
         try:
             return dt.datetime(year, month, day, tzinfo=BRAZIL_TZ).astimezone(UTC) + dt.timedelta(days=1)
         except ValueError:
@@ -588,6 +597,8 @@ def apply_history(rows, catalogs):
             if re.match(r"^(?:BLACK(?:AE|AFF)?[0-9]+|AFFBF[0-9]+)$", code) and local.month != 11:
                 continue
             first = as_time(entry["firstSeenAt"])
+            if not origin and first and past_single_day_campaign(row["title"], entry["firstSeenAt"]):
+                continue
             if not origin and first and first.astimezone(BRAZIL_TZ).year < local.year and (
                 code.startswith(("DEZESPORTE", "F1N4LD04N0", "BOASFESTAS")) or
                 re.search(r"\b(?:fim de ano|final de ano|dezembro)\b", norm(row["title"]))
