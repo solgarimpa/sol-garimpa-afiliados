@@ -1,53 +1,9 @@
 {
   "fonte": "Awin Offers API",
   "publisher_id": 3110826,
-  "atualizado_em": "2026-12-31T18:53:50.332144Z",
-  "total": 122,
+  "atualizado_em": "2027-01-01T00:48:43.650687Z",
+  "total": 118,
   "ofertas": [
-    {
-      "id": "2576042",
-      "loja": "Spicy BR",
-      "tipo": "cupom",
-      "titulo": "Cupom de frete grátis",
-      "descricao": "cupom de frete grátis válido apenas para a primeira compra.",
-      "termos": "Cupom de frete grátis válido apenas para primeira compra. Válido para produtos vendidos e entregues por Spicy.",
-      "cupom": "100FRETE",
-      "validade": "2026-12-31T19:13:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=30615&awinaffid=3110826&ued=https%3A%2F%2Fwww.spicy.com.br%2F"
-    },
-    {
-      "id": "4223950",
-      "loja": "Kabum BR",
-      "tipo": "cupom",
-      "titulo": "5% OFF em produtos selecionados com o cupom MAGA5OFF",
-      "descricao": "5% OFF em produtos selecionados com o cupom MAGA5OFF",
-      "termos": "..",
-      "cupom": "MAGA5OFF",
-      "validade": "2026-12-31T20:00:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3110826&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMAGA5OFF"
-    },
-    {
-      "id": "3903561",
-      "loja": "Exypna",
-      "tipo": "cupom",
-      "titulo": "10% de desconto para primeira compra no site",
-      "descricao": "Cupom de 10% de desconto para primeira compra no site",
-      "termos": "Cupom válido apenas para o primeiro pedido no site.",
-      "cupom": "EXYPNA10",
-      "validade": "2026-12-31T21:29:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=126693&awinaffid=3110826&ued=http%3A%2F%2Fexypna.com.br%2F"
-    },
-    {
-      "id": "3776918",
-      "loja": "Eurorelogios BR",
-      "tipo": "cupom",
-      "titulo": "10% em Lançamentos",
-      "descricao": "Desconto válido para primeira compra para qualquer produto do site",
-      "termos": "Apenas para primeira compra (por CPF)",
-      "cupom": "PRESENTE10",
-      "validade": "2026-12-31T21:47:00Z",
-      "link": "https://www.awin1.com/cread.php?awinmid=28167&awinaffid=3110826&ued=https%3A%2F%2Fwww.eurorelogios.com.br%2Flancamentos"
-    },
     {
       "id": "4067603",
       "loja": "Dafiti Fashion Creators BR",
